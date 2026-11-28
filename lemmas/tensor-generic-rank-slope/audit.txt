@@ -1,0 +1,9 @@
+Lean 4.33.1 with project-pinned Mathlib.
+'TensorEventualThreshold.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorEventualThreshold.threshold_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorEventualThreshold.eventual_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorEventualThreshold.threshold_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorEventualThreshold.generic_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorEventualThreshold.normalized_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSeedConsequences.chart_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSeedConsequences.parity_from_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

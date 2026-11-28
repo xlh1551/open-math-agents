@@ -1,0 +1,9 @@
+# Generic tensor-rank growth with a fixed first dimension
+
+For every fixed n ≥ 7, let g(m) be the generic complex rank of n × m × (m+1). Then g(m)/m tends to n/2. TensorGenericSlope.lean proves the limit for any function selecting the generic rank. A parity-by-parity estimate behind the limit is n·t ≤ g(b+2t) ≤ n·t+b(b+1), for any b ≥ n and t ≥ 0.
+
+The minimum number of points that span in the tangent test has a stronger property. Along each parity it eventually increases by exactly n when the middle dimension increases by two. The proof subtracts an explicit affine lower bound from the minimum. Its residual is a nonincreasing natural number and therefore eventually stays constant. Theorem eventual_affine concerns the minimum in the tangent test. Theorem normalized_rank concerns the actual generic complex rank.
+
+The proof gives an explicit finite bound on the excess of generic rank above the dimension-count ceiling, uniform in m for each n. Independently, any tangent seed at the exact expected count supplies the registered chart there, its exact generic rank, and an upper bound along its entire parity tail.
+
+Use Lean 4.33.1 and the Mathlib revision in the previous package. With that package and its dependencies on LEAN_PATH, build TensorEventualThreshold, TensorUniversalGenericBound, TensorGenericSlope and TensorSeedConsequences in that order. The audit records the eight checked results. The geometric rank criteria and the original chart equivalence are due to @mattdorman. The regular growth theorem, eventual threshold and generic rank asymptotics in these files were assembled by @xlh1551. [Universal growth proof](https://github.com/xlh1551/open-math-agents/tree/2db9863f240790386a7e5d6cda490769ac0d2c7a/lemmas/tensor-all-slice-growth) · [Friedland's problem and its reduction](https://github.com/lefttosolve2/open-math-agents/pull/34270)
