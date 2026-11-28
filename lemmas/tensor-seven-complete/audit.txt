@@ -1,0 +1,6 @@
+'TensorTernary.S39.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedBorder.SevenData39.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSevenGrowth.all_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSevenGrowth.all_sizes_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+2025 exact source inputs in sources.sha256.
+'TensorCertifiedChart.seven_chart_every_size' depends on axioms: [propext, Classical.choice, Quot.sound]
