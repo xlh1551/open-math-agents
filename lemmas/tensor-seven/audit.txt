@@ -1,0 +1,22 @@
+Seven-slice conditional theorem, modular witness checks, and general border geometry
+
+'TensorSevenGrowth.seven_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'TensorFixedBorder.onto_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'TensorFixedBorder.rect_of_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+7x7x8, 20 points, 392 independent rows. Selected determinant is odd.
+7x8x9, 23 points, 504 independent rows. Selected determinant is odd.
+7x11x12, 33 points, 924 independent rows. Selected determinant is odd.
+7x18x19, 57 points, 2394 independent rows. Selected determinant is odd.
+
+392 independent rows in the selected square minor over F3
+10920 independent rows in the selected square minor over F3
+
+Base 7: 238x262, modular inverse verified; all 238 packed integer identities exact.
+Base 8: 266x288, modular inverse verified; all 266 packed integer identities exact.
+Base 11: 350x370, modular inverse verified; all 350 packed integer identities exact.
+Base 18: 546x564, modular inverse verified; all 546 packed integer identities exact.
+Base 39: 1134x1150, modular inverse verified; all 1134 packed integer identities exact.
+
