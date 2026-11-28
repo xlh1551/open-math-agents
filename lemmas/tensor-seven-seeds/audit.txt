@@ -1,0 +1,14 @@
+'TensorModularMinor.SevenFast7.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.SevenFast7.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.SevenFast8.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.SevenFast8.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.SevenFast11.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.SevenFast11.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.SevenFast18.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.SevenFast18.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorTernary.digit_add' depends on axioms: [propext, Quot.sound]
+'TensorTernary.digit_scale' depends on axioms: [propext, Quot.sound]
+'TensorTernary.digit_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorTernary.spans_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+10920 full exact products A B = I checked independently over F3 (m=39)
