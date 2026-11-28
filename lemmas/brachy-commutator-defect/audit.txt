@@ -1,0 +1,10 @@
+Lean 4.33.1, pinned Mathlib. The included H1 is verbatim from merged reduction #30659.
+
+'BrachyLie.h1_iff_lie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrachyLie.defect_commute_left' depends on axioms: [propext]
+'BrachyLie.defect_commute_right' depends on axioms: [propext]
+'BrachyLie.defect_centralizes_image' depends on axioms: [propext]
+'BrachyLie.defect_annihilates_one_input' depends on axioms: [propext]
+'BrachyLie.defect_annihilates_image_commutators' depends on axioms: [propext]
+'BrachyLie.additive_of_regular_commutator' depends on axioms: [propext]
+'BrachyLie.additive_of_noncommuting_range' depends on axioms: [propext]
