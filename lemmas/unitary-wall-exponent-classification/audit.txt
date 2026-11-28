@@ -1,0 +1,8 @@
+'UnitaryFourthFree.large_odd_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.wall_for_three_or_five_or_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.remaining_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourth.All.excludes_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.necessary_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Small.only_wall_below_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Small.wall_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Small.wall_factors' depends on axioms: [propext, Classical.choice, Quot.sound]

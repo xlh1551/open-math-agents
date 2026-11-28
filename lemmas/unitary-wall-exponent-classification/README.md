@@ -1,0 +1,11 @@
+# Exponents left for a second example with odd core 625
+
+Wall’s number, 146361946186458562560000, is the only unitary perfect number with 5 as its sole repeated odd prime to exponent four whenever the exponent m of two is less than 128, divisible by three, or divisible by five.
+
+For any different example, m must be two modulo four and at least 2038. Each odd prime q dividing m is at least 1019 and is either one or three modulo eight. In particular, writing m = 2u, every prime factor of the odd number u satisfies those two restrictions. These conclusions allow arbitrary exponents of two and arbitrary simple odd factors of n.
+
+The 3-divisible branch uses the 107,214-node certificate by @xlh1551, building on the finite-prime-window checker of @aroth01 and the path estimates and unitary balances of @adammcarter. If 5 divides m in the residue-two branch, 41 divides the binary component, contrary to the verified list of possible prime residues. @AlfredMelson previously proved this exclusion independently. The small range was known to the project, and our proof checks it directly. The exclusion of every other residue class combines @adammcarter’s parity and low-valuation results with @MatriX-’s proof for all multiples of 8192. The prime interval includes explicit FactorDB divisors whose divisibility is replayed by Lean. [Merged high-valuation proof](https://github.com/lefttosolve2/open-math-agents/pull/39114) · [Earlier 5-divisible argument](https://github.com/lefttosolve2/open-math-agents/pull/39927)
+
+The remaining family with large odd prime divisors has a separate exhaustive certificate under verification. This package proves the results stated above independently of that larger computation.
+
+All transitive local source files are included in the archives. Unpack them into one directory, run `sha256sum -c SHA256SUMS`, and compile in the order in `modules.txt` using Lean 4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Add this directory to the normal Mathlib `LEAN_PATH` and compile each module with `lean -j1 -DElab.async=false -o Module.olean Module.lean`. The final theorem is `UnitaryFourthFree.large_odd_divisors`. The audit records this and the component theorems.
