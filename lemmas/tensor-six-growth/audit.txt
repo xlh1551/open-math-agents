@@ -1,0 +1,10 @@
+'CriticalTensor.grow_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalTensor.cross_width_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixGrowth.six_consecutive_of_borders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorRadix.packed_right_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorRadix.complex_of_modular_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Base 6: 180x198, modular inverse verified; all 180 packed integer identities exact.
+Base 7: 204x222, modular inverse verified; all 204 packed integer identities exact.
+Base 20: 516x530, modular inverse verified; all 516 packed integer identities exact.
+Base 21: 540x554, modular inverse verified; all 540 packed integer identities exact.
