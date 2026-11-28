@@ -1,0 +1,25 @@
+'UnitaryFourthFree.Frontier.need_three.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Frontier.need_seven.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Frontier.first_pair.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Frontier.second_pair.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Frontier.third_pair.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Frontier.need_source.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Frontier.no_29.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Frontier.options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Frontier.source_in_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Seed.all_seed_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Seed.good_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Seed.five_witnesses' depends on axioms: [propext]
+'UnitaryFourthFree.Seed.eleven_sieve_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H2_R1.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H2_R1_H1_R1.nsieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnitaryFourthFree.Interval.through_1013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Interval.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+main b51781bf906204b699253d967aee57948921a180
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1 dd8a4a6af2d243cac340f70e7afbbe40cb9192bb
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1 f8a45ed409ecd994fdd0ad3d387956387a3cb379
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H2.R1 be88644c8dbf1e49ccfa85209db95483dd13a80c
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1 1b3442fbdde9d003c3aa2b3783b8ad38a191755c
