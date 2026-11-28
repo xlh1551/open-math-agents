@@ -1,0 +1,3 @@
+Lean 4.33.1 with project-pinned Mathlib.
+'Erdos142ExponentObstruction.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142ExponentObstruction.sharp_power_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
