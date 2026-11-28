@@ -20,3 +20,5 @@ while IFS= read -r module; do
 done < modules.txt
 check SizeCountBridge
 check CoverExponentialLower
+check CoverDenseFrames
+check CoverCountScale
