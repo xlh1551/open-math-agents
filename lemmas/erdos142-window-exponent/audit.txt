@@ -1,0 +1,12 @@
+Lean 4.33.1 / Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+'Erdos142WindowBounds.card_window_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowBounds.weighted_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowBounds.extremal_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowBounds.maxCard_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowBounds.density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Erdos142WindowBounds.roth_le_maxCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowBounds.behrend_le_maxCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowBounds.maxCard_le_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowBounds.log_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowBounds.log_growth_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
