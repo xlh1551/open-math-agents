@@ -1,0 +1,8 @@
+'ConsecutiveChart.witness_iff_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.spans_iff_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.seven_at_expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.seven_one_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.eight_first_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.eight_even_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+824 transitive local source hashes. Lean 4.33.1.
