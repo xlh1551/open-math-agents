@@ -1,0 +1,244 @@
+Lean 4.33.1, pinned Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+680b4672139970af467ecfdf3103bb4042b3fcbb462c2ffa1d7c6fde72760c1b  UnitaryLowValuation.lean
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+df595c1e46081defe49c5c14526c52b649e8d8f07a10eb3a6f47bdadd696a9bb  OddFiveSeedBalance.lean
+ebc580fd74cd02e8918ac74bea6e7668987579d3c6dadb62d82b115417c61e9a  OddFiveSeedArithmetic.lean
+7350ff9ec2804460b5724e6194bfc1a797192b09a93f40c5febe6003f35e8537  OddFiveDivisorCount.lean
+705a4ff96c5210cb32e9e2bc26565a82f251205d5f4e1c72ea55ba682a6bf13e  OddFivePolynomialTransfer.lean
+f1c116843f645e76770bc4c28966526327fb6fdb4ff17424b523685106918bbf  OddFiveOrderCongruences.lean
+347eee5d44e490f97c147ebd962c00d46b06e2ac475d0caebda99c9194c1a817  OddFiveDoublePrimitive.lean
+0a0248a465e238ec917f618202c3f7ecf76db51a32b05ba30058411c76266e22  OddFiveWeightedBudget.lean
+13a5953a028c13afa23670ddcf8e003f8f47ef8b3bc7eb98195c31e03c5ef321  OddFivePrimitiveDivisors.lean
+72f3ed056a86a428e55a1bc978f05ef74abf3239df57978100b1f6b167e8193c  EvenFiveGenericOrders.lean
+36497bc0765b44ace76b9d541353eb37158903f3828c25ff1ce37c5efb178d37  EvenFiveCompanion.lean
+6cebe09362790846b497d0c3e02e3e8314edd95ef8e423850e8b4cad0b93caab  EvenFiveFermatIndex.lean
+83c5b929027f0297d7bcdafbaa7a659ea807b54534e9f91187ff56aa632f92a9  EvenFiveCoreCertificate.lean
+3b983ddb66135a63791fe777d5c93fbe40ac1f3f4f81524838ffda6bd1a8fa19  EvenFiveCoreFilters.lean
+a695e0ff44db0df2e975216b15b042e37030b56f0fc77b1ad1b6c0035691ada2  EvenFiveCoreModNine.lean
+02772a2b499ded616f659c3bd56f42383cafc69b8bd8f190e1f2cdd0abdde4ff  EvenFiveSourceBalance.lean
+cc21fb29d1c01c5101d33a6d6c74e171219851b6ea652604f8d05153d3e4d3d5  FermatIndexClosure.lean
+4ad140c0eafb612d830135c3afa46c7654d5118f92bcab047f3d426ca487f80e  FermatClosureLucas.lean
+fcca2e4dd8503f0000d6178cfaed20888e6e6937f3eed59e97747860773b7b67  FermatClosurePrimeBlock0.lean
+0569d1ac2ff68a8d83d737bb78dc46541f5dcf167b4549abb28729e0ab599009  FermatClosurePrimeBlock12.lean
+4b068f432304cacb4a08771e11369a4c5aa2cd14a9dd8987f6c6a11b58cfca90  FermatClosurePrimeBlock24.lean
+c5c93b5293221e30cc9fddfcccb3116ef7f68a49f5fe8a9bc77322f3934b4b82  FermatClosurePrimeBlock36.lean
+31ebdf871238d25cdad7f3402793076e872c1fbc597e126227ffa356fdb9d594  FermatClosurePrimeBlock48.lean
+30d5536f55e0abeeff950e6c9646a9c8a6c9ece83e745ef62c236bcbf635a251  FermatClosurePrimeBlock60.lean
+a01417f998baacc102e7043388580716e0f3796bb2426c8497e689a89537c8a8  FermatClosurePrimeBlock72.lean
+7998e8e151cf7b5d33c3eed55a3fc7e73019aaaccb64536fe1ad8cf562a7d1df  FermatIndexBlock0.lean
+5d2a40154ca31cc582c261870a560b4ee85d64f46234d765ca669a82212dba89  FermatIndexBlock6.lean
+62f21b0c383a9034dac945552b0a4e999b11fe849da69581fbf1b8e2553bfa47  FermatIndexBlock12.lean
+e27f193058bff356a257d4779c7deba5dd9754b9d49890a6825d335d555b432b  FermatIndexBlock18.lean
+1b0fd2aa32e496162fbc7daab3463b4334a28879c5ded3306975346d1636033f  FermatIndexBlock24.lean
+ff454c0d25f99c99776899ba4868c883d166c2566ca1321235accb85da9fdce2  FermatIndexBlock30.lean
+aa7293f926f35aea00d961b60ad3ecb4223540f8d0713b382d434634d3eceddc  FermatIndexBlock36.lean
+2bae27ee254276bce4d705ff6fe4be39cbb98def894f0f5b30aaf8675abe94ea  FermatIndexBlock42.lean
+c15d8eaacf503973f3f69adcb679117f39bdfffdc5a5bed30c464bc8cac1755d  FermatIndexBlock48.lean
+023fde263fd0d6e07d38934f4032fcbe1f2dda5112add85eeb0e200aee4f5b0e  FermatIndexBlock54.lean
+854b24f906e5a53f6b811dd519fa5e229fa95859d3d9b249de09eac329486968  FermatIndexBlock60.lean
+b33f6a6cc2e51f27321e3b3362ed4b8b1cea7a6b260cb8efcc75841c5a34f401  FermatIndexBlock66.lean
+d11ebd5d8d3a2847569054ff301f5c93e78cefdc95ebf371632b01b375b1e186  FermatIndexBlock72.lean
+a4b2369bc0c3d3cd8b31f7b11e7676a8d2750a3667f9985abefb8bc336b9aef4  FermatIndexBlock78.lean
+17c67b22da22052139177d64feab7eb2239e8b2e111ddbe273d7a5d6038850cc  FermatIndexBlock84.lean
+10a5e6b632e85b46f33204c39bf46e408dda49d6df9e7cf92d5d78342f6af647  FermatIndexBlock90.lean
+fd13893bec1076d57cee8594a14ae360c454715674aef32ef83494819995d49e  FermatFirstTwenty.lean
+0c58abd50eb643c971b6c6780079aa0581b0f6a4d3e5cf89e3ca19be17dc986a  FermatIndexExclusions.lean
+530be235f4ceed53df447a4bb059d514b6f10c7e908ea2ae17e6c8e69214bcb3  FermatIndexGap.lean
+0a5ec0ba40dbe0a562233162543adbdbf9a46179a58445f5e5f537f87ea3e25b  FermatCofactorCharacter.lean
+1a9314f24c04b1b635b4b86c323df574878712d51c1bda78870f4b35cad7055b  FermatCofactorDichotomy.lean
+9b0b86076484dfaaf63061cf7fb3d7c76949414f2c504e105c92831383727314  FermatSemiprimeCofactor.lean
+732e330b1fd7b5ecf2587366c82dea17ef218554ff514d1ec0ffb675f064a5f9  FermatIndexClosureAudit.lean
+
+'FermatIndexClosure.residue_eq' depends on axioms: [propext]
+'FermatIndexClosure.hits' depends on axioms: [propext]
+'FermatIndexClosure.factor_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime_of_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.power_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime65537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime274177' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime137089' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime12497' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime6939437' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime55515497' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime733803839347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime5704689200685129054721' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime6761' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime933019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime39929' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime1677019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime324942424281449593' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime407477800048937789623' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime16747' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime3853149761' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime1238926361552897' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime18773' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime75403' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime611065913' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime206487726925483' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime2424833' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime11131' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime45592577' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime752107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime2710954639361' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime553309' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime9959563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime518411' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime2937316727' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime761145015334071629' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime188107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime6269' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime50153' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime5227' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime5613799' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime643620696810643' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime8717008205877092841673' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime116928085873074369829035993834596371340386703423373313' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FermatIndexClosure.prime845309' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime9661881871' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime2821517' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime31065037602817' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime10487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime2252461' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime295319' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime1045429261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime15377' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime57223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime52795084261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime64658705994591851009055774868504577' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime291271' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime3495253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime13981013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime27962027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime204393464266227713' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime6389' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime27536591' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime12810187352747' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime274069' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime9318347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime1766730974551267606529' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime536699' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime140091319777' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime46931635677864055013377' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime22433' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime314063' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime628127' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime5736551' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime1009632977' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime3352259691276003929527' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime12704513261569' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime10243' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime40087' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime5011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime6287' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.prime23539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude77' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude122' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude142' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude147' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude166' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude178' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude184' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude195' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude205' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude215' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude226' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude228' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude232' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude250' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude251' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude259' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude274' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude284' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude286' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude287' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude298' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude299' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude316' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude334' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude338' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude343' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude353' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude375' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude376' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude398' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude416' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude417' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude425' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.exclude459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.two_power_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.forbidden_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.remaining_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.square_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.odd_nonsquare_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.cofactor_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.two_sources_or_nonresidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatIndexClosure.semiprime_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
