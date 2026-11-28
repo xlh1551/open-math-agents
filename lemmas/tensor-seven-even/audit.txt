@@ -1,0 +1,7 @@
+'TensorFixedBorder.SevenData7.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedBorder.SevenData8.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedBorder.SevenData11.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedBorder.SevenData18.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSevenGrowth.even_and_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSevenGrowth.even_and_small_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+379 inputs matched by SHA-256 after independent regeneration.
