@@ -1,0 +1,17 @@
+Lean 4.33.1
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+439582 bytes
+SHA256 e848c2a6fac259f68889e0c056035e00c1b9305c456b20f7e86bb775b369ca98
+
+
+example : _root_.OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H2_R1_H1_R1.H1 := _root_.OMA.solution
+#print axioms OMA.solution
+
+FourthScopedAudit.lean:345:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Separate modular audit
+'UnitaryFourth.All.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourth.All.excludes_three' depends on axioms: [propext, Classical.choice, Quot.sound]
