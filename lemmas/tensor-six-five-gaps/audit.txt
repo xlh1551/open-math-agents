@@ -1,0 +1,45 @@
+Lean 4.33.1, pinned Mathlib.
+TensorRectangularBorderGeometry.lean:79:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'TensorRectangularBorder.onto_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+TensorRectangularBorderRect.lean:77:67: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sparseDot, extraTerms, Nat.cast_mul, mul_comm, mul_left_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TensorRectangularBorderRect.lean:84:78: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oldTerm, tag, j.isLt, Nat.cast_mul, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TensorRectangularBorderRect.lean:89:75: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oldTerm, tag, k.isLt, small, Nat.cast_mul, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TensorRectangularBorder.rect_of_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.count_gap_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.count_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.gap_two_of_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.square_of_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.count_gap_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.count_gap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.gap_four_of_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.gap_three_of_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.six_square_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.six_gap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.six_gap_three_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.six_gap_four_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSixRectangularFamilies.five_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
