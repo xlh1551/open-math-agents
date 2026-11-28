@@ -4,5 +4,8 @@
 'TensorCertifiedChart.seven_one_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.eight_first_four' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.eight_even_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.chart_iff_spans_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.seven_chart_two_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.seven_chart_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-824 transitive local source hashes. Lean 4.33.1.
+825 transitive local source hashes. Lean 4.33.1.
