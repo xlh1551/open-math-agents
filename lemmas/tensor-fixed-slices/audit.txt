@@ -1,0 +1,15 @@
+Lean 4.33.1. Exact kernel axiom reports.
+
+'TensorFixedSlice.eventual_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.tail_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.finite_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'TensorFixedSlice.step_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.anchor_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.last_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.of_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'TensorFixedSlice.mem_anchorList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.eight_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.eight_of_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.nine_list' depends on axioms: [propext, Classical.choice, Quot.sound]
