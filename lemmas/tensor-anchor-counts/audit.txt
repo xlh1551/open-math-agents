@@ -1,0 +1,25 @@
+'TensorFixedSlice.strictSteps_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.excess_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.strictSteps_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.strictSteps_le_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.turnStep_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.finalCount_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.finalCount_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.saving_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.count_at_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.anchorLists_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.totalAnchors_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.example_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.reach_all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Independent arithmetic, with columns n, strict steps on each parity, total starting sizes:
+7 2 1 5
+8 3 2 7
+9 4 4 10
+16 16 15 33
+17 18 18 38
+32 61 60 123
+64 200 199 401
+100 415 414 831
+250 1773 1773 3548
+1000 15030 15029 30061
