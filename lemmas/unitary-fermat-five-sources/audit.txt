@@ -1,0 +1,141 @@
+Lean 4.33.1. Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+680b4672139970af467ecfdf3103bb4042b3fcbb462c2ffa1d7c6fde72760c1b  UnitaryLowValuation.lean
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+df595c1e46081defe49c5c14526c52b649e8d8f07a10eb3a6f47bdadd696a9bb  OddFiveSeedBalance.lean
+ebc580fd74cd02e8918ac74bea6e7668987579d3c6dadb62d82b115417c61e9a  OddFiveSeedArithmetic.lean
+7350ff9ec2804460b5724e6194bfc1a797192b09a93f40c5febe6003f35e8537  OddFiveDivisorCount.lean
+705a4ff96c5210cb32e9e2bc26565a82f251205d5f4e1c72ea55ba682a6bf13e  OddFivePolynomialTransfer.lean
+f1c116843f645e76770bc4c28966526327fb6fdb4ff17424b523685106918bbf  OddFiveOrderCongruences.lean
+347eee5d44e490f97c147ebd962c00d46b06e2ac475d0caebda99c9194c1a817  OddFiveDoublePrimitive.lean
+0a0248a465e238ec917f618202c3f7ecf76db51a32b05ba30058411c76266e22  OddFiveWeightedBudget.lean
+13a5953a028c13afa23670ddcf8e003f8f47ef8b3bc7eb98195c31e03c5ef321  OddFivePrimitiveDivisors.lean
+72f3ed056a86a428e55a1bc978f05ef74abf3239df57978100b1f6b167e8193c  EvenFiveGenericOrders.lean
+36497bc0765b44ace76b9d541353eb37158903f3828c25ff1ce37c5efb178d37  EvenFiveCompanion.lean
+6cebe09362790846b497d0c3e02e3e8314edd95ef8e423850e8b4cad0b93caab  EvenFiveFermatIndex.lean
+83c5b929027f0297d7bcdafbaa7a659ea807b54534e9f91187ff56aa632f92a9  EvenFiveCoreCertificate.lean
+3b983ddb66135a63791fe777d5c93fbe40ac1f3f4f81524838ffda6bd1a8fa19  EvenFiveCoreFilters.lean
+a695e0ff44db0df2e975216b15b042e37030b56f0fc77b1ad1b6c0035691ada2  EvenFiveCoreModNine.lean
+02772a2b499ded616f659c3bd56f42383cafc69b8bd8f190e1f2cdd0abdde4ff  EvenFiveSourceBalance.lean
+08fa6bc9516c68960ca3a1bdc3fd70a4471780e3494ddf3d18b9b1c322362e77  EvenFivePairedSources.lean
+4e28bd441166991036ac26a237bca39a2dfbdceb70da7b29535a4af553955090  EvenFiveSourceIndex.lean
+5df40cba2b4fb5ab2c3d896442dc8cc25e3838bbefeb370d3145979924001fba  EvenFiveMersenneRestriction.lean
+abaaedf22740f8e9defe5953528f50a13bc9c21c648ea19b4cc265470ea4a881  EvenFiveSuccessorFactors.lean
+d72a0b7351f7858f8a521f697c73e58de3efcb0971f3f1030a9337048444fe56  EvenFiveSecondGeneration.lean
+487881b7c73da4d80ebfaf0826fa372370fb9e8eee13793635360213a5562a0b  EvenFiveCheckData.lean
+dd3086f4b1fd809d02619ba5ce5357c8bec3e806db69afb6b0caab4495c3e57b  EvenFiveSourceCertificate.lean
+d2b8c0acf7aae6736c0a28ea2b6ae0f7d3acc3792a81a5540b2942fc221a29dd  EvenFiveCheck000.lean
+fc6f142bc1619bc9fed4ad3369b0a097197d87975e481342aa9c1135f878b2f5  EvenFiveCheck012.lean
+c08483d1b74c6eda018c6a6d547bc23073ade113309334b3e96b8dd619066d44  EvenFiveCheck024.lean
+4ba3af7e0991c10fc8c970abfe04bed8108b8b09454d5fc5663ed77844972d4d  EvenFiveCheck036.lean
+e9067a97217869537cd9fc415c601ce60dbd6ed838ceaf1a93d97f272c69589d  EvenFiveCheck048.lean
+1c026784aa5d1d1a7cb582b9c250e0ee70f3e8f2ed06498b78e39075f065f23c  EvenFiveCheck060.lean
+0cf3a349bad47a3156a96de458c98dc05dee64c4849dfb032d328c47ea9f79cb  EvenFiveCheck072.lean
+70212565800e779003e4422be225dd6f6b93fa3d63d3576aaf8ed3b5a0428ac6  EvenFiveCheck084.lean
+195cb435f8954efad788f1535b30b7c1f4b2a3d09adafc90e08698927f2c2b8b  EvenFiveCheck096.lean
+7f9092de6ac92326fca5bacc86d2f68b2580695434b676e6ead88bf24a3acd09  EvenFiveCheck108.lean
+03d6c797014ded05980bf69022865517377e5bbc1733c6645d3004faccb01125  EvenFiveCheck120.lean
+5be768ac801b4ef53c06b314a25fa82382484d55a91e6b20897a7b18a033b251  EvenFiveCheck132.lean
+91a756d0800dd68249176e31caa850bd39b941f5cf7abaf8d6be2fdad0fd4d41  EvenFiveCheck144.lean
+39e5d88a200dadc5bafc3de07c3af1765ce77ce99740f7c17bda3cb613cea69a  EvenFiveCheck156.lean
+93443d990eeeb3b399f6f41a993b74e5d5beb945f0a357dcfd30acba14943370  EvenFiveCheck168.lean
+cfd858efaf2a2fc74f5839aaabe4349bcedacf3505ad26eaf38c7e9b023a91ff  EvenFiveCheck180.lean
+69803af7b1985bfc1da54c73af5883af6f0ec946915b48ce189d69827db90489  EvenFiveCheck192.lean
+8828d526eefdd7fcf961d26b80381f323876b964e5133a40806ecc56e3bd5e5a  EvenFiveCheck204.lean
+425d653cd7c764ccf9b9c3708317f86ef43aa2a4fd934cc5f329ee914e3fd51e  EvenFiveCheck216.lean
+18fcb74fce35a3969cd3a640dbc1041e64769c3a891285caba4cb24614db613c  EvenFiveCheck228.lean
+9a8780955cad8d607799333429a3cddd77d06df7b2376adf8e9bcbc0bf407174  EvenFiveCheck240.lean
+1b1beb54eebd23ae0f3390798e6ab986d2469f0ce5d85eae46d9910d1125a2db  EvenFiveCheck252.lean
+9b3998bc3a6ac51adb1355037819ca76928864a9d356b0cf9ac4fab627fecb7e  EvenFiveCheck264.lean
+de864b2b8eec87ffd80c26b72ffab16dc07dcdd45c74259320660cd9faf7678f  EvenFiveCheck276.lean
+cd01d45be54ec8a52d49eb9d9593a867b566872f81b64391b63a35700f137e19  EvenFiveCheck288.lean
+ddd3b934bf4fa9cb0f90e51c910daa0a80e485bfdc1a21465047489fe59f04b0  EvenFiveCheck300.lean
+ca4df741b586266b6d1eaf288e552335003fc0c27b341aa0613416b2dacc9b75  EvenFiveCheck312.lean
+ca3ee7c0583d8f604eda6c1b40cc5f13c53a4c9fc714e2b8f7ec7ce55690722b  EvenFiveCheck324.lean
+22e53a6c513628df5e46eb94f46f2c78f6565c096b4ffb2d00cac82ce0e7bb71  EvenFiveCheck336.lean
+9db663aa64f250837a181206b587275f61e504889c7d5dae601f898231407fb5  EvenFiveCheck348.lean
+2d4338c15d09c4dd3d4517872da26119fb73711127d4b5855f6d7231d766d07a  EvenFiveCheck360.lean
+694c4577c109af34de2990f687bb64fd373d5d8fa03a497dde07b77fa5a6b8f5  EvenFiveCheck372.lean
+99867ad5a4a19da964255e02edc7ee907f1541db5b16ca8a72e25aa67337082d  EvenFiveCheck384.lean
+fb3c8b67df3e9628a52b4c5e8675ec8a1b0b1540340224866ffe05e3c860aa55  EvenFiveCheck396.lean
+21ad0bd94eb860fbd16da443e6186a975d9e08a0762ebda5fed27fec9c9e714c  EvenFiveCheck408.lean
+9b641514045b975d7adb9eef550b2c5d78ee888be59034a4c881b708833b06b4  EvenFiveCheck420.lean
+09347a5e552c5e4c0d33de1f77a374379b321929261565505d245c7678e8a867  EvenFiveCheck432.lean
+7ce63b12bc9e133018328c8527dbf5248384eaf8cf5d9005d7abdc326a1b6ed8  EvenFiveCheck444.lean
+c533ecfeb7fe76a065d75429a27aae1f01cf15334d78578180b40740b07a0106  EvenFiveCheck456.lean
+73c6f15b696c457e897f297dbb68d2b34ec483e1f866975548dc6cac7570e384  EvenFiveCheck468.lean
+3d61444ed9f9cee7760beee9dea9042662a19e04c594f58ebd027bc8bf905287  EvenFiveCheck480.lean
+9386e8c92edca11b63d4bb6c9c4592495397427dbd14dde29a6804832ea52e3a  EvenFiveCheck492.lean
+fbb2cf6acaca6ff5c84c309e45a18edd56ee7d8078dff7af8a2856e173a5fb92  EvenFiveCheck504.lean
+db973e8d8bb1cf299013b7bfb9bc9d2118d8488c54699e30a31968fb00a10b78  EvenFiveSourceTable.lean
+fd838007be8abd8f4624abe5c790a6a30004cba8b00515b05e92e6bde63970a9  EvenFiveSourceCutoff.lean
+50550335e6cc7a6dd8a303f397db204695d19a44e3261514878ab5573ebd6072  EvenFiveLargeSource.lean
+27928835e0aaddc32a0d9d22f211ac4782fb533d5a32ee6cbc3e2765d39efac3  EvenFiveSuccessorBudget.lean
+167fd3fa235f574cd34d140624c15683fa2eddebac6ecf9488d5bc2dd41fc603  EvenFiveExponentBudget.lean
+673b51fd4ec496dbaaf5e6c7f4ea93134f37899ee53de1b1835f5ee2c4f5345c  EvenFiveSourcesAudit.lean
+
+Axioms for the new public theorems and all 43 finite check blocks
+
+'EvenFiveSource.source_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.five_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.fermat_source_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.index_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.mersenne_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.composite_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.index_not_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.core_successor_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.order_at_prime_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.two_per_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.twoResidue_eq' depends on axioms: [propext, Quot.sound]
+'EvenFiveSource.SourceCheck.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block120' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block132' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block156' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block168' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block204' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block228' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block240' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block252' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block264' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block276' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block300' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block312' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block324' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block336' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block348' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block360' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block384' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block396' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block408' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block456' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block468' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block480' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block492' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.block504' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.verified_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.large_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.successor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.five_source_for_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.five_exponent_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
