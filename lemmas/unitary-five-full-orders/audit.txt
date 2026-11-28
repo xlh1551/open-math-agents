@@ -1,0 +1,153 @@
+Lean 4.33.1; Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+680b4672139970af467ecfdf3103bb4042b3fcbb462c2ffa1d7c6fde72760c1b  UnitaryLowValuation.lean
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+df595c1e46081defe49c5c14526c52b649e8d8f07a10eb3a6f47bdadd696a9bb  OddFiveSeedBalance.lean
+ebc580fd74cd02e8918ac74bea6e7668987579d3c6dadb62d82b115417c61e9a  OddFiveSeedArithmetic.lean
+7350ff9ec2804460b5724e6194bfc1a797192b09a93f40c5febe6003f35e8537  OddFiveDivisorCount.lean
+705a4ff96c5210cb32e9e2bc26565a82f251205d5f4e1c72ea55ba682a6bf13e  OddFivePolynomialTransfer.lean
+f1c116843f645e76770bc4c28966526327fb6fdb4ff17424b523685106918bbf  OddFiveOrderCongruences.lean
+347eee5d44e490f97c147ebd962c00d46b06e2ac475d0caebda99c9194c1a817  OddFiveDoublePrimitive.lean
+0a0248a465e238ec917f618202c3f7ecf76db51a32b05ba30058411c76266e22  OddFiveWeightedBudget.lean
+13a5953a028c13afa23670ddcf8e003f8f47ef8b3bc7eb98195c31e03c5ef321  OddFivePrimitiveDivisors.lean
+677ce6d270653d92a7c494c1bb68cc9633899594e880d3c99915998c0d7358bf  OddFiveDamping.lean
+04b960be42811cc1dcec0c2770093b6b871c79f0d20132b1a0cae69d3c0247ec  OddFiveMobiusDamping.lean
+e27d1ea1d6b0ec263b1e827b4c312e873b8eb008f572a79ccf093f4a6b050567  OddFiveCyclotomicEstimate.lean
+a4ac367f3e8f79b82317537721797662bf61e8ce69f960e094fd43f443cb3101  OddFiveTotientThreshold.lean
+332504488025139ccd2c06e3d7a4685b1ff88541c865644b940240da70472025  OddFiveGaussianOrders.lean
+1199e4122aff46fd81181467cfd0543589c89b4e76585038dcbbdb2557e4fb91  OddFiveFullBudget.lean
+
+UnitaryFermatCore
+UnitaryFermatCore.lean:75:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitaryFermatCore.lean:98:63: warning: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'UnitaryFermatCore.fermat_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFermatCore.below_2100' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveSeedBalance
+'OddFiveSeeds.joint_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveSeedArithmetic
+OddFiveSeedArithmetic.lean:6:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OddFiveSeeds.exponent_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddFiveSeeds.seed_coprimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveDivisorCount
+'OddFiveSeeds.seed_support_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddFiveSeeds.odd_prime_count_le_two_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddFiveSeeds.divisor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFivePolynomialTransfer
+'OddFiveSeeds.eval_divides_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddFiveSeeds.root_of_eval_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveOrderCongruences
+'OddFiveSeeds.five_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddFiveSeeds.four_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveDoublePrimitive
+'OddFiveSeeds.two_primitive_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveWeightedBudget
+'OddFiveSeeds.binary_weighted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFivePrimitiveDivisors
+OddFivePrimitiveDivisors.lean:34:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+OddFivePrimitiveDivisors.lean:35:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OddFiveSeeds.weighted_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddFiveSeeds.primitive_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddFiveSeeds.simultaneous_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveDamping
+'OddFiveSeeds.odd_damping_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveMobiusDamping
+'OddFiveSeeds.mobius_damping' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveCyclotomicEstimate
+'OddFiveSeeds.complex_factor_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveTotientThreshold
+OddFiveTotientThreshold.lean:20:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'OddFiveSeeds.totient_large_or_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveGaussianOrders
+'OddFiveSeeds.two_primitive_all_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+OddFiveFullBudget
+'OddFiveSeeds.full_divisor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+516b6da8991dcb975c0585a6f77c40d97d3d4c898bf4fe3b4485565014be9486  UnitaryComponentHeight.lean
+'UnitaryComponentHeight.finite_at_bounded_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryComponentHeight.next_component_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryComponentHeight.unitary_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryComponentHeight.unitary_height_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+72f3ed056a86a428e55a1bc978f05ef74abf3239df57978100b1f6b167e8193c  EvenFiveGenericOrders.lean
+'EvenFiveOrders.binary_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveOrders.binomial_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ac2519cd61d2b0ce558987b6fb739848b18444d419259fa7e319ef73dfd1ad45  EvenFiveSeedSlices.lean
+'EvenFiveOrders.squarefree_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveOrders.usable_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+c565af244f0c8e7413ad9ca65245386b9648e51ae12c47240d0c66aa2853c3c2  EvenFiveSimultaneousOrders.lean
+'EvenFiveOrders.canonical_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveOrders.slice_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveOrders.sliced_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+23bce27c73ac47037eae8a7b06aa8bdb5b8e72ede129d63c31991625963939ba  EvenFiveExceptionalIndex.lean
+'EvenFiveOrders.cyclotomic_no25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveOrders.exceptional_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ef0307539c838ddcdaa20e0b3a6d19cef3d5b96520aab91d621ee99eefc368dd  EvenFiveFullOrders.lean
+'EvenFiveOrders.full_binary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveOrders.unrestricted_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
