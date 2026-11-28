@@ -11,3 +11,6 @@ Lean 4.33.1, pinned Mathlib. The included H1 is verbatim from merged reduction #
 'BrachyLie.defect_centralizes_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BrachyLie.defect_generated_product_central' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BrachyLie.additive_of_prime_generated_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrachyLie.defect_annihilates_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrachyLie.commutative_witness_of_square_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrachyLie.commutative_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
