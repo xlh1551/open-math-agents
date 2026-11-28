@@ -1,0 +1,92 @@
+import TensorRectGrowth
+import TensorPrimeLift
+import Mathlib.Algebra.BigOperators.Fin
+namespace TensorBorder
+open Function Matrix
+open scoped BigOperators
+
+/-- Natural coefficients of the six extra points and the old points. -/
+structure Points where
+  X : ℕ → ℕ → ℕ
+  Y : ℕ → ℕ → ℕ
+  Z : ℕ → ℕ → ℕ
+  x : ℕ → ℕ → ℕ
+  y : ℕ → ℕ → ℕ
+  z : ℕ → ℕ → ℕ
+
+def nCols (m r : ℕ) := 6*(2*m+11)+4*r
+def nRows (m : ℕ) := 6*(4*m+6)
+def column (m r c : ℕ) : Fin (nCols m r) :=
+  ⟨c % nCols m r, Nat.mod_lt _ (by unfold nCols; omega)⟩
+def baseOff (m t : ℕ) := 6*(2*m+11)+4*t
+
+def extraTerms (D : Points) (m r i j k t : ℕ) : List (Fin (nCols m r) × ℕ) :=
+  let off := t*(2*m+11)
+  [(column m r (off+i), D.Y t j*D.Z t k),
+   (column m r (off+6+j), D.X t i*D.Z t k),
+   (column m r (off+6+(m+2)+k),D.X t i*D.Y t j)]
+
+def oldTerm (D : Points) (m r i j k t : ℕ) : Fin (nCols m r) × ℕ :=
+  if j<2 ∧ 2≤k then (column m r (baseOff m t+j),D.x t i*D.z t (k-2))
+  else if 2≤j ∧ k<2 then (column m r (baseOff m t+2+k),D.x t i*D.y t (j-2))
+  else (column m r 0,0)
+
+def terms (D : Points) (m r i j k : ℕ) :=
+  (List.ofFn fun t : Fin 6 => extraTerms D m r i j k t).flatten ++
+  List.ofFn fun t : Fin r => oldTerm D m r i j k t
+
+def sparseDot {J R : Type*} [Semiring R] (s : List (J × ℕ)) (v : J → R) : R :=
+  (s.map fun q => (q.2:R)*v q.1).sum
+
+def coeff {J : Type*} [DecidableEq J] (s : List (J × ℕ)) (j : J) : ℕ :=
+  (s.map fun q => if q.1=j then q.2 else 0).sum
+
+theorem sparse_eq {J R : Type*} [Fintype J] [DecidableEq J] [Semiring R]
+    (s : List (J × ℕ)) (v : J → R) :
+    (∑ j, (coeff s j : R)*v j) = sparseDot s v := by
+  induction s with
+  | nil => simp [coeff,sparseDot]
+  | cons q s ih =>
+    simp only [coeff,List.map_cons,List.sum_cons,Nat.cast_add,add_mul,Finset.sum_add_distrib]
+    change _+(∑ j, (coeff s j:R)*v j) = _
+    rw [ih]
+    simp [sparseDot,apply_ite,ite_mul]
+
+def decode (m s : ℕ) : ℕ × ℕ × ℕ :=
+  let width := 4*m+6
+  let rem := s%width
+  if rem<2*(m+3) then (s/width,rem/(m+3),rem%(m+3))
+  else (s/width,2+(rem-2*(m+3))/2,(rem-2*(m+3))%2)
+
+def encode (m i j k : ℕ) := i*(4*m+6) +
+  if j<2 then j*(m+3)+k else 2*(m+3)+(j-2)*2+k
+
+def atRow (D : Points) (m r s : ℕ) :=
+  let row := decode m s
+  terms D m r row.1 row.2.1 row.2.2
+
+def mat (D : Points) (m r : ℕ) : Matrix (Fin (nRows m)) (Fin (nCols m r)) ℕ :=
+  fun i j => coeff (atRow D m r i) j
+
+theorem onto_of_certificate (D : Points) (m r : ℕ) (word quot : ℕ → ℕ)
+    (digits : ∀ j : Fin (nCols m r), TensorRadix.smallDigits 67108864 32 (nRows m) (word j) = true)
+    (qd : ∀ i : Fin (nRows m), TensorRadix.smallDigits 67108864 1048576 (nRows m) (quot i) = true)
+    (mass : ∀ i : Fin (nRows m), sparseDot (atRow D m r i) (fun _ => 1: _ → ℕ)*32<67108864)
+    (cert : ∀ i : Fin (nRows m), sparseDot (atRow D m r i) (fun j => word j.val) =
+      67108864^i.val+31*quot i) :
+    Surjective ((mat D m r).map (Nat.castRingHom ℂ)).mulVec := by
+  letI : Fact (Nat.Prime 31) := ⟨by decide⟩
+  apply TensorRadix.complex_of_modular_inverse 31
+  refine TensorRadix.packed_right_inverse 31 67108864 (nRows m) (by decide) 32 1048576 _
+    (fun j => word j.val) (fun i => quot i.val) digits qd ?_ (by decide) ?_
+  · intro i
+    have eq := sparse_eq (atRow D m r i) (fun _ => 1 : _ → ℕ)
+    simp only [Nat.cast_id,Nat.mul_one] at eq
+    change (∑ j, coeff (atRow D m r i) j)*32 < _
+    rw [eq]
+    exact mass i
+  · intro i
+    exact (sparse_eq (atRow D m r i) (fun j => word j.val)).trans (cert i)
+
+#print axioms onto_of_certificate
+end TensorBorder
