@@ -1,0 +1,278 @@
+--- a/Research/Basic.lean
++++ b/Research/Basic.lean
+@@ -1,4 +1,4 @@
+-import Mathlib
++import Research.ProjectImports
+ 
+ /-!
+ # Faithful formal vocabulary for Erdős Problem 1189
+--- a/Research/PrimeDigits.lean
++++ b/Research/PrimeDigits.lean
+@@ -1,4 +1,4 @@
+-import Mathlib
++import Research.ProjectImports
+ 
+ namespace PrimeDigits
+ 
+--- a/Research/Geometric.lean
++++ b/Research/Geometric.lean
+@@ -1,4 +1,4 @@
+-import Mathlib
++import Research.ProjectImports
+ 
+ /-!
+ # Geometric covering lemmas toward Simpson's theorem
+--- a/Research/Examples.lean
++++ b/Research/Examples.lean
+@@ -1,3 +1,4 @@
++import CoverSearch
+ import Research.Finite
+ 
+ namespace SFM1189
+@@ -11,37 +12,73 @@
+ lemma classicFive_admissible : Admissible classicFive := by
+   norm_num [Admissible, classicFive]
+ 
+-lemma classicFive_finiteCovers : FiniteCovers classicFive := by
+-  decide
++private theorem classicFive_cover : Covers classicFive := by
++  refine ⟨fun d => if d = 2 ∨ d = 3 then 0 else if d = 12 then 11 else 1,?_⟩
++  intro z
++  have classify : z % 2 = 0 ∨ z % 3 = 0 ∨ z % 4 = 1 ∨ z % 6 = 1 ∨ z % 12 = 11 := by
++    let r := z % 12
++    have h0 : 0 ≤ r := Int.emod_nonneg _ (by decide)
++    have h1 : r < 12 := Int.emod_lt_of_pos _ (by decide)
++    have eq (d : ℤ) (hd : d ∣ 12) : z % d = r % d :=
++      ((Int.mod_modEq z 12).of_dvd hd).symm
++    rw [eq 2 (by decide),eq 3 (by decide),eq 4 (by decide),eq 6 (by decide)]
++    change _ ∨ _ ∨ _ ∨ _ ∨ r = 11
++    interval_cases r <;> decide
++  rcases classify with h|h|h|h|h
++  · exact ⟨2,by decide,by simpa [Int.ModEq] using h⟩
++  · exact ⟨3,by decide,by simpa [Int.ModEq] using h⟩
++  · exact ⟨4,by decide,by simpa [Int.ModEq] using h⟩
++  · exact ⟨6,by decide,by simpa [Int.ModEq] using h⟩
++  · exact ⟨12,by decide,by simpa [Int.ModEq] using h⟩
++
++lemma classicFive_finiteCovers : FiniteCovers classicFive := (covers_iff_finiteCovers classicFive_admissible).mp classicFive_cover
++
++lemma classicFive_delete_not_cover (n : ℕ) (hn : n ∈ classicFive) : ¬ Covers (classicFive.erase n) := by
++  intro cov
++  have bad := Erdos1189.Enumeration.candidate_of_covering 16 (classicFive.erase n)
++    ⟨fun m hm => classicFive_admissible m (Finset.mem_of_mem_erase hm),cov⟩
++  simp only [classicFive,Finset.mem_insert,Finset.mem_singleton] at hn
++  rcases hn with rfl|rfl|rfl|rfl|rfl
++  · have h := bad [3,4,6,12] (by intro m; simp [classicFive] <;> omega)
++    have f : Erdos1189.Enumeration.candidate 16 [3,4,6,12] = false := by rfl
++    simp [f] at h
++  · have h := bad [2,4,6,12] (by intro m; simp [classicFive] <;> omega)
++    have f : Erdos1189.Enumeration.candidate 16 [2,4,6,12] = false := by rfl
++    simp [f] at h
++  · have h := bad [2,3,6,12] (by intro m; simp [classicFive] <;> omega)
++    have f : Erdos1189.Enumeration.candidate 16 [2,3,6,12] = false := by rfl
++    simp [f] at h
++  · have h := bad [2,3,4,12] (by intro m; simp [classicFive] <;> omega)
++    have f : Erdos1189.Enumeration.candidate 16 [2,3,4,12] = false := by rfl
++    simp [f] at h
++  · have h := bad [2,3,4,6] (by intro m; simp [classicFive] <;> omega)
++    have f : Erdos1189.Enumeration.candidate 16 [2,3,4,6] = false := by rfl
++    simp [f] at h
+ 
+ lemma classicFive_delete_two_not_finite : ¬ FiniteCovers (classicFive.erase 2) := by
+-  decide
++  intro h
++  exact classicFive_delete_not_cover 2 (by decide)
++    ((covers_iff_finiteCovers (classicFive_admissible.mono (Finset.erase_subset _ _))).mpr h)
+ 
+ lemma classicFive_delete_three_not_finite : ¬ FiniteCovers (classicFive.erase 3) := by
+-  decide
++  intro h
++  exact classicFive_delete_not_cover 3 (by decide)
++    ((covers_iff_finiteCovers (classicFive_admissible.mono (Finset.erase_subset _ _))).mpr h)
+ 
+ lemma classicFive_delete_four_not_finite : ¬ FiniteCovers (classicFive.erase 4) := by
+-  decide
++  intro h
++  exact classicFive_delete_not_cover 4 (by decide)
++    ((covers_iff_finiteCovers (classicFive_admissible.mono (Finset.erase_subset _ _))).mpr h)
+ 
+ lemma classicFive_delete_six_not_finite : ¬ FiniteCovers (classicFive.erase 6) := by
+-  decide
++  intro h
++  exact classicFive_delete_not_cover 6 (by decide)
++    ((covers_iff_finiteCovers (classicFive_admissible.mono (Finset.erase_subset _ _))).mpr h)
+ 
+ lemma classicFive_delete_twelve_not_finite : ¬ FiniteCovers (classicFive.erase 12) := by
+-  decide
+-
+-lemma classicFive_delete_not_cover (n : ℕ) (hn : n ∈ classicFive) :
+-    ¬ Covers (classicFive.erase n) := by
+-  have hadm : Admissible (classicFive.erase n) :=
+-    classicFive_admissible.mono (Finset.erase_subset n classicFive)
+-  intro hc
+-  have hfinite := (covers_iff_finiteCovers hadm).mp hc
+-  simp only [classicFive, Finset.mem_insert, Finset.mem_singleton] at hn
+-  rcases hn with rfl | rfl | rfl | rfl | rfl
+-  · exact classicFive_delete_two_not_finite hfinite
+-  · exact classicFive_delete_three_not_finite hfinite
+-  · exact classicFive_delete_four_not_finite hfinite
+-  · exact classicFive_delete_six_not_finite hfinite
+-  · exact classicFive_delete_twelve_not_finite hfinite
++  intro h
++  exact classicFive_delete_not_cover 12 (by decide)
++    ((covers_iff_finiteCovers (classicFive_admissible.mono (Finset.erase_subset _ _))).mpr h)
+ 
+ /-- Kernel-checked version of the finite witness accepted by the independent
+ Rust and Python gates. -/
+--- a/Research/PrimeGrid.lean
++++ b/Research/PrimeGrid.lean
+@@ -1,3 +1,4 @@
++import Mathlib.Data.Nat.ChineseRemainder
+ import Research.PrimeDigits
+ import Research.Simpson
+ 
+--- a/Research/SimpleFrame.lean
++++ b/Research/SimpleFrame.lean
+@@ -78,10 +78,12 @@
+     (howner : ∀ x, x.1 ∈ F x) (x : FinLayerIndex p) :
+     Fixed (FinBox p) (framePlane p hp F x) = F x := by
+   ext j
++  rw [Fixed, Finset.mem_filter]
++  simp only [Finset.mem_univ, true_and]
+   by_cases hji : j = x.1
+   · subst j
+-    simp [Fixed, framePlane, howner x]
+-  · simp [Fixed, framePlane, hji]
++    simp [framePlane, howner x]
++  · by_cases hj : j ∈ F x <;> simp [framePlane, hji, hj]
+ 
+ lemma framePlane_injective (p : ι → ℕ) (hp : ∀ i, 2 ≤ p i)
+     (F : FinLayerIndex p → Finset ι)
+--- a/Research/CountingBounds.lean
++++ b/Research/CountingBounds.lean
+@@ -47,8 +47,10 @@
+   have hcard := Fintype.card_le_of_injective (candidateEmbedding k)
+     (candidateEmbedding k).injective
+   rw [← Nat.card_eq_fintype_card] at hcard
+-  simpa [candidateSets, Fintype.card_coe, Finset.card_powersetCard,
+-    Nat.card_Icc] using hcard
++  calc
++    _ ≤ Fintype.card ↥(candidateSets k) := hcard
++    _ = (candidateSets k).card := Fintype.card_coe _
++    _ = _ := by simp [candidateSets,Finset.card_powersetCard,Nat.card_Icc]
+ 
+ /-- The cardinal-valued count in the faithful vocabulary is finite and is the
+ natural count cast to a cardinal. -/
+--- a/Research/CountReduction.lean
++++ b/Research/CountReduction.lean
+@@ -1,3 +1,4 @@
++import Mathlib.Combinatorics.Pigeonhole
+ import Research.CountMonotone
+ import Research.Finite
+ 
+--- a/Research/PrefixFrame.lean
++++ b/Research/PrefixFrame.lean
+@@ -53,7 +53,8 @@
+       some (finZero (digitBase p m) (fun v => hp2 v.1) u) else none
+   have hmem : u ∈ PrefixCode.coords p m
+       (anchorCode p m (positive p hp2) a ha) ↔ u.2.1 < a u.1 := by
+-    simp [PrefixCode.coords, anchorCode]
++    rw [PrefixCode.coords, Finset.mem_filter]
++    simp [anchorCode]
+   by_cases hu : u.2.1 < a u.1
+   · rw [if_pos hu, if_pos (hmem.mpr hu)]
+     congr 2
+@@ -76,19 +77,21 @@
+     else if u ∈ PrefixCode.coords p m (layerCode p m hp2 x a ha) then
+       some (finZero (digitBase p m) (fun v => hp2 v.1) u) else none
+   have hmem : u ∈ PrefixCode.coords p m (layerCode p m hp2 x a ha) ↔
+-      u.2.1 < a u.1 := by simp [PrefixCode.coords, layerCode]
++      u.2.1 < a u.1 := by
++    rw [PrefixCode.coords, Finset.mem_filter]
++    simp [layerCode]
+   by_cases hu : u = x.1
+   · subst u
+     have hxfix : x.1.2.1 < a x.1.1 := hmem.mp howner
+     rw [if_pos hxfix]
+     simp only [dif_pos rfl]
+     congr 2
+-    simp [layerPoint]
++    simp [layerPoint] <;> rfl
+   · rw [dif_neg hu]
+     by_cases hfix : u.2.1 < a u.1
+     · rw [if_pos hfix, if_pos (hmem.mpr hfix)]
+       congr 2
+-      simp [layerPoint, hu, finZero]
++      simp [layerPoint, hu, finZero] <;> rfl
+     · rw [if_neg hfix, if_neg (fun h => hfix (hmem.mp h))]
+       rfl
+ 
+--- a/Research/IntegerTagFrame.lean
++++ b/Research/IntegerTagFrame.lean
+@@ -1,3 +1,7 @@
++import Mathlib.NumberTheory.Harmonic.Bounds
++import Mathlib.Analysis.Complex.ExponentialBounds
++import Mathlib.NumberTheory.Padics.PadicVal.Basic
++import Mathlib.NumberTheory.Harmonic.Defs
+ import Research.PrefixFrame
+ import Research.QuantitativeFrame
+ 
+@@ -330,13 +334,13 @@
+ 
+ lemma layerSupport_owner (x t : ℕ) (hx : 2 ≤ x) (ht : 0 < t)
+     (z : Layer x t) : z.1 ∈ layerSupport x t hx ht z := by
+-  simp [layerSupport, tagCode, PrefixCode.coords, layerCode,
+-    frameExponent_owner]
++  apply Finset.mem_filter.mpr
++  exact ⟨Finset.mem_univ _, frameExponent_owner x t hx ht z⟩
+ 
+ lemma lastLayer_support_univ (x t : ℕ) (hx : 2 ≤ x) (ht : 0 < t) :
+     layerSupport x t hx ht (lastLayer x t hx ht) = Finset.univ := by
+   ext u
+-  simp [layerSupport, tagCode, PrefixCode.coords, layerCode, frameExponent,
++  simp [layerSupport, tagCode, PrefixCode.coords, Finset.mem_filter, layerCode, frameExponent,
+     lastLayer]
+ 
+ lemma frameSupports_left (x t : ℕ) (hx : 2 ≤ x) (ht : 0 < t) :
+@@ -346,7 +350,7 @@
+   intro z v hv
+   rw [mem_leftSet]
+   have hv' : v.2.1 < frameExponent x t hx ht z v.1 := by
+-    simpa [layerSupport, tagCode, PrefixCode.coords, layerCode] using hv
++    exact (Finset.mem_filter.mp hv).2
+   exact frameExponent_coord_le_owner x t hx ht z v hv'
+ 
+ lemma labelNumber_eq_of_same_owner_support_eq
+@@ -455,8 +459,9 @@
+ 
+ lemma last_mem_anchorSupport (x t : ℕ) (hx : 2 ≤ x) (ht : 0 < t) :
+     lastCoord x t hx ht ∈ anchorSupport x t := by
+-  simp [anchorSupport, anchorCodeIT, PrefixCode.coords, anchorCode,
+-    anchorExponent, lastCoord, digitCount, hx, ht]
++  apply Finset.mem_filter.mpr
++  refine ⟨Finset.mem_univ _, ?_⟩
++  simp [anchorCodeIT, anchorCode, anchorExponent, lastCoord, digitCount, hx, ht]
+ 
+ /-- The odd prime 3 supplies a coordinate outside the binary anchor. -/
+ def threeBlock (x : ℕ) (hx : 3 ≤ x) : Block x :=
+@@ -473,8 +478,9 @@
+ 
+ lemma threeCoord_not_anchor (x t : ℕ) (hx : 3 ≤ x) :
+     threeCoord x t hx ∉ anchorSupport x t := by
+-  simp [threeCoord, anchorSupport, anchorCodeIT, PrefixCode.coords,
+-    anchorCode, anchorExponent]
++  intro h
++  have bad := (Finset.mem_filter.mp h).2
++  simpa [threeCoord, anchorCodeIT, anchorCode, anchorExponent] using bad
+ 
+ lemma layerSupport_ne_anchor (x t : ℕ) (hx : 3 ≤ x) (ht : 0 < t)
+     (z : Layer x t) :
+@@ -493,7 +499,7 @@
+   have hzlast : z.1 = lastCoord x t hx2 ht :=
+     coordKey_injective (le_antisymm hzleKey hlastleKey)
+   have hthreeLayer : threeCoord x t hx ∈ layerSupport x t hx2 ht z := by
+-    simp [layerSupport, tagCode, PrefixCode.coords, layerCode, frameExponent,
++    simp [layerSupport, tagCode, PrefixCode.coords, Finset.mem_filter, layerCode, frameExponent,
+       hzlast, threeCoord]
+   rw [hEq] at hthreeLayer
+   exact threeCoord_not_anchor x t hx hthreeLayer
