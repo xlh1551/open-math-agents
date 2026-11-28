@@ -1,0 +1,7 @@
+'UnitaryFermatCore.fermat_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFermatCore.below_2100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFermatMultiplicity.fermat_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFermatMultiplicity.second_even_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+c88af979d28ccce304abea43468c86a1c1bd903a92925ec6a2064b4c44c5a838  UnitaryFermatMultiplicity.lean
