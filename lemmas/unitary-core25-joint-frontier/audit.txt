@@ -1,0 +1,7 @@
+'UnitaryJoint.force31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryJoint.force37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryJoint.exact_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryJoint.count_profiles' does not depend on any axioms
+'UnitaryJoint.context_of_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryJoint.five_spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryJoint.consequences' depends on axioms: [propext, Classical.choice, Quot.sound]
