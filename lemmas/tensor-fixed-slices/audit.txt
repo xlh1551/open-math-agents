@@ -13,3 +13,8 @@ Lean 4.33.1. Exact kernel axiom reports.
 'TensorFixedSlice.eight_list' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorFixedSlice.eight_of_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorFixedSlice.nine_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'TensorFixedSlice.next_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.jump_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.jump_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.no_jump' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -17,9 +17,18 @@ Put D=2m+n−1, N=nm(m+1), L=n(2m+3−n) and E=n(n−1)(n−3). Direct expansion
 
 Both lists are checked by the Lean kernel. The theorem eight_of_seeds states all the hypotheses sufficient for the eight-slice family. Constructing the configurations at these sizes remains a separate mathematical task. The original problem allows the first dimension to vary.
 
+## Compute the next starting size directly
+
+TensorFixedSliceJump.lean proves how to skip every size up to the next change. At a current size m let s=4r(m)−L−4. If s is positive, the first change is exactly t two-step increments later, where t is the ceiling of max(0, ceil(E/s)−D) divided by four. All earlier increments raise the count by n. If s≤0 and n>3, there are no further changes on that parity class.
+
+    python3 list-tensor-anchors.py 8 9
+    python3 list-tensor-anchors.py --summary 1000
+
+The algorithm agreed with an exhaustive scan for all slice counts from 3 through 60. For 1,000 slices it lists 30,061 starting sizes, with the last at 124,499,877.
+
 ## Lean sources
 
-Compile TensorFixedSliceTail.lean, TensorFixedSliceAnchors.lean and TensorFixedSliceLists.lean in that order with the pinned Lean 4.33.1 toolchain. Add the compiled six-slice growth package containing TensorSixPropagation to LEAN_PATH. The proof uses the rectangular growth and width-two crossing theorems from that package. The checked declarations and their axiom reports are in audit.txt.
+Compile TensorFixedSliceTail.lean, TensorFixedSliceAnchors.lean TensorFixedSliceLists.lean and TensorFixedSliceJump.lean in that order with the pinned Lean 4.33.1 toolchain. Add the compiled six-slice growth package containing TensorSixPropagation to LEAN_PATH. The proof uses the rectangular growth and width-two crossing theorems from that package. The checked declarations and their axiom reports are in audit.txt.
 
 Friedland posed the generic rank problem. Mattdorman proved the rectangular growth and crossing results and developed the project’s consecutive-format reduction. The uniform counting formula, finite cutoff, starting-size theorem and checked lists here are by xlh1551.
 
