@@ -1,0 +1,3 @@
+341609 bytes; lint passed; exact H3 declaration extracted.
+Exact target guard and standard axiom audit passed.
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

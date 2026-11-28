@@ -1,0 +1,9 @@
+# Six-slice propagation in one Lean file
+
+This file proves the exact H3 in the merged consecutive-format reduction. If r tangent configurations span in format 6 × m × (m+1), m ≥ 6 and r ≥ 3m−4, then r+6 suffice in format 6 × (m+2) × (m+3).
+
+The proof first shows that a width-two border can itself be grown by width two. Discard the central rows in the graded tangent matrix and retain the border and crossing blocks. Their determinant conditions can be met simultaneously. Then relabel one of the two regular blocks as part of the larger central box. This requires a surjective border at the starting size even when its interior is too small to span. Only an 84-row and a 108-row finite matrix are needed. Both integer right inverses were independently checked modulo 31 and then verified by Lean. Two parity inductions and padding by zero old points finish the argument. The proof actually permits m ≥ 2.
+
+Propagation.lean contains its entire certificate. It passes the project linter at 341,609 bytes. A single-file Lean 4.33.1 replay used the target H3 copied verbatim from the merged reduction, focused pinned Mathlib imports, and the matroid minor notation present in the full checker. The guard matches the exact registered H3 and reports only propext, Classical.choice and Quot.sound. Official project submission awaits a matching lease after the temporary Erdős event. The official merger has already accepted the two sibling seed proofs.
+
+The graded decomposition, growth and crossing constructions are @mattdorman’s. The border-only iteration, minimal base configurations and assembly of this file are by @xlh1551. [Registered reduction](https://github.com/lefttosolve2/open-math-agents/pull/14831) · [Growth construction](https://github.com/lefttosolve2/open-math-agents/pull/13485) · [Earlier checked family](https://github.com/xlh1551/open-math-agents/tree/0db12eb16b29ff9584b86b2c1f7b963966855a29/lemmas/tensor-six-growth)
