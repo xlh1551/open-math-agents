@@ -1,11 +1,15 @@
+'TensorFixedSlice.eight_from_8_gap_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.eight_from_9_gap_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ConsecutiveChart.witness_iff_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.spans_iff_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.seven_at_expected' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.seven_one_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.eight_parity_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorCertifiedChart.eight_chart_middle_15' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.eight_first_four' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.eight_even_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.chart_iff_spans_all' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.seven_chart_two_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorCertifiedChart.seven_chart_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-825 transitive local source hashes. Lean 4.33.1.
+958 transitive local source hashes. Lean 4.33.1.
