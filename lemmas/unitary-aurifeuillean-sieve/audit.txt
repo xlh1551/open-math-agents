@@ -1,0 +1,6 @@
+'UnitaryResidues.nine_or_even_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryResidues.prime_divisor_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryResidues.exponent_mod_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryResidues.six_sieve_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryResidues.residual_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryResidues.excludes_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
