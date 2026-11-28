@@ -1,0 +1,5 @@
+import OMAReductions.R_Arxiv_0805_3777_isGenericRank_of_le_critical_R1_H2_R1_H3_R1_H1_R1_H2_R1_H4_R1
+import TensorAllSliceGrowth
+theorem OMA.solution : OMA.R_Arxiv_0805_3777_isGenericRank_of_le_critical_R1_H2_R1_H3_R1_H1_R1_H2_R1_H4_R1.H2 := TensorAllSliceGrowth.full_growth
+example : _root_.OMA.R_Arxiv_0805_3777_isGenericRank_of_le_critical_R1_H2_R1_H3_R1_H1_R1_H2_R1_H4_R1.H2 := _root_.OMA.solution
+#print axioms OMA.solution

@@ -1,0 +1,17 @@
+Lean 4.33.1.
+'TensorSliceBlock.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.specialized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.hits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.Numeric.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.Numeric.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.to_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.add_foreign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.merge_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.border_of_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSliceBlock.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorAllSliceGrowth.all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorAllSliceGrowth.full_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+main blob 20606c4379570966f592e53042f84b7d2d1d82bd H2 SHA256 8b80fb7372cc02053955436e61283b8e5b2a83afebcd6ce3f6e1b8fa76ee5716 checked registered declaration
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
