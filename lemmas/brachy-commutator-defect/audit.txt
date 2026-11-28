@@ -8,3 +8,6 @@ Lean 4.33.1, pinned Mathlib. The included H1 is verbatim from merged reduction #
 'BrachyLie.defect_annihilates_image_commutators' depends on axioms: [propext]
 'BrachyLie.additive_of_regular_commutator' depends on axioms: [propext]
 'BrachyLie.additive_of_noncommuting_range' depends on axioms: [propext]
+'BrachyLie.defect_centralizes_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrachyLie.defect_generated_product_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrachyLie.additive_of_prime_generated_target' depends on axioms: [propext, Classical.choice, Quot.sound]
