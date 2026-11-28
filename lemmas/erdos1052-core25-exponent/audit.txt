@@ -1,0 +1,5 @@
+'UnitaryFiveLeaf.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFiveLeaf.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryJoint.Full.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryJoint.Full.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
