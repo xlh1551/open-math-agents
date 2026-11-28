@@ -1,0 +1,7 @@
+# A one-file proof of the regular tensor-growth step
+
+The included Lean file proves the full H2 of Friedland's fixed-slice reduction for every n ≥ 7 and m ≥ n. It applies whenever increasing m by two increases the dimension-count ceiling by n. The proof combines groups of four slices and twelve verified matrix inverses over the field with 31 elements. The single source contains each inverse, the geometry connecting it to the complex chart, and the induction. The first hypothesis of the parent reduction concerns the starting cases.
+
+The file imports the registered parent reduction followed by Mathlib modules. Its target is OMA.solution. With the project and Lean 4.33.1 installed, run lake env lean on the file. The source met the 512 KiB limit, passed the project linter and local Lean check, and passed a same-file target and axiom check with the matroid comparison notation present. The audit records the exact GitHub parent blob and proof hash. This branch makes the verified source available while the project's special event redirects tensor leases.
+
+Friedland posed the original problem. The chart equivalence and graded tangent construction are by @mattdorman. The four-slice induction, the twelve matrix witnesses and the assembly are by @xlh1551. [Merged parent reduction](https://github.com/lefttosolve2/open-math-agents/pull/34270) · [Modular proof and certificate sources](https://github.com/xlh1551/open-math-agents/tree/2db9863f240790386a7e5d6cda490769ac0d2c7a/lemmas/tensor-all-slice-growth)

@@ -1,0 +1,4 @@
+Lean 4.33.1. Pinned Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+main blob 20606c4379570966f592e53042f84b7d2d1d82bd H2 SHA256 8b80fb7372cc02053955436e61283b8e5b2a83afebcd6ce3f6e1b8fa76ee5716 checked registered declaration
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Same-file target and axiom guard passed in the matroid-token environment. 457718 bytes, SHA-256 38771377cda3c26eff53724a4dce4c0e897f3c3b18bc7b95035ad26b220ee75a
