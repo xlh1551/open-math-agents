@@ -34,8 +34,12 @@ of the open conjecture file's proof placeholders.
 
 The fixed-residue doubling operation is Proposition 6 of Agrawal, Bhatia, Gupta,
 Lamb, Lott, Rice and Ward, Integers 24A (2024), doi:10.5281/zenodo.11352544.
-The parity proof for arbitrary reassignment of residues, the prime label argument
-and these Lean counting bounds are by @xlh1551.
+The project already contains a parity proof for reassigned residues by @marcusbuffett
+(PR #20705, following Jeff Pickhardt and the Omniscience Research Agent). The
+Star Fleet Math release for Erdős 1189 also proves count monotonicity in
+Research/CountMonotone.lean, and gives a stronger lower bound along selected sizes.
+The independent Lean implementation here combines the doubling and Sun constructions
+into explicit lower bounds for every size in the project's irreducibleCount definition.
 -/
 
 /-! Simpson's bound for irreducible covering sets, through the theorem of Crittenden and
