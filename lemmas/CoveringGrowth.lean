@@ -7,6 +7,7 @@ import Mathlib.Data.Int.ModEq
 import Mathlib.Data.List.Sublists
 import Mathlib.Data.Nat.ModEq
 import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.NumberTheory.Chebyshev
 import Mathlib.NumberTheory.Divisors
 import Mathlib.NumberTheory.PrimeCounting
 import Mathlib.Order.Interval.Finset.Nat
@@ -21,7 +22,8 @@ import Mathlib.Tactic.Ring
 
 Let I(k) count irreducible covering sets of k distinct moduli as in Erdős problem 1189.
 For every k, I(k) + 1 is at least the number of primes up to (k+1)/2. In particular,
-I(k) tends to infinity. The proof starts with Sun's example for each odd prime p,
+I(k) tends to infinity. For every k ≥ 12, Chebyshev’s explicit prime bound gives
+I(k) ≥ k log(2) / (8 log(k)). The proof starts with Sun's example for each odd prime p,
 which has exactly 2p−1 moduli, then doubles it until it has size k. The odd prime
 p remains detectable in the final set, so different primes yield different sets.
 
@@ -629,5 +631,50 @@ theorem irreducibleCount_tendsto : Tendsto irreducibleCount atTop atTop := by
   have large := hb ((k+1)/2) (by omega)
   have bound := primeCounting_lower k
   omega
+
+end Erdos1189.Enumeration
+
+namespace Erdos1189.Enumeration
+
+private theorem square_succ_bound (n : ℕ) (hn : 6 ≤ n) : (n+1)^2 ≤ 2^n := by
+  induction n, hn using Nat.le_induction with
+  | base => decide
+  | succ n hn ih =>
+    rw [pow_succ (2:ℕ) n]
+    nlinarith [Nat.mul_le_mul hn hn]
+
+/-- An explicit lower bound on the count of irreducible covering sets. -/
+theorem count_lower_real (k : ℕ) (hk : 12 ≤ k) :
+    ((k:ℝ)*Real.log 2)/(8*Real.log k) ≤ irreducibleCount k := by
+  let n := (k+1)/2
+  have nLarge : 6 ≤ n := by dsimp [n]; omega
+  have nk : n ≤ k := by dsimp [n]; omega
+  have kn : k ≤ 2*n := by dsimp [n]; omega
+  have ln : 0 < Real.log (n:ℝ) := Real.log_pos (by exact_mod_cast (show 1 < n by omega))
+  have lk : 0 < Real.log (k:ℝ) := Real.log_pos (by exact_mod_cast (show 1 < k by omega))
+  have l2 : 0 < Real.log 2 := Real.log_pos (by norm_num)
+  have sublinear : 2 * Real.log ((n:ℝ)+1) ≤ n*Real.log 2 := by
+    have est : (((n:ℝ)+1)^2) ≤ (2:ℝ)^n := by exact_mod_cast square_succ_bound n nLarge
+    have lh := Real.log_le_log (by positivity) est
+    simpa [Real.log_pow] using lh
+  have pc := Chebyshev.pi_ge n
+  have scaled := (div_le_iff₀ ln).mp pc
+  have primeEst : Nat.primeCounting n ≤ irreducibleCount k + 1 := primeCounting_lower k
+  have positive : 1 ≤ irreducibleCount k := by
+    have pc2 := Nat.monotone_primeCounting (show 3 ≤ n by omega)
+    have : Nat.primeCounting 3 = 2 := by decide
+    omega
+  have double : (Nat.primeCounting n : ℝ) ≤ 2*irreducibleCount k := by
+    exact_mod_cast (show Nat.primeCounting n ≤ 2*irreducibleCount k by omega)
+  have logle : Real.log (n:ℝ) ≤ Real.log (k:ℝ) :=
+    Real.log_le_log (by positivity) (by exact_mod_cast nk)
+  have prod := calc
+    (Nat.primeCounting n:ℝ) * Real.log n ≤ (2*irreducibleCount k : ℝ) * Real.log n :=
+      mul_le_mul_of_nonneg_right double ln.le
+    _ ≤ (2*irreducibleCount k : ℝ) * Real.log k := mul_le_mul_of_nonneg_left logle (by positivity)
+  have half : (k:ℝ) * Real.log 2 ≤ (2*n:ℝ) * Real.log 2 :=
+    mul_le_mul_of_nonneg_right (by exact_mod_cast kn) l2.le
+  apply (div_le_iff₀ (by positivity : 0 < 8*Real.log k)).mpr
+  linarith only [half,prod,sublinear,scaled]
 
 end Erdos1189.Enumeration
