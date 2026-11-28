@@ -1,0 +1,11 @@
+'Erdos1189.Enumeration.fiveExtension' does not depend on any axioms
+'Erdos1189.Enumeration.certifiedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.choose_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.at_least_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.classify_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.irreducible_count_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.irreducible_count_below_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.largestModulus_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.maxReciprocalSum_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.irreducibleCount_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1189.Enumeration.exists_iff_at_least_five' depends on axioms: [propext, Classical.choice, Quot.sound]
