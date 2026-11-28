@@ -6,6 +6,14 @@ For each fixed n from 7 through 12 and every m ≥ n, the anchored difference ch
 
 For every even m ≥ 8 and every 8 ≤ m < 33, the generic complex rank of 8 × m × (m+1) equals the ceiling of 8m(m+1)/(2m+7). For nine slices, every m ≥ 9 has generic rank between the dimension count and four above it. These generic-rank theorems hold for any ordering of the axes.
 
+The final 8 × 33 × 34 seed also passes. The dimension formula therefore holds for every middle dimension m ≥ 8.
+
+The 9 × 11 × 12 seed has generic rank 40. Along m = 11 + 2t the generic rank is at most 40 + 9t.
+
+The 9 × 12 × 13 seed has generic rank 44. Along m = 12 + 2t the generic rank is at most 44 + 9t.
+
+The 9 × 15 × 16 seed has generic rank 57. Along m = 15 + 2t the generic rank is at most 57 + 9t.
+
 The problem comes from Friedland. The generic upper and lower criteria, the anchored chart equivalence and the original graded tangent construction are by @mattdorman. The relative propagation proof, the small matrices, and the arithmetic and geometric assembly here are by @xlh1551. [Registered reduction](https://github.com/lefttosolve2/open-math-agents/pull/34270) · [Chart equivalence](https://github.com/lefttosolve2/open-math-agents/pull/14831) · [Graded construction](https://github.com/lefttosolve2/open-math-agents/pull/13485)
 
 For reproduction, use Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. Build the preceding six-slice package and the earlier linked dependencies. Put the compiled module directories on LEAN_PATH, then run python replay.py in this directory. The manifest lists SHA-256 hashes for each additional certificate module. [Preceding package](https://github.com/xlh1551/open-math-agents/tree/807c7490f3b3a7f8cc1e4f0af573db7013437956/lemmas/tensor-six-five-gaps)
