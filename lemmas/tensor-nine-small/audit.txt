@@ -1,0 +1,17 @@
+'TensorFixedSlice.of_earlier_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.nine_small_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.nine_small_two_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+9x9x10, 32 points, 810 independent rows. Selected determinant is odd.
+9x10x11, 36 points, 990 independent rows. Selected determinant is odd.
+9x11x12, 40 points, 1188 independent rows. Selected determinant is odd.
+9x12x13, 44 points, 1404 independent rows. Selected determinant is odd.
+9x15x16, 57 points, 2160 independent rows. Selected determinant is odd.
+9x18x19, 70 points, 3078 independent rows. Selected determinant is odd.
+
+Base 9: 378x416, modular inverse verified; all 378 packed integer identities exact.
+Base 10: 414x450, modular inverse verified; all 414 packed integer identities exact.
+Base 11: 450x484, modular inverse verified; all 450 packed integer identities exact.
+Base 12: 486x518, modular inverse verified; all 486 packed integer identities exact.
+Base 15: 594x624, modular inverse verified; all 594 packed integer identities exact.
+Base 18: 702x730, modular inverse verified; all 702 packed integer identities exact.
