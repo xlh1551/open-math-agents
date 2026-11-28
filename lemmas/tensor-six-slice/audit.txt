@@ -1,10 +1,17 @@
 'TensorModularMinor.surjective_of_binary_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorModularMinor.tangent_spans_of_binary_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorModularMinor.spans_of_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.spans_of_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorModularMinor.Seed6.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorModularMinor.Seed6.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorModularMinor.Seed7.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TensorModularMinor.Seed7.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.Fast20.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.Fast20.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.Fast21.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.Fast21.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.first_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 6x6x7, 15 points, 252 independent rows. Selected determinant is odd.
 6x7x8, 18 points, 336 independent rows. Selected determinant is odd.
