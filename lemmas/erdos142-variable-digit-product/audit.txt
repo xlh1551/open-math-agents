@@ -1,0 +1,9 @@
+Lean 4.33.1, pinned Mathlib.
+'Erdos142DigitProduct.fiber_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142DigitProduct.product_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142DigitProduct.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142DigitProduct.maxCard_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142DigitProduct.iterated_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142DigitProduct.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142DigitProduct.partial_last_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142DigitProduct.finite_seed_at_size' depends on axioms: [propext, Classical.choice, Quot.sound]
