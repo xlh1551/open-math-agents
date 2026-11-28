@@ -1,0 +1,16 @@
+'TensorModularMinor.surjective_of_binary_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.tangent_spans_of_binary_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.spans_of_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.Seed6.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.Seed6.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.Seed7.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorModularMinor.Seed7.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+6x6x7, 15 points, 252 independent rows. Selected determinant is odd.
+6x7x8, 18 points, 336 independent rows. Selected determinant is odd.
+6x20x21, 56 points, 2520 independent rows. Selected determinant is odd.
+6x21x22, 59 points, 2772 independent rows. Selected determinant is odd.
+Verified full rectangular right inverse for 6 6 7
+Verified full rectangular right inverse for 6 7 8
+Verified full rectangular right inverse for 6 20 21
+Verified full rectangular right inverse for 6 21 22
