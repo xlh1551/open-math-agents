@@ -1,0 +1,21 @@
+Kernel-checked conditional geometric theorem and uniform overhead bounds
+'TensorFixedSlice.exact_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.eight_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.bounded_from_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorFixedSlice.eventual_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Independent finite matrix computations
+8x8x9, 26 points, 576 independent rows. Selected determinant is odd.
+8x9x10, 29 points, 720 independent rows. Selected determinant is odd.
+8x10x11, 33 points, 880 independent rows. Selected determinant is odd.
+8x14x15, 48 points, 1680 independent rows. Selected determinant is odd.
+8x15x16, 52 points, 1920 independent rows. Selected determinant is odd.
+8x32x33, 119 points, 8448 independent rows. Selected determinant is odd.
+8x33x34, 123 points, 8976 independent rows. Selected determinant is odd.
+Base 8: 304x336, modular inverse verified; all 304 packed integer identities exact.
+Base 9: 336x364, modular inverse verified; all 336 packed integer identities exact.
+Base 10: 368x396, modular inverse verified; all 368 packed integer identities exact.
+Base 14: 496x520, modular inverse verified; all 496 packed integer identities exact.
+Base 15: 528x552, modular inverse verified; all 528 packed integer identities exact.
+Base 32: 1072x1092, modular inverse verified; all 1072 packed integer identities exact.
+Base 33: 1104x1124, modular inverse verified; all 1104 packed integer identities exact.
