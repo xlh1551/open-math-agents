@@ -1,0 +1,11 @@
+# A full-rank tangent witness for 10 × 154 × 155
+
+The 753 explicit rank-one points in points.json give tangent rank 238,700 modulo two. This is the full ambient dimension. A nonzero minor modulo two has odd integer determinant, hence remains nonzero over the complex numbers. By the tangent criterion the generic complex rank is at most 753. The dimension bound gives the reverse inequality, since 752 × 317 = 238384 < 238700.
+
+**Verification status.** An integer-bitset column elimination found this witness. The standalone Python verifier independently rebuilds the rows from just the point coordinates and checks the result by exact arithmetic over the field of two elements. Run `python verify.py`. The accompanying Lean file proves the general linear-algebra criterion for combining local and shared columns, with the axiom report in audit.txt. Formal verification of the numerical witness in the Lean kernel is still open.
+
+**Reading the coordinates.** The coordinate order for the computation is 10 × 155 × 154. Low-order bits correspond to low coordinate indices. The 155 middle coordinates are partitioned into a group of eight with 38 points and 21 groups of seven with 34 points apiece. The first 752 points have middle vector supported in their own group. Their first and last vectors are given by the x and z arrays. The final point has x = z = e₀, and its middle vector concatenates the mixed_y entries of all the groups.
+
+The variations of the middle factors can be taken independently in each group for all 753 points. For the first 752 points, variations of their first and last factors are local to their group. Those block-specific columns have total rank 238,539. The remaining variations of the common point supply 161 independent directions. Its first-coordinate variations in the directions of x and z are already included among the middle variations. The other 162 columns suffice. Distinct blocks use disjoint local parameters, so their row eliminations can be combined using just a 162-column residual matrix.
+
+@xlh1551 produced the witness, independent row checker and the Lean block criterion. The project’s tangent-to-complex-rank bridge is due to @mattdorman and contributors. The registered reduction ranges over all first dimensions at least seven.

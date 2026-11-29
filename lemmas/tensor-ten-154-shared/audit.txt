@@ -1,0 +1,31 @@
+independent row check 1 local pivots 12180 new shared directions 140
+independent row check 2 local pivots 10779 new shared directions 1
+independent row check 3 local pivots 10779 new shared directions 1
+independent row check 4 local pivots 10779 new shared directions 1
+independent row check 5 local pivots 10779 new shared directions 1
+independent row check 6 local pivots 10779 new shared directions 1
+independent row check 7 local pivots 10779 new shared directions 1
+independent row check 8 local pivots 10779 new shared directions 1
+independent row check 9 local pivots 10779 new shared directions 1
+independent row check 10 local pivots 10779 new shared directions 1
+independent row check 11 local pivots 10779 new shared directions 1
+independent row check 12 local pivots 10779 new shared directions 1
+independent row check 13 local pivots 10779 new shared directions 1
+independent row check 14 local pivots 10779 new shared directions 1
+independent row check 15 local pivots 10779 new shared directions 1
+independent row check 16 local pivots 10779 new shared directions 1
+independent row check 17 local pivots 10779 new shared directions 1
+independent row check 18 local pivots 10779 new shared directions 1
+independent row check 19 local pivots 10779 new shared directions 1
+independent row check 20 local pivots 10779 new shared directions 1
+independent row check 21 local pivots 10779 new shared directions 1
+independent row check 22 local pivots 10779 new shared directions 1
+Block-specific rank 238539 shared rank 161 total 238700
+
+Pinned Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+'TensorSharedResidual.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorSharedResidual.quotient_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+514fe7de25f65b40675373465fcaa091cbba88d1cba5e5d6abb34934ae312875  points.json
+7bb3e5d96eff1532de1a233a54fb0dfe0decde50d2a98b6cbb05d7dce9609a9c  verify.py
+418a07d6bdfc5f79bf76a3cb6fbd8c365a901b808b7d985360f43290b7fac282  TensorSharedResidual.lean
