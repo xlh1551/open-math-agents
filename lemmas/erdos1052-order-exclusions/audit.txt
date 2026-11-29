@@ -1,0 +1,6 @@
+Pinned Lean 4.33.1.
+377dfb62425a1f7c36048a3fdbd88f58634cc74dcabff686f3089a6fdb479d96  FiveBothDivisorExclusions.lean
+'FiveBothExclusions.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+5cbf34dabc44f47324c67fd27090c8a4a05692239723edb1cf59a6a110820fa7  FiveBothFurtherExclusions.lean
+'FiveBothFurtherExclusions.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothFurtherExclusions.size' does not depend on any axioms
