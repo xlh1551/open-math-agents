@@ -1,4 +1,4 @@
-import FiveNoFiveResult
+import FiveNoFiveForced
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -88,3 +88,23 @@ import FiveNoFiveResult
 #print axioms FiveNoFive.level79_10
 #print axioms FiveNoFive.level79_13
 #print axioms FiveNoFive.level79_14
+#print axioms FiveNoFive.smooth_residue_obstruction
+#print axioms FiveNoFive.level_divisor
+#print axioms FiveNoFive.exp19_4096
+#print axioms FiveNoFive.seven_dvd
+#print axioms FiveNoFive.unique_parent_of_seven
+#print axioms FiveNoFive.exp17_512
+#print axioms FiveNoFive.finite_geom
+#print axioms FiveNoFive.smooth_mass
+#print axioms FiveNoFive.forest_tail
+#print axioms FiveNoFive.terminal_mass
+#print axioms FiveNoFive.high_reciprocal
+#print axioms FiveNoFive.low_table
+#print axioms FiveNoFive.bound_from_table
+#print axioms FiveNoFive.known_smooth
+#print axioms FiveNoFive.product_basis
+#print axioms FiveNoFive.forced41m31
+#print axioms FiveNoFive.forced41m37
+#print axioms FiveNoFive.forced53m31
+#print axioms FiveNoFive.forced53m37
+#print axioms FiveNoFive.forced_31_37
