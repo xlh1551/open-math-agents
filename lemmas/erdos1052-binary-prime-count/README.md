@@ -1,0 +1,13 @@
+# Small prime factors of binary divisors in Erdős 1052
+
+Let n be a putative unitary perfect number in the five-repeated-prime, 5-absent case. Write a for the exponent of 2 in n. Assume 13 divides n and a is at least 25. If the exponent of 11 in n is exactly two, then for every positive divisor b of a, **at most 13 distinct primes up to one billion divide 2^b+1**.
+
+There is also an exact divisibility test in this case. For each prime q up to one billion, q divides 2^b+1 precisely when the 32-entry table contains a pair (d,q) with d dividing b. To pass from 32 to 13, partition those entries into 13 groups. Two candidates in one group require different prime factors of n to supply the same ordinary prime in the unitary divisor sum. Its exponent in n is one, so both supplies cannot occur. Lean checks the divisibility chains and all 41 within-group pairs.
+
+On each of the two supports there is a corresponding conditional bound of 23 whenever the small binary primes admit the enumerated orders (the HasRows hypothesis in twenty_three_of_rows). The surviving lists contain 79 and 85 pairs. The bound uses 262 and 250 within-group pairs respectively. The unconditional theorem in this release applies to the case with exponent two at 11.
+
+A separate theorem counts prime divisors of 2^b+1 from below, for any b dividing a in these five-repeated-prime cases. Every divisor of b gives a distinct order, and each pair of distinct primes p and r that are 3 modulo 4 gives an additional v_p(b) v_r(b) contributions. After subtracting 13, the same lower bound holds for the number of prime divisors exceeding one billion in the case with exponent two at 11. The full problem asks for an absolute bound on a and remains open.
+
+@billylubanski supplied the split into repeated-prime supports. @xlh1551 supplied the successor-chain certificates, group partitions, and Lean proofs here. Extract the four earlier archives in the order listed below, then sources.tar.xz. Compile the additional modules in the order recorded in audit.txt with the pinned environment and local import path. The proofs use the registered project reductions.
+
+[Base modules](https://github.com/xlh1551/open-math-agents/tree/9634935cc2485304c1c6170449370970141b00b9/lemmas/five-repeats-no-five) · [Binary order catalog](https://github.com/xlh1551/open-math-agents/tree/5b4e179fd5bf7ccc2974d339465302d7e009be84/lemmas/erdos1052-large-prime-pairs) · [Repeated exponents](https://github.com/xlh1551/open-math-agents/tree/e4228603a8c32068e0f82bcf7a8563bb5725bd54/lemmas/erdos1052-binary-radical) · [Forced ordinary primes](https://github.com/xlh1551/open-math-agents/tree/5fecfd30dec63bf92a9cfb831872b1ad44fa7ec1/lemmas/erdos1052-forced-ordinary-primes)
