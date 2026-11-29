@@ -1,4 +1,4 @@
-import FiveNoFiveBlockConsequences
+import FiveNoFiveSixSources
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -370,3 +370,6 @@ import FiveNoFiveBlockConsequences
 #print axioms FiveNoFive.prime_block_predecessor_primes
 #print axioms FiveNoFive.prime_block_index_coprime
 #print axioms FiveNoFive.six_large_of_low_eleven
+#print axioms FiveNoFive.eleven_shift_squarefree
+#print axioms FiveNoFive.eleven_large_or_two
+#print axioms FiveNoFive.six_large_of_thirteen
