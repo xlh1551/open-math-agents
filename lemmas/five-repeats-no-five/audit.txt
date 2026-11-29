@@ -398,6 +398,10 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'FiveNoFive.four_billion_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.five_billion_with_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.five_billion_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.prime_index_large_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.binary_over_two_million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.mixed_billion_source_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.five_over_two_million' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -1649,4 +1653,6 @@ f2e8e1c33523e527435b06466dec4f200a1aa51191f81c75510f91cc417fe203  FiveBillionRow
 d0034ec703e0c900a7def4bcc88defc8f2bfffe35ff7668886fb2337d212cfde  FiveBillionRows17At319488.lean
 db51785f976de31161970347aa6a428e76698704f2844df432b9a4980e0b48db  FiveBillionTable17.lean
 cfd0b0d427ef39d80277b5f6cbb1ea4032d50bd34cb7d18815f1938fdfd74b30  FiveNoFiveBillionAll.lean
-6cd67e1abb3832ce4ca96ac008828b784bc6b26046bb7eed85ef763d1f407f9c  FiveNoFiveAudit.lean
+584fe137847466c84d524c94106a0173ad8126a6f598cd0ff15f440ede72832b  FiveNoFiveBigBinary.lean
+dc23c4b26be57163eedfff5812be3cbf2412d8784e60394868e60bb74f2b0b2b  FiveNoFiveMixedBillion.lean
+4c897f56cecba619899ff33e21fc31230669aa968a61c3df035e7d1d47fc2cd7  FiveNoFiveAudit.lean
