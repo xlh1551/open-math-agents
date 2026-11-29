@@ -1,4 +1,4 @@
-import FiveNoFiveSupplierComplete
+import FiveNoFiveSmallSources
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -218,3 +218,39 @@ import FiveNoFiveSupplierComplete
 #print axioms FiveNoFive.unique_source_of_nonsquare
 #print axioms FiveNoFive.supplier373_lower
 #print axioms FiveNoFive.large_supplier_of_373
+#print axioms FiveNoFive.complementIndex31
+#print axioms FiveNoFive.complementIndex37
+#print axioms FiveNoFive.complementIndex43
+#print axioms FiveNoFive.complementIndex61
+#print axioms FiveNoFive.complementIndex67
+#print axioms FiveNoFive.complementIndex79
+#print axioms FiveNoFive.complementIndex109
+#print axioms FiveNoFive.complementIndex127
+#print axioms FiveNoFive.complementIndex139
+#print axioms FiveNoFive.complementIndex199
+#print axioms FiveNoFive.complementIndex277
+#print axioms FiveNoFive.complementIndex313
+#print axioms FiveNoFive.complementIndex433
+#print axioms FiveNoFive.complementIndex547
+#print axioms FiveNoFive.complementIndex619
+#print axioms FiveNoFive.complementIndex739
+#print axioms FiveNoFive.complementIndex1117
+#print axioms FiveNoFive.complementIndex1123
+#print axioms FiveNoFive.complementIndex1321
+#print axioms FiveNoFive.complementIndex1453
+#print axioms FiveNoFive.complementIndex1471
+#print axioms FiveNoFive.additionalIndex151
+#print axioms FiveNoFive.additionalIndex457
+#print axioms FiveNoFive.additionalIndex613
+#print axioms FiveNoFive.additionalIndex643
+#print axioms FiveNoFive.additionalIndex1327
+#print axioms FiveNoFive.additionalIndex49
+#print axioms FiveNoFive.odd_divisor_ne_two_mod_three
+#print axioms FiveNoFive.block_complement
+#print axioms FiveNoFive.excluded_complement_indices
+#print axioms FiveNoFive.excluded_extra
+#print axioms FiveNoFive.small_prime_index
+#print axioms FiveNoFive.small_divisor_index
+#print axioms FiveNoFive.small_binary_source
+#print axioms FiveNoFive.large_prime_index
+#print axioms FiveNoFive.small_unique_ordinary_source

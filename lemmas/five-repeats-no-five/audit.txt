@@ -219,20 +219,88 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'FiveNoFive.unique_source_of_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.supplier373_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.large_supplier_of_373' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex127' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex139' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex199' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex433' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex547' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex619' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex739' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex1117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex1123' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex1321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex1453' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.complementIndex1471' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.additionalIndex151' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.additionalIndex457' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.additionalIndex613' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.additionalIndex643' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.additionalIndex1327' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.additionalIndex49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.odd_divisor_ne_two_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.block_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.excluded_complement_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.excluded_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.small_prime_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.small_divisor_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.small_binary_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.large_prime_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.small_unique_ordinary_source' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
+4ad140c0eafb612d830135c3afa46c7654d5118f92bcab047f3d426ca487f80e  FermatClosureLucas.lean
+5728dbbc17348a8a94e9346b0c3729ff11c9198c57f42b8ec09fd12ed8cd8fe4  FiveIndexTraceRules.lean
+b06cafe5f36913b256d52ddbaa867222cef2f52d5f88af1deae9bb3f1b395c88  FiveIndexPrimes0.lean
+43b3831fbd8027c4d4f55f00d7c8c5427dae22f17ba8bb498fecb83500e23b44  FiveIndexPrimes8.lean
+544d5d2df0503b176c5752f4386802eba95eaafd73f25793bea659c6aaa3eaeb  FiveIndexPrimes16.lean
+03a3aa95217697c907e3d1347c3f59028c92a22abbced8c60cc515cf435cafe5  FiveIndexPrimes24.lean
+c8f55c1dd21eb00816d32b04e27c632a9b90a952c674c69de4795a33f23a59a6  FiveIndexPrimes32.lean
+a0e0567f65af8b6dc828bb8ba8f1a3602211a5bbb6c0dfa463550151bfc191f7  FiveIndexPrimes40.lean
+24a613f9eb827d4896ef87dccf0a3a122ea8000e5c2a2e383f1b1901b7144090  FiveIndexPrimes48.lean
+f6e8f6cbb4b564d1bfe071d693cda630e4da6093e816c74eb0783b044f1bbc71  FiveIndexPrimes56.lean
+7e392d6dcdf6535eec371408f8f952b5723d1b25f085acaa42143bc96351f6bb  FiveIndexPrimes64.lean
+dfab35fa08fb468ba88f58b06184c06dd0b327cd42657eddfaf7bc221559c97e  FiveIndexPrimes72.lean
+dc8165c4cf6ad2667d6dd996e9f9d58de8ae77fc1135286163389354e659cff9  FiveIndexPrimes80.lean
+3ceef0dbbed6e5183bda24f23b54468ea4f79398364d4ab08667faf8585d3d27  FiveIndexPrimes88.lean
+aed6f4dae52e9139c58ae1ab23e0b87f162a5a6c22bb1d6b3da32b3f8192f8cd  FiveIndexTrace12.lean
+8ebdcb5b1154947aaee0c5169e76794479e91549f8d8c5454b58c5491d612c55  FiveIndexTrace15.lean
+fff5b890fb6d8c6ac47dfce015b49ef9014094d8e096040d01d54bdb353e44ba  FiveIndexTrace9.lean
+e9d86de40ba71c231de2852ecb6c7bd68aa9a6ea9c987e1abed901756512dc6b  FiveIndexPrimes96.lean
+85d44a36df57851b6ec16190c15c109609f5daa911d841ff2cd0014b83949485  FiveIndexTrace0.lean
+2bccb35d012d99f15d9f25d7cd416e5130e9b5320ea3fb7e7416f8363f2172c1  FiveIndexTrace18.lean
+b605c1869335a74c16d6b4b775eec7765eeb76a7471b175c215a5a4e507e5854  FiveIndexTrace21.lean
+5d992052568991a2a7f5cd96a95027481ff843968a84afcdd7fbb1d356f098c9  FiveIndexTrace24.lean
+e9cc8bbe9bf9794f6afc429fab308c6c501c1a986ef41bfdf72f124db71b90a6  FiveIndexTrace27.lean
+6b43084b9515c7231c14b72d6b8b2f69730130370a2733fec8db0c147f235d95  FiveIndexTrace3.lean
+c57e1f70e5807e74059a65ff3a1f2758f2861423065aab6b254f4c42cc3dc4fb  FiveIndexTrace30.lean
+f4b9b126c76c93bfcd50d1f0b17338c4a20bd155b7d73b1a2e1bb9cddbbbded0  FiveIndexTrace33.lean
+7bfacb05aa1fde4d9427316a1ef9333f2b604ad0a5ea174b26e640d237e79d87  FiveIndexTrace36.lean
+6759303109cf2b889c5d54281c0eb7d4a6aed239e6ed3f4471c7074e0d55a0d5  FiveIndexTrace39.lean
+b04a2f9ba13148cfaebac0f7f0701194fbffea81c1509d07ed0cdd8a3033bd1f  FiveIndexTrace42.lean
+8e5c195dc61ae4d0c0509abb82c6e385b587e55a2caba398f1821d16f1842e8b  FiveIndexTrace45.lean
+89e4e6f181a97431dc3e0e08a955ca6070425756ddf523e8c523c6f50d362da1  FiveIndexTrace48.lean
+f98aca28b05c22f678e2225d996e80d4520eb7c51d186e937473828bd30e385b  FiveIndexTrace6.lean
+95fe5d1514b3e64209820a5f850d342bc774136558d7bbfe7b46b37035a16f53  FiveIndexPrimes104.lean
+857b22e1f95b295636fbe9df4f593d963f185f48da212d2c532bd34a8a76442b  FiveIndexExtraTrace0.lean
+bac9203e2375b52cedb4a428390dce7f5287650aacb4c554dd5345fb1b1a3c17  FiveIndexExtraTrace3.lean
+263a77a56f98dddc37780275ba71a89d6d65debd06f4f9042c4fb45619cac3cd  FiveIndexExtraPrimes.lean
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
 42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
 492ffb616ffd3cd589801aa09115a00e6f28fd61a5d29c758c1c0bd260ebd95f  FiveNoFiveBinary.lean
 4e9c0bc8558ec0cf944273ca507a445542087a19661cfeca38bfdcf9c10c1aa6  FiveNoFiveComponents.lean
-4ad140c0eafb612d830135c3afa46c7654d5118f92bcab047f3d426ca487f80e  FermatClosureLucas.lean
 732263b984117830efa38e2f9f175a6c0597c8518b5236de4c3ec0caedbce611  FiveNoFiveSupply.lean
-2ef802bfbf586fef8a5febe9f5b95b69b933c18308b25c27e356ddd693aed236  FiveNoFiveSmoothMass.lean
-4d88d918875e3671f178cfc95f0f99bafdb75500692c1627971ddbf31b0f8107  OrdinaryDyadicSupport.lean
-1bd82dd8786ed2c2757b2361623c5055a4089421fe0dce7e7cc60291d2a0b7dd  OrdinarySmoothSupport.lean
-393ca9a541b8835682d3023d4ce2f656533fb71fe3fc7f2f7e7caa2256997e79  FiveNoFiveTail.lean
-e3e24c76ce7d6ea6415377ac14385e35ed4df2cf1d1c6cf0c5540b424511d397  FiveNoFiveTerminalMass.lean
 32155b08f28a548347edb2d1af5434bf183f1dad1579e8a4a2226392b85dd748  FiveNoFiveObstruction.lean
+fe6b985c43ddc9487abc1b2c22183816fa35fbdaf785d69335c1a1cc82b6d180  FiveNoFiveComplement.lean
+f01dca1b3ff5124194b9ede9a1e544543fa2e6e47e488ee8985bac017b92cd5f  FiveNoFiveComplementIndices.lean
 c80ad1b7a8f3a75db67ddda6dbcafc846d73f54dcb81a1e39ff426905a72d172  FiveNoFivePrimes1.lean
 0cd37369e531c93dbba1f805b4145e8de33b185a1f7987b87d34e89cfe9d9cb4  FiveNoFivePrimes2.lean
 44de80b8e2d42f506918b21c0a4c3745c91dcf65e0875c702878277b0597161e  FiveNoFivePrimes3.lean
@@ -244,6 +312,13 @@ c926408d12a4fedecff1082a1e938f13967a3f689d1cc3460cc50d811ede8dfe  FiveNoFiveLeve
 a5140b7355773bf216d437a4f67ef74a0f0c21d82df0a56ff7faef52e2364f5c  FiveNoFiveIndices1.lean
 731f42f3317c1b6cc006d9d493f32c9412316bb1e613881947f3bec11a9414ec  FiveNoFiveIndices2.lean
 a767ee8c609accd76dd9e334587f3f222477162a59f34f4d32b576b299148c6a  FiveNoFiveResult.lean
+5f564fe1053bb9dc993bf57da23baff882840c3f35e44c7eccd4e89110e61a5a  FiveNoFiveSmallIndices.lean
+4bb24088fc1e58018d65ffef6c9041dd4df0c01f95851f79b6a8ddafed829e04  FiveNoFiveSmallBinary.lean
+2ef802bfbf586fef8a5febe9f5b95b69b933c18308b25c27e356ddd693aed236  FiveNoFiveSmoothMass.lean
+4d88d918875e3671f178cfc95f0f99bafdb75500692c1627971ddbf31b0f8107  OrdinaryDyadicSupport.lean
+1bd82dd8786ed2c2757b2361623c5055a4089421fe0dce7e7cc60291d2a0b7dd  OrdinarySmoothSupport.lean
+393ca9a541b8835682d3023d4ce2f656533fb71fe3fc7f2f7e7caa2256997e79  FiveNoFiveTail.lean
+e3e24c76ce7d6ea6415377ac14385e35ed4df2cf1d1c6cf0c5540b424511d397  FiveNoFiveTerminalMass.lean
 039de8f9fc970070b525a2a052159fad0a1e434fb09a87ce69b174f1eb252032  FiveNoFiveExtraLevels.lean
 2cdd4a6c69d708ea958c976f6d6c72131f39b38fa7cb74cc55085ccd400c89e7  FiveNoFiveConditional.lean
 cd96abd9bd84c13d5e2985fd1a3d681dc0f84ff08ecb4c6d0777a7172653950c  FiveNoFiveLowTable.lean
@@ -942,4 +1017,5 @@ d6a98237689b95984caa8b7a14b7fd209c6d29074be9f2b79b53fb6659a144d0  FiveOddComplet
 cef66cee8b1e2720d69b42a75f41cbe4a4d75195874eaaf26dd16b62bf0fbb70  FiveNoFiveSourceResidues.lean
 adacc9571ad0b7dc04bd7ca0f42af77fbea641afb3494405d181399466a0206d  FiveNoFiveSupplierSize.lean
 e88cee004f8e32f2fd8dc7ecdfc9d0634800ff7c624539754f4b03905fd53f50  FiveNoFiveSupplierComplete.lean
-afb260f1147d797392884c23a5e69bedfc9082c0d0ca129e751df8e3b1fe37a8  FiveNoFiveAudit.lean
+485d8e161997042937bc53910fe848e861f4857fe3f00d2f9745d0eb48d42fd9  FiveNoFiveSmallSources.lean
+e4fb92f2410f4a9ca2696ff54e5326ca14e3ef71223353f2b783095ab79fba39  FiveNoFiveAudit.lean
