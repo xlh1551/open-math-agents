@@ -1,0 +1,105 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+
+0485f86a5440eefd322cbc3e1157eb593ba5a6de556b69d632abd108b026449f  FermatFivePrimePeriod.lean
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+680b4672139970af467ecfdf3103bb4042b3fcbb462c2ffa1d7c6fde72760c1b  UnitaryLowValuation.lean
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+df595c1e46081defe49c5c14526c52b649e8d8f07a10eb3a6f47bdadd696a9bb  OddFiveSeedBalance.lean
+ebc580fd74cd02e8918ac74bea6e7668987579d3c6dadb62d82b115417c61e9a  OddFiveSeedArithmetic.lean
+7350ff9ec2804460b5724e6194bfc1a797192b09a93f40c5febe6003f35e8537  OddFiveDivisorCount.lean
+705a4ff96c5210cb32e9e2bc26565a82f251205d5f4e1c72ea55ba682a6bf13e  OddFivePolynomialTransfer.lean
+f1c116843f645e76770bc4c28966526327fb6fdb4ff17424b523685106918bbf  OddFiveOrderCongruences.lean
+347eee5d44e490f97c147ebd962c00d46b06e2ac475d0caebda99c9194c1a817  OddFiveDoublePrimitive.lean
+0a0248a465e238ec917f618202c3f7ecf76db51a32b05ba30058411c76266e22  OddFiveWeightedBudget.lean
+13a5953a028c13afa23670ddcf8e003f8f47ef8b3bc7eb98195c31e03c5ef321  OddFivePrimitiveDivisors.lean
+72f3ed056a86a428e55a1bc978f05ef74abf3239df57978100b1f6b167e8193c  EvenFiveGenericOrders.lean
+36497bc0765b44ace76b9d541353eb37158903f3828c25ff1ce37c5efb178d37  EvenFiveCompanion.lean
+6cebe09362790846b497d0c3e02e3e8314edd95ef8e423850e8b4cad0b93caab  EvenFiveFermatIndex.lean
+83c5b929027f0297d7bcdafbaa7a659ea807b54534e9f91187ff56aa632f92a9  EvenFiveCoreCertificate.lean
+3b983ddb66135a63791fe777d5c93fbe40ac1f3f4f81524838ffda6bd1a8fa19  EvenFiveCoreFilters.lean
+a695e0ff44db0df2e975216b15b042e37030b56f0fc77b1ad1b6c0035691ada2  EvenFiveCoreModNine.lean
+02772a2b499ded616f659c3bd56f42383cafc69b8bd8f190e1f2cdd0abdde4ff  EvenFiveSourceBalance.lean
+68e564a546ee5739bcb32e4a4a710b018893ad7777385bab488ecbac72269f24  FermatWholeSeedMatching.lean
+ce1732ecbd25c63bf1cea1e86e15d85b35f0a5bf0a540569a2d0bf1cb77bee07  FermatQuinaryTerminals.lean
+3982f998672f1038ceb6ea36d0399bf93c9430b7f1c428890c8577cfd04f5ccd  FermatSmallFiveExponents.lean
+b4f8e1a2295cef13512f58126f026db7a01059d2aefae873651b2ea9567ba011  FermatBothSeedMatching.lean
+a592fddaaaa0d3373769532757fbc617683b04f6fa5994d7130cc68973cf33f5  FermatExceptionCount.lean
+241abc0b84816cb249f2f9cf852f0c3c27e39f76039aca1d28a832424757b371  FermatExceptionBound.lean
+fbfb3b6716449754e8c1137d3c5f5a2a146846549cd707a8926e16a16a781d0c  FermatFiveCollisionPrimes.lean
+f8d12851bc93bdd22bf47369119a325fc6fbf923a551d4e24cb12b11f5886758  FermatFiveCollision.lean
+5a75ede4ac1eb93796316251a4252b28badc1446131a57a779a66a0030d8ef13  FiveWeightCertificates.lean
+6cb740d00f6cd643feace9c85fd7ef848e2804b11f28c4819c02ae8eaf1b7789  FiveWeightSieve.lean
+55cfed08a29f968f9701fa396ce6bcd3d7a6a446bd6643f4cd53ffb37c8aad16  FiveWeightBlock1.lean
+eef63b488ed45aff6ec7163544b1c687e6353426a2a4e5604b0bc01f832d6128  FiveWeightBlock33.lean
+1dc18035255d56fdc500086709fa9620ff8f08764b36ebd6186d0532a84c7053  FiveWeightBlock65.lean
+8b3bb113f98d0141714753e48dbc15c6171cbb883762baeb0f54eae8516c2e85  FiveWeightBlock97.lean
+c0f92fc1b8f2e750e15fbde865e1c60d9550954a528c372b87678bf6c3ec1ba6  FiveWeightBlock129.lean
+b238ad131acd53a7edcb10921389235da4b4fc34ac5dd22ef5ea5c28e21e9018  FiveWeightBlock161.lean
+1ee74167ed0bf4eadb4983fd8ec1d39b67f5f46e1ede722df8fa87f47aefde53  FiveWeightBlock193.lean
+f3995c8114552f6bbb562ade8dfd3a8649abb52e684eef3e7ea86a075951b1b0  FiveWeightBlock225.lean
+e5783fa8d05b0500e72dfa80daaf16bd9e90d3d1433939d6773d4f01986b6910  FiveWeightBlock257.lean
+4f1878ff3a910ec087078f6c0ebd51cb14df515f8d42e4fcf150aab8edfdb181  FiveWeightBlock289.lean
+a17e12ee377498b8b24a46ae3cd0edf88ea9580e624fc4509d42c007f10c5732  FiveWeightBlock321.lean
+84609a80445ef52f1731a46b337175fbc85aff18ac785856d0f7c26bae9cf9c6  FiveWeightBlock353.lean
+b23fce51f12eb185bbc15e3892b6823e1ab02867d636d214077d44fe31a0ec50  FiveWeightBlock385.lean
+b7dfbadcb3c29b2b6f251d0a51e98012ca01bcfd9735fa8962f7e05354894e08  FiveWeightBlock417.lean
+4c9f2bf76453899d3d4c733748e94dd0cdca96ce628d862ae7c2958f38a246f1  FiveWeightBlock449.lean
+c43601514471b7fbce2a9167fa851ed2931539260ca7730e19247ee3e9112f9e  FiveWeightBlock481.lean
+9b17623b59f40f01ea5bacd6d6b632d0bb7d8e1056aae2bc624d433a41322675  FiveWeightBlock513.lean
+ea52317f353531bccb1318be02cb9ea32d7a02b775b72b475d6e581c848014cc  FiveWeightBlock545.lean
+e97a6e1c189c034babd83144f4fec1026d0eeb285069ea3c535d946bf811bd87  FiveWeightBlock577.lean
+0e9c278e1f8fb6b6a84d61a2fbf798ef4f2bc547c892256ceedd19fdfa7d83d2  FiveWeightBlock609.lean
+b800edd1ed021e99f98720984cf79c1e4108ec85aa9e5413697676d546f25815  FiveWeightBlock641.lean
+f5917892604005e168f138a78fdd48388635d1e69afa2f226894710d0bc9989f  FiveWeightBlock673.lean
+72895d9de135b149adb5dac366c1150eb4000cad2af3df867eda15a37333061b  FiveWeightBlock705.lean
+135644f5a0e4ce56df16f6d0be605837099a19c8ddbc3092f70848b765df3595  FiveWeightBlock737.lean
+4259058fd881201e5e226eaa2907b49385852f8a67e5e09ddd3628e7d1606b1b  FiveWeightBlock769.lean
+059eec82ac6b9e8194075f39e6ea118ac78749528930e0e8317fea6542a9775c  FiveWeightBlock801.lean
+b30ba1e9fa199b9ef33fe6d77d1ab30645e5e8f3e62cbef6fddeb366d0945608  FiveWeightBlock833.lean
+835d7f47ce639838997947ac9528735ad752f0ad436dfa7bd71f89683b5e41a0  FiveWeightBlock865.lean
+b28a49025803235f6c3511260b5fc4dac20319df5bccf86535e146e4b44f6f74  FiveWeightBlock897.lean
+12f3d1ffb4c18b2bc6d706297fb8debcd29bf60de3f6402c5eff10c130090e37  FiveWeightBlock929.lean
+f13803cfecd6b9cd7040e6f9af7fadf906426e9d0ab719fce140f3176870d789  FiveWeightBlock961.lean
+bcc24581e4329e2e70e53f6999b900b310292be38f867a350a465e0817dc4ab1  FiveWeightBlock993.lean
+f9cc51cf3dc3e8a7f532e609ada3d9f60dc42a0454940abd4b0b15053c567442  FiveWeightTo1024.lean
+0533e149f68e2cfff935f0f730cb84c46dc38819446ec15dad1b5d3a6508aed0  FiveWeightRangeAudit.lean
+
+'FermatSuccessor.powDigits_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSuccessor.modPower_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSuccessor.no_eight_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSuccessor.checkWeight_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSuccessor.weight_block_1' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_33' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_65' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_97' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_129' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_161' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_193' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_225' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_257' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_289' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_321' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_353' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_385' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_417' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_449' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_481' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_513' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_545' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_577' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_609' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_641' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_673' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_705' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_737' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_769' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_801' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_833' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_865' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_897' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_929' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_961' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.weight_block_993' depends on axioms: [propext, Quot.sound]
+'FermatSuccessor.excluded_weights_1024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSuccessor.matching_through_2101250' depends on axioms: [propext, Classical.choice, Quot.sound]
