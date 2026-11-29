@@ -1,4 +1,4 @@
-import FiveNoFiveResidualIndex
+import FiveNoFiveWeightedIndexResults
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -315,3 +315,25 @@ import FiveNoFiveResidualIndex
 #print axioms FiveNoFive.index1987_square
 #print axioms FiveNoFive.exceptional_index_cofactor
 #print axioms FiveNoFive.exceptional_index_gap
+#print axioms FiveNoFive.forest_product_budget
+#print axioms FiveNoFive.low_forest_product
+#print axioms FiveNoFive.weighted_table_bound
+#print axioms FiveNoFive.weighted_mass
+#print axioms FiveNoFive.product_budget_list
+#print axioms FiveNoFive.certificate_list_budget
+#print axioms FiveNoFive.broad_table
+#print axioms FiveNoFive.broad_cover
+#print axioms FiveNoFive.closeWeighted0
+#print axioms FiveNoFive.closeWeighted1
+#print axioms FiveNoFive.closeWeighted2
+#print axioms FiveNoFive.residual11923_further
+#print axioms FiveNoFive.excluded_middle_indices
+#print axioms FiveNoFive.middle_prime_index
+#print axioms FiveNoFive.binary_exponent_shapes
+#print axioms FiveNoFive.first_open_exponent
+#print axioms FiveNoFive.exceptional_index_gap_refined
+#print axioms FiveNoFive.indexSeven1777
+#print axioms FiveNoFive.index1777_square
+#print axioms FiveNoFive.exclusive_small_indices
+#print axioms FiveNoFive.small_index_support
+#print axioms FiveNoFive.gap_for_seven
