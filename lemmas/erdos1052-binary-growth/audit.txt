@@ -1,0 +1,33 @@
+Pinned Lean 4.33.1 | Mathlib from the Left to Solve project.
+Sources in dependency order.
+0852816f4df6898df6e23159add72320a8d738a45e052ec88b51740bcfcab2c8  FiveBothTree.lean
+c87d9ffb5051359fb7f157aa5c8879e27da6af4f77473ee75d8256f40c06be20  FiveBothPoolData.lean
+8265bbc0f10464284b9eb8a6f87333ab8e6052183e55d6832d2331f5fcbc8f75  FiveBothOrdersBase.lean
+9cbee951a27823e0cc9e18cb5c0d2542d0f32f01485c2457aab577a942da57d9  FiveBothEnclosure.lean
+2e8ecb9f30fa6eca4cc0641740176fab5f10fe73ebca010ab93a140f25d6c747  FiveBothMassRule.lean
+81e2d03d4249a5982b2a4cbaa878199e3c8561fe107cdeffec07a060d74cf160  FiveBothWeights.lean
+7e045de758816738e2b46d2f632ac830615fb4a7998a302b2e62593d7b813f41  FiveBothOrderFacts0.lean
+a1a95ca1aa254448b72d080291b59d244bc53d09006c68d087429b372516ca62  FiveBoth4507.lean
+95a26d3d011afefbc6112c9fe2cd9e7cf14828c2cbad167bb9f02f8865aa2f59  FiveBothMassConsequence.lean
+377dfb62425a1f7c36048a3fdbd88f58634cc74dcabff686f3089a6fdb479d96  FiveBothDivisorExclusions.lean
+5cbf34dabc44f47324c67fd27090c8a4a05692239723edb1cf59a6a110820fa7  FiveBothFurtherExclusions.lean
+8a179daa06a2b0a54241ce4219ac84aed177decad1e62355c0ef3de0f8bed995  FiveBothCollisionExclusions.lean
+e0946242e542dae6f25c97f71aad40f7fda144d8244f8df0ce224786c19f23b5  FiveBothCubicRule.lean
+4b6c301f7bd44b4c88ac390f1b2eb91b60716241b67b4655f33c6ce52332264f  FiveBothCubicGrowth.lean
+6634600385edfbd67dade8878f57e71bd08de74ae4f3cdc88d3ad81ed1ab9994  FiveLowCubic.lean
+
+'FiveBothFurtherExclusions.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothFurtherExclusions.size' does not depend on any axioms
+
+'FiveBothCollisions.cannot_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad628579' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad2386009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad8869669' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad13416487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad32149279' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveBothOrders.small_cubic_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.large_cubic_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveBothOrders.low_small_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.low_large_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
