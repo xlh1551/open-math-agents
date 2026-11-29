@@ -1,4 +1,4 @@
-import FiveSevenCompleteMilestone
+import FiveSevenBillionAll
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -514,3 +514,16 @@ import FiveSevenCompleteMilestone
 #print axioms FiveNoFive.high_53_budget
 #print axioms FiveNoFive.six_binary_singleton
 #print axioms FiveNoFive.seven_below_3751
+#print axioms FiveSparseKeys.enclosure
+#print axioms FiveSparseKeys.transition
+#print axioms FiveSparseKeys.smooth_split
+#print axioms FiveSparseKeys.pair_of_order
+#print axioms FiveSparseKeys.final_row
+#print axioms FiveSparseKeys.pair_unique
+#print axioms FiveSparseKeys.verifyleftTree
+#print axioms FiveSparseKeys.verifypoolTree
+#print axioms FiveSparseKeys.orderpoolTree
+#print axioms FiveNoFive.no_large_binary_child
+#print axioms FiveNoFive.binary_shift_size
+#print axioms FiveNoFive.seven_from_enclosure
+#print axioms FiveNoFive.seven_billion_all
