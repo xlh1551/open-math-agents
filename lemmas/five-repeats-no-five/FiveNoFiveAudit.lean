@@ -1,4 +1,4 @@
-import FiveEightComposite
+import FiveOrderFamilySpectrum
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -554,3 +554,13 @@ import FiveEightComposite
 #print axioms FiveNoFive.costly_outside_orders
 #print axioms FiveNoFive.composite_exponent_large
 #print axioms FiveNoFive.eight_for_composite
+#print axioms FiveBinaryPool.guard_coprime
+#print axioms FiveBinaryPool.kept_of_pass
+#print axioms FiveBinaryPool.row_exact
+#print axioms FiveBinaryPool.checkedpoolTree
+#print axioms FiveBinaryPool.small_seed_iff
+#print axioms FiveBinaryPool.different_small_orders
+#print axioms FiveBinaryPool.small_seed_factors
+#print axioms FiveBinaryPool.small_seed_product_bits
+#print axioms FiveBinaryPool.two_for_semiprime
+#print axioms FiveNoFive.simultaneous_divisor_budget
