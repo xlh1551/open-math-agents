@@ -1,4 +1,4 @@
-import FiveNoFiveCompositeBillion
+import FiveElevenExponentGap
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -441,3 +441,10 @@ import FiveNoFiveCompositeBillion
 #print axioms FiveNoFive.composite_billion_budget
 #print axioms FiveCyclotomicMass.eval_two_lower
 #print axioms FiveBinaryBillionGrid.sevenComplete
+#print axioms FiveNoFive.half_prime_coverage
+#print axioms FiveNoFive.half_prime_lower
+#print axioms FiveNoFive.half_exponent_gap
+#print axioms FiveNoFive.eleven_exponent_gap
+#print axioms FiveNoFive.composite_half_exponent
+#print axioms FivePartialLucas.of_order
+#print axioms FiveHalfLarge.prime_block_97
