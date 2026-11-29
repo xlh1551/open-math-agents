@@ -1,0 +1,104 @@
+Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
+
+'Ternary764.completion_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.forest_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.excluded_odd_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.excluded_target_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level77' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level132' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level147' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level166' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level172' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level184' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level207' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level228' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level232' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level251' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level268' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level275' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level284' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level286' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level287' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level298' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level299' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level316' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level334' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level338' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level343' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level353' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level376' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level416' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level417' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level425' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.level480' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+680b4672139970af467ecfdf3103bb4042b3fcbb462c2ffa1d7c6fde72760c1b  UnitaryLowValuation.lean
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+df595c1e46081defe49c5c14526c52b649e8d8f07a10eb3a6f47bdadd696a9bb  OddFiveSeedBalance.lean
+ebc580fd74cd02e8918ac74bea6e7668987579d3c6dadb62d82b115417c61e9a  OddFiveSeedArithmetic.lean
+7350ff9ec2804460b5724e6194bfc1a797192b09a93f40c5febe6003f35e8537  OddFiveDivisorCount.lean
+705a4ff96c5210cb32e9e2bc26565a82f251205d5f4e1c72ea55ba682a6bf13e  OddFivePolynomialTransfer.lean
+f1c116843f645e76770bc4c28966526327fb6fdb4ff17424b523685106918bbf  OddFiveOrderCongruences.lean
+347eee5d44e490f97c147ebd962c00d46b06e2ac475d0caebda99c9194c1a817  OddFiveDoublePrimitive.lean
+0a0248a465e238ec917f618202c3f7ecf76db51a32b05ba30058411c76266e22  OddFiveWeightedBudget.lean
+13a5953a028c13afa23670ddcf8e003f8f47ef8b3bc7eb98195c31e03c5ef321  OddFivePrimitiveDivisors.lean
+72f3ed056a86a428e55a1bc978f05ef74abf3239df57978100b1f6b167e8193c  EvenFiveGenericOrders.lean
+4ad140c0eafb612d830135c3afa46c7654d5118f92bcab047f3d426ca487f80e  FermatClosureLucas.lean
+878861f8e9a2978be6f27417e03c456e9ac06628086c944ea620779cee995d1b  Ternary764Order.lean
+07cf72e3c3f0151a3807ecf4978b76c8fef80afb8c2f1c33d4ce32853612bbd5  Ternary764Support.lean
+36497bc0765b44ace76b9d541353eb37158903f3828c25ff1ce37c5efb178d37  EvenFiveCompanion.lean
+6cebe09362790846b497d0c3e02e3e8314edd95ef8e423850e8b4cad0b93caab  EvenFiveFermatIndex.lean
+83c5b929027f0297d7bcdafbaa7a659ea807b54534e9f91187ff56aa632f92a9  EvenFiveCoreCertificate.lean
+3b983ddb66135a63791fe777d5c93fbe40ac1f3f4f81524838ffda6bd1a8fa19  EvenFiveCoreFilters.lean
+a695e0ff44db0df2e975216b15b042e37030b56f0fc77b1ad1b6c0035691ada2  EvenFiveCoreModNine.lean
+02772a2b499ded616f659c3bd56f42383cafc69b8bd8f190e1f2cdd0abdde4ff  EvenFiveSourceBalance.lean
+cc21fb29d1c01c5101d33a6d6c74e171219851b6ea652604f8d05153d3e4d3d5  FermatIndexClosure.lean
+0b97e1a5f2c7b2951e82e58828d486d19caa3416ea7aa27135ff5fbdc6d34efb  Ternary764FermatRules.lean
+fcca2e4dd8503f0000d6178cfaed20888e6e6937f3eed59e97747860773b7b67  FermatClosurePrimeBlock0.lean
+0569d1ac2ff68a8d83d737bb78dc46541f5dcf167b4549abb28729e0ab599009  FermatClosurePrimeBlock12.lean
+4b068f432304cacb4a08771e11369a4c5aa2cd14a9dd8987f6c6a11b58cfca90  FermatClosurePrimeBlock24.lean
+c5c93b5293221e30cc9fddfcccb3116ef7f68a49f5fe8a9bc77322f3934b4b82  FermatClosurePrimeBlock36.lean
+31ebdf871238d25cdad7f3402793076e872c1fbc597e126227ffa356fdb9d594  FermatClosurePrimeBlock48.lean
+30d5536f55e0abeeff950e6c9646a9c8a6c9ece83e745ef62c236bcbf635a251  FermatClosurePrimeBlock60.lean
+a01417f998baacc102e7043388580716e0f3796bb2426c8497e689a89537c8a8  FermatClosurePrimeBlock72.lean
+855736fd04d3ed78398db9d4316f56eefd3fd08cb676d681a82b432b11b22230  Ternary764Levels0.lean
+1d7932e767d66878d52e3be5455edb9e46ff2a405a5e51a01fceb66720715305  Ternary764Levels5.lean
+e6f7b035ac3ec230174ae87d8648673095688bfc6010aa367fda9357e0d22ee7  Ternary764Levels10.lean
+a640f8b33b3562b1ef403edb8044a7df66e021f7ee25038ef4c8abab41ed9c59  Ternary764Levels15.lean
+356978895263005bf370037b2fe37e137d13ede2c6d7919da5bd80cc34e69692  Ternary764Levels20.lean
+635466152c9382caac2a7fd7163e315defa5f6db921f4979397fb7d962a6d0b3  Ternary764Levels25.lean
+da085c953dc244c0864ffac957be834986870b4f926893c0b0b6f25ecc80cca7  Ternary764Levels30.lean
+2ca1587d69911c1955558a72d286215dd760a450ecb084d95163e7df0712303b  Ternary764Levels35.lean
+bfe5e1c21bd678bd6085a470d2cd5bec359c0f5e94bb6583368441a06d3c61d3  Ternary764Levels40.lean
+276ad450d98877d32eb45c9ddc59a43044c137cfdb0cac262d4e2cf44f4b5d84  Ternary764Levels45.lean
+19b9d9579ebce9b10172f5f0deea3acf39de795d1aca51d96c4fc2e95a1e25c7  Ternary764Levels50.lean
+4aca58b019780fa9c48040067f99d56c98e3af0d81759fa273eff8a6890714df  Ternary764Excluded.lean
+d2b3cc63930a651fdab82a127dac0c59a8979bde46307ca8bb27aa2a51b37247  Ternary764LevelsAudit.lean
