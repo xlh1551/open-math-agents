@@ -1,0 +1,112 @@
+Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
+
+'FiveNoFive.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.bad_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.index_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.index_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.no_five_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.index_one_mod_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.repeated_avoids_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.seed_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.odd_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.all_repeated_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.ordinary_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.repeated_shift_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.valuation_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.ordinary_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.blocked_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.fork_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.power_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.binary_divisor_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.binary_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.block_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.block_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.block_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.block_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.badLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.badIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.badIndex_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exp11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exp17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exp19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exp41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exp53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exp79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.checked_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level17_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level17_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level17_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level17_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level17_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level17_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level17_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level19_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level53_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level41_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level11_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level11_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level11_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level11_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level11_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level11_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level11_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.level79_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+492ffb616ffd3cd589801aa09115a00e6f28fd61a5d29c758c1c0bd260ebd95f  FiveNoFiveBinary.lean
+4e9c0bc8558ec0cf944273ca507a445542087a19661cfeca38bfdcf9c10c1aa6  FiveNoFiveComponents.lean
+4ad140c0eafb612d830135c3afa46c7654d5118f92bcab047f3d426ca487f80e  FermatClosureLucas.lean
+732263b984117830efa38e2f9f175a6c0597c8518b5236de4c3ec0caedbce611  FiveNoFiveSupply.lean
+32155b08f28a548347edb2d1af5434bf183f1dad1579e8a4a2226392b85dd748  FiveNoFiveObstruction.lean
+c80ad1b7a8f3a75db67ddda6dbcafc846d73f54dcb81a1e39ff426905a72d172  FiveNoFivePrimes1.lean
+0cd37369e531c93dbba1f805b4145e8de33b185a1f7987b87d34e89cfe9d9cb4  FiveNoFivePrimes2.lean
+44de80b8e2d42f506918b21c0a4c3745c91dcf65e0875c702878277b0597161e  FiveNoFivePrimes3.lean
+7022ffe1958a096834880b572afb06fb12474f356bd94a7b211e98a724f992e0  FiveNoFivePrimes4.lean
+af73b4d5683576eb3fbe3ceceec5a5cdf774922bedcebce38c32694969168560  FiveNoFiveStops1.lean
+d54a43724369a8b5bfc5238e1a291120cae6f75fe0334e5345ddc8b7ad986c49  FiveNoFiveStops2.lean
+c926408d12a4fedecff1082a1e938f13967a3f689d1cc3460cc50d811ede8dfe  FiveNoFiveLevels1.lean
+711acd4d127ef05671ddb89db2001e204616931353b0bab5373e772d365895d3  FiveNoFiveLevels2.lean
+a5140b7355773bf216d437a4f67ef74a0f0c21d82df0a56ff7faef52e2364f5c  FiveNoFiveIndices1.lean
+731f42f3317c1b6cc006d9d493f32c9412316bb1e613881947f3bec11a9414ec  FiveNoFiveIndices2.lean
+a767ee8c609accd76dd9e334587f3f222477162a59f34f4d32b576b299148c6a  FiveNoFiveResult.lean
+df11dcefd608b497c4a8a6097f18e6ad72d108e878d17e11a23adab3bae45dcf  FiveNoFiveAudit.lean
