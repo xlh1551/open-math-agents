@@ -1,0 +1,20 @@
+import FiveNoFiveTight41m103x1Data
+namespace FiveNoFive
+set_option maxRecDepth 30000
+set_option maxHeartbeats 6000000
+theorem cellrow41m103x1_0 : TightSpan cset41m103x1 ckeep41m103x1 true 103 0 50 := tight_rows_sound 0 [0,0,0,0,5,0,0,0,7,5,0,0,0,0,5,7,1,0,5,5,11,0,7,1,5,0,0,0,13,5,1,11,97,5,5,53,7,1,5,5,3,13,11,7,5,0,139,71,17,5] (by decide +kernel)
+theorem cellrow41m103x1_50 : TightSpan cset41m103x1 ckeep41m103x1 true 103 50 100 := tight_rows_sound 50 [7,1,0,11,5,83,13,7,1,5,19,23,0,5,5,17,199,13,5,5,211,7,1,5,5,11,229,29,7,5,13,3,17,5,5,7,11,131,23,5,0,137,7,13,5,0,0,11,19,5] (by decide +kernel)
+theorem cellrow41m103x1_100 : TightSpan cset41m103x1 ckeep41m103x1 true 103 100 150 := tight_rows_sound 100 [1,0,307,2,5,0,7,1,11,5,331,23,337,7,5,173,17,19,5,5,7,1,367,4,5,47,379,7,1,5,11,197,13,17,5,1,19,103,5,5,29,7,1,5,5,13,439,0,7,5] (by decide +kernel)
+theorem cellrow41m103x1_150 : TightSpan cset41m103x1 ckeep41m103x1 true 103 150 200 := tight_rows_sound 150 [17,227,11,5,5,7,1,23,13,5,31,3,7,11,5,2,499,17,5,5,1,13,47,5,5,263,7,1,5,5,23,0,547,7,5,11,0,281,5,5,7,31,0,19,5,293,11,7,29,5] (by decide +kernel)
+theorem cellrow41m103x1_200 : TightSpan cset41m103x1 ckeep41m103x1 true 103 200 250 := tight_rows_sound 200 [601,17,0,23,5,1,619,11,5,5,13,7,19,5,5,0,59,0,7,5,661,83,31,13,5,7,23,29,37,5,691,19,7,1,5,17,13,89,5,5,11,181,727,5,5,23,7,1,5,5] (by decide +kernel)
+theorem cellrow41m103x1_250 : TightSpan cset41m103x1 ckeep41m103x1 true 103 250 300 := tight_rows_sound 250 [19,11,17,7,5,383,29,193,2,5,7,1,11,5,5,37,47,7,1,5,811,4,23,11,5,13,829,0,5,5,41,7,1,5,5,29,17,431,7,5,0,23,877,5,5,7,1,223,5,5] (by decide +kernel)
+theorem cellrow41m103x1_300 : TightSpan cset41m103x1 ckeep41m103x1 true 103 300 350 := tight_rows_sound 300 [53,13,7,17,5,229,11,19,43,5,1,467,937,5,5,31,7,11,23,5,17,41,967,7,5,3,19,13,11,5,7,1,997,5,5,503,1009,7,1,5,13,23,0,29,5,19,31,521,5,5] (by decide +kernel)
+theorem cellrow41m103x1_350 : TightSpan cset41m103x1 ckeep41m103x1 true 103 350 400 := tight_rows_sound 350 [11,7,1,13,5,0,1069,0,7,5,23,11,41,5,5,7,13,29,47,5,101,17,7,1,5,563,37,31,5,5,1,0,2,11,5,0,7,23,17,5,1171,587,13,7,5,593,29,149,5,5] (by decide +kernel)
+theorem cellrow41m103x1_400 : TightSpan cset41m103x1 ckeep41m103x1 true 103 400 450 := tight_rows_sound 400 [7,29,19,41,5,11,23,7,31,5,23,617,1237,37,5,47,11,0,13,5,97,7,17,5,5,29,1279,11,7,5,29,13,1297,23,5,7,1,43,11,5,19,331,7,1,5,167,103,3,5,5] (by decide +kernel)
+theorem cellrow41m103x1_450 : TightSpan cset41m103x1 ckeep41m103x1 true 103 450 500 := tight_rows_sound 450 [37,677,23,5,5,683,7,13,5,5,11,173,47,7,5,349,1399,701,53,5,7,11,109,17,5,2,1429,7,19,5,43,0,11,13,5,41,1459,37,29,5,17,7,1,11,5,743,13,19,7,5] (by decide +kernel)
+theorem cellrow41m103x1_500 : TightSpan cset41m103x1 ckeep41m103x1 true 103 500 550 := tight_rows_sound 500 [0,31,23,5,5,7,1,17,3,5,1531,59,7,1,5,11,19,29,5,5,1,53,13,43,5,23,7,1,5,5,4,797,31,7,5,13,1609,11,5,5,7,17,1627,5,5,409,29,7,11,5] (by decide +kernel)
+theorem cellrow41m103x1_550 : TightSpan cset41m103x1 ckeep41m103x1 true 103 550 600 := tight_rows_sound 550 [0,827,1657,5,5,1,47,0,17,5,0,7,1,31,5,53,43,41,7,5,11,23,101,19,5,7,1,433,5,5,59,11,7,1,5,439,1759,13,5,5,1,887,11,5,5,47,7,1,37,5] (by decide +kernel)
+theorem cellrow41m103x1_600 : TightSpan cset41m103x1 ckeep41m103x1 true 103 600 650 := tight_rows_sound 600 [13,0,139,7,5,227,107,911,41,5,7,19,167,13,5,71,43,7,1,5,61,233,1867,5,5,11,13,53,5,5,19,7,1,29,5,37,11,239,7,5,23,4,47,17,5,7,1,11,5,5] (by decide +kernel)
+theorem cellrow41m103x1_650 : TightSpan cset41m103x1 ckeep41m103x1 true 103 650 700 := tight_rows_sound 650 [47,977,7,1,5,983,31,29,11,5,17,2,29,23,5,13,7,1,19,5,2011,53,37,7,5,1013,2029,17,13,5,7,61,23,5,5,257,23,7,1,5,41,11,2,5,5,43,2089,47,59,5] (by decide +kernel)
+theorem cellrow41m103x1_700 : TightSpan cset41m103x1 ckeep41m103x1 true 103 700 750 := tight_rows_sound 700 [191,7,11,5,5,23,19,1061,7,5,0,17,2137,11,5,7,1,13,31,5,29,0,7,1,5,19,2179,1091,17,5,13,41,23,53,5,11,7,1,43,5,2221,139,61,7,5,17,11,59,67,5] (by decide +kernel)
+end FiveNoFive

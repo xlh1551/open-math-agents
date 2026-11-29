@@ -1,0 +1,15 @@
+import FiveNoFiveTight53m127x0Data
+namespace FiveNoFive
+set_option maxRecDepth 30000
+set_option maxHeartbeats 6000000
+theorem ok53m127x0 : cgroups53m127x0.all (Cell.valid cset53m127x0)=true := by decide +kernel
+theorem cdigits53m127x0 {n : ℕ} {S : Finset ℕ} (D : Data n S) (set : S=cset53m127x0.toFinset) :
+    ∀k∈(csmooth53m127x0.map Prod.fst).toFinset,k≠0 ∧ (2*k≤16383+1 ∨ 2*k-1∉ordinary n S) ∧ k.primeFactors⊆insert 2 S := by
+  apply known_excluded (m:=295503943483105188000720298615880169460868359180879983681203292018579541682861332884291395913852378953588506991271300244706122056244449051208267595776) D csmooth53m127x0 (by decide +kernel)
+  rw [set];exact product_basis (insert 2 cset53m127x0.toFinset) (by decide +kernel) 20
+theorem crecip53m127x0 : reciprocal (csmooth53m127x0.map Prod.fst).toFinset=(343505727429118517123980430749531/134921857338233555594316425986048:ℚ) := by
+  rw [reciprocal_increasing _ (by decide +kernel : (csmooth53m127x0.map Prod.fst).IsChain (· < ·))]
+  decide +kernel
+theorem ccap53m127x0 : 2*(((terminalEntries cgroups53m127x0).length:ℚ)/16383+terminalRatio 16383*(geomTotal (insert 2 cset53m127x0.toFinset)-reciprocal (csmooth53m127x0.map Prod.fst).toFinset))≤(701/125000:ℚ) := by rw [crecip53m127x0];decide +kernel
+theorem ctotal53m127x0 : (1+1/(2:ℚ)^25)*repeatCeiling cset53m127x0.toFinset (fun _ : ℕ => 4)*cellProduct cgroups53m127x0<2*(1-(701/125000:ℚ)) := by decide +kernel
+end FiveNoFive
