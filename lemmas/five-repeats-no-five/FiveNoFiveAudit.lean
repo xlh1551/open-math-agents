@@ -1,4 +1,4 @@
-import FiveElevenExponentGap
+import FiveBinaryAllAndEleven
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -448,3 +448,20 @@ import FiveElevenExponentGap
 #print axioms FiveNoFive.composite_half_exponent
 #print axioms FivePartialLucas.of_order
 #print axioms FiveHalfLarge.prime_block_97
+#print axioms FiveBinaryBillionGrid.complete
+#print axioms FiveHalfWheel.count
+#print axioms FiveRoughTotient.bound
+#print axioms FiveNoFive.eleven_block_profile
+#print axioms FiveNoFive.large_eleven_divisor
+#print axioms FiveNoFive.eleven_divisor_12400
+#print axioms FiveNoFive.eleven_billion_cases
+#print axioms FiveNoFive.eleven_billion_divisors
+#print axioms FiveNoFive.six_large_or_finite_eleven
+#print axioms FiveNoFive.half_billion_from_residual
+#print axioms FiveNoFive.billion_for_all_indices
+#print axioms FiveNoFive.billion_divisor_budget
+#print axioms FiveNoFive.billion_binary_existence
+#print axioms FiveNoFive.five_billion_every_exponent
+#print axioms FiveNoFive.billion_combined_divisor_budget
+#print axioms FiveNoFive.six_billion_composite_binary
+#print axioms FiveNoFive.six_billion_special_two
