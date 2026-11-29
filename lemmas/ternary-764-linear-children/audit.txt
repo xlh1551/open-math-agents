@@ -1,0 +1,39 @@
+Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
+
+'Ternary764.child_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.halves_le_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.descendant_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.root_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.root_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.binary_child_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.child_over_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.linear_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.explicit_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.unbounded_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.trimmed_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.asymptotic_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.primitive_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+680b4672139970af467ecfdf3103bb4042b3fcbb462c2ffa1d7c6fde72760c1b  UnitaryLowValuation.lean
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+df595c1e46081defe49c5c14526c52b649e8d8f07a10eb3a6f47bdadd696a9bb  OddFiveSeedBalance.lean
+ebc580fd74cd02e8918ac74bea6e7668987579d3c6dadb62d82b115417c61e9a  OddFiveSeedArithmetic.lean
+7350ff9ec2804460b5724e6194bfc1a797192b09a93f40c5febe6003f35e8537  OddFiveDivisorCount.lean
+705a4ff96c5210cb32e9e2bc26565a82f251205d5f4e1c72ea55ba682a6bf13e  OddFivePolynomialTransfer.lean
+f1c116843f645e76770bc4c28966526327fb6fdb4ff17424b523685106918bbf  OddFiveOrderCongruences.lean
+347eee5d44e490f97c147ebd962c00d46b06e2ac475d0caebda99c9194c1a817  OddFiveDoublePrimitive.lean
+0a0248a465e238ec917f618202c3f7ecf76db51a32b05ba30058411c76266e22  OddFiveWeightedBudget.lean
+13a5953a028c13afa23670ddcf8e003f8f47ef8b3bc7eb98195c31e03c5ef321  OddFivePrimitiveDivisors.lean
+72f3ed056a86a428e55a1bc978f05ef74abf3239df57978100b1f6b167e8193c  EvenFiveGenericOrders.lean
+4ad140c0eafb612d830135c3afa46c7654d5118f92bcab047f3d426ca487f80e  FermatClosureLucas.lean
+878861f8e9a2978be6f27417e03c456e9ac06628086c944ea620779cee995d1b  Ternary764Order.lean
+07cf72e3c3f0151a3807ecf4978b76c8fef80afb8c2f1c33d4ce32853612bbd5  Ternary764Support.lean
+5ad7a56007ca9c70cfe2f63d34e2b0415ecd44bc536b76d3729276064de92f47  Ternary764DescendantProduct.lean
+cc84ef8e4ec5b00f90cd075cc9776f64c7fc9e7211ac8c078910ef45a419c913  Ternary764Uniform.lean
+560b2b22ede32e85f0bcd3e48731fcd17189c2dc895effbc6ba1ce260c937f9a  Ternary764LinearChild.lean
+a1b7a540ebb9df5eac3f67bf679ce771e44025d150f32d88f706ce24fc9f6412  Ternary764HalfSlope.lean
+c58fbea5efc93b3a39de5501e0e71d4daf57947676ca0407a4120130298d6325  Ternary764PrimitiveChild.lean
+4926454b2004f7e237e4e5195095840836acb7eda7bcc0094c35b413087d4827  Ternary764UniformAudit.lean
