@@ -1,4 +1,4 @@
-import FiveOddComplete
+import FiveNoFiveSupplierComplete
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -205,3 +205,16 @@ import FiveOddComplete
 #print axioms FiveNoFive.newLevel53x12
 #print axioms FiveNoFive.newLevel79x8
 #print axioms FiveNoFive.newLevel79x11
+#print axioms FiveNoFive.minimum_exponents53
+#print axioms FiveNoFive.supplier53_mass
+#print axioms FiveNoFive.second_table
+#print axioms FiveNoFive.second_cover
+#print axioms FiveNoFive.seniorClose0
+#print axioms FiveNoFive.second_supplier_is_373
+#print axioms FiveNoFive.shift_order
+#print axioms FiveNoFive.binary_source_mod_eight
+#print axioms FiveNoFive.ordinary_source_of_misses
+#print axioms FiveNoFive.source_of_seven_mod_eight
+#print axioms FiveNoFive.unique_source_of_nonsquare
+#print axioms FiveNoFive.supplier373_lower
+#print axioms FiveNoFive.large_supplier_of_373
