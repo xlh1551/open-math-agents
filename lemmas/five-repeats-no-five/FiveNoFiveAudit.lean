@@ -1,4 +1,4 @@
-import FiveSideComplete
+import FiveNoFiveResidualIndex
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -294,3 +294,24 @@ import FiveSideComplete
 #print axioms FiveNoFive.closeSideLeaf0
 #print axioms FiveNoFive.forced541_of_53_odd_half
 #print axioms FiveNoFive.residual11923
+#print axioms FiveNoFive.closeResidual0
+#print axioms FiveNoFive.closeResidual1
+#print axioms FiveNoFive.closeResidual2
+#print axioms FiveNoFive.closeResidual3
+#print axioms FiveNoFive.closeResidual4
+#print axioms FiveNoFive.closeResidual5
+#print axioms FiveNoFive.closeResidual6
+#print axioms FiveNoFive.binary_43_iff
+#print axioms FiveNoFive.binary_11923_iff
+#print axioms FiveNoFive.index1987_requires_53
+#print axioms FiveNoFive.exact_binary_primes
+#print axioms FiveNoFive.binary_small_product
+#print axioms FiveNoFive.index13909
+#print axioms FiveNoFive.exclusive_binary_indices
+#print axioms FiveNoFive.residual_small_product
+#print axioms FiveNoFive.possible_small_products
+#print axioms FiveNoFive.residual_exponents
+#print axioms FiveNoFive.residual11923_forced
+#print axioms FiveNoFive.index1987_square
+#print axioms FiveNoFive.exceptional_index_cofactor
+#print axioms FiveNoFive.exceptional_index_gap
