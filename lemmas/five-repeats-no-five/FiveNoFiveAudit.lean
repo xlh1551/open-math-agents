@@ -1,4 +1,4 @@
-import FiveCountSpectrum
+import FiveEightComposite
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -537,3 +537,20 @@ import FiveCountSpectrum
 #print axioms FiveNoFive.low_eleven_count_bound
 #print axioms FiveNoFive.eight_above_threshold
 #print axioms FiveNoFive.eight_above_low_eleven_threshold
+#print axioms FiveNoFive.childless_shift_size
+#print axioms FiveNoFive.prime_index_large_child
+#print axioms FiveNoFive.source_disjoint
+#print axioms FiveNoFive.orderFamily_disjoint
+#print axioms FiveNoFive.orderFamily_disjoint_repeat
+#print axioms FiveNoFive.prime_orderFamily_two
+#print axioms FiveNoFive.orderFamily_count_in
+#print axioms FiveNoFive.orderFamily_count
+#print axioms FiveNoFive.local_pair_residual
+#print axioms FiveNoFive.local_empty
+#print axioms FiveNoFive.local_pair_below
+#print axioms FiveNoFive.orderFamily_two_all_primes
+#print axioms FiveNoFive.prime_divisor_count
+#print axioms FiveNoFive.orderFamily_cost
+#print axioms FiveNoFive.costly_outside_orders
+#print axioms FiveNoFive.composite_exponent_large
+#print axioms FiveNoFive.eight_for_composite
