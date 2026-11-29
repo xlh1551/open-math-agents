@@ -1,4 +1,4 @@
-import FiveNoFiveDivisorMilestone
+import FiveNoFiveCompositeBillion
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -429,3 +429,15 @@ import FiveNoFiveDivisorMilestone
 #print axioms FiveNoFive.all_billion_divisor_count
 #print axioms FiveNoFive.billion_at_1777
 #print axioms FiveNoFive.billion_counts_of_large_exponent
+#print axioms FiveNoFive.binary_block_lower
+#print axioms FiveNoFive.multiplicative_order_growth
+#print axioms FiveNoFive.odd_le_totient_sq
+#print axioms FiveNoFive.binary_factor_from_size
+#print axioms FiveNoFive.squarefree_binary_order_ratio
+#print axioms FiveNoFive.arbitrarily_large_order_ratio
+#print axioms FiveNoFive.squarefree_binary_fourth_root
+#print axioms FiveNoFive.ordinary_fourth_root
+#print axioms FiveNoFive.billion_for_composite_divisor
+#print axioms FiveNoFive.composite_billion_budget
+#print axioms FiveCyclotomicMass.eval_two_lower
+#print axioms FiveBinaryBillionGrid.sevenComplete
