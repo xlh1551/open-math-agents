@@ -1,0 +1,63 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+680b4672139970af467ecfdf3103bb4042b3fcbb462c2ffa1d7c6fde72760c1b  UnitaryLowValuation.lean
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+df595c1e46081defe49c5c14526c52b649e8d8f07a10eb3a6f47bdadd696a9bb  OddFiveSeedBalance.lean
+ebc580fd74cd02e8918ac74bea6e7668987579d3c6dadb62d82b115417c61e9a  OddFiveSeedArithmetic.lean
+7350ff9ec2804460b5724e6194bfc1a797192b09a93f40c5febe6003f35e8537  OddFiveDivisorCount.lean
+705a4ff96c5210cb32e9e2bc26565a82f251205d5f4e1c72ea55ba682a6bf13e  OddFivePolynomialTransfer.lean
+f1c116843f645e76770bc4c28966526327fb6fdb4ff17424b523685106918bbf  OddFiveOrderCongruences.lean
+347eee5d44e490f97c147ebd962c00d46b06e2ac475d0caebda99c9194c1a817  OddFiveDoublePrimitive.lean
+0a0248a465e238ec917f618202c3f7ecf76db51a32b05ba30058411c76266e22  OddFiveWeightedBudget.lean
+13a5953a028c13afa23670ddcf8e003f8f47ef8b3bc7eb98195c31e03c5ef321  OddFivePrimitiveDivisors.lean
+72f3ed056a86a428e55a1bc978f05ef74abf3239df57978100b1f6b167e8193c  EvenFiveGenericOrders.lean
+36497bc0765b44ace76b9d541353eb37158903f3828c25ff1ce37c5efb178d37  EvenFiveCompanion.lean
+6cebe09362790846b497d0c3e02e3e8314edd95ef8e423850e8b4cad0b93caab  EvenFiveFermatIndex.lean
+83c5b929027f0297d7bcdafbaa7a659ea807b54534e9f91187ff56aa632f92a9  EvenFiveCoreCertificate.lean
+3b983ddb66135a63791fe777d5c93fbe40ac1f3f4f81524838ffda6bd1a8fa19  EvenFiveCoreFilters.lean
+a695e0ff44db0df2e975216b15b042e37030b56f0fc77b1ad1b6c0035691ada2  EvenFiveCoreModNine.lean
+02772a2b499ded616f659c3bd56f42383cafc69b8bd8f190e1f2cdd0abdde4ff  EvenFiveSourceBalance.lean
+08fa6bc9516c68960ca3a1bdc3fd70a4471780e3494ddf3d18b9b1c322362e77  EvenFivePairedSources.lean
+4e28bd441166991036ac26a237bca39a2dfbdceb70da7b29535a4af553955090  EvenFiveSourceIndex.lean
+5df40cba2b4fb5ab2c3d896442dc8cc25e3838bbefeb370d3145979924001fba  EvenFiveMersenneRestriction.lean
+abaaedf22740f8e9defe5953528f50a13bc9c21c648ea19b4cc265470ea4a881  EvenFiveSuccessorFactors.lean
+d72a0b7351f7858f8a521f697c73e58de3efcb0971f3f1030a9337048444fe56  EvenFiveSecondGeneration.lean
+27928835e0aaddc32a0d9d22f211ac4782fb533d5a32ee6cbc3e2765d39efac3  EvenFiveSuccessorBudget.lean
+167fd3fa235f574cd34d140624c15683fa2eddebac6ecf9488d5bc2dd41fc603  EvenFiveExponentBudget.lean
+26c36d17f09eb894d2d2f1f6b657dcee4be171538d01f29570167d6f68c7022f  FermatSquarefreeCyclotomic.lean
+ee08ef54625f41b6d927ac7362b0d2cfecfc0b5495228a1a2071de3657f2b258  FermatSquarefreeSources.lean
+40bdb1ef0c7b33c0924ded74a496c86e2068929d693f683f16bb629a3c5454b9  FermatExponentialBudget.lean
+64437432a23e79a2ea8a7d41ee0480e3fdef12af5a737dc5ba95360e728fde38  FermatPrimePowerIndices.lean
+f433bf44e62f49324a85768e923f26452fb5cf8ab6dee48edc5092ced1db4469  FermatBlockSplitting.lean
+d784b6df05262be71105672ee50c94368c0276f72afb83ec893db7b6377d14a3  EvenFiveRoughIndices.lean
+f5c9f54c8043478151c4d6b5be1a2acbe6a599cf416a201adb3b6519f39a4ba6  EvenFiveDirichletIndices.lean
+7a35eb3dd9b6e3f602a3a1cb92d7f15ff28166354485abab95e74cd3e7761ac6  FermatMinimalPeriods.lean
+ac6f2bb521833ef3ac760cab7571420cec989a0b29299df9f6fb987b55e1147f  FermatPrimitiveObstructions.lean
+186939da1b72f97cc40bc6085102513a07b48e2a22ed8a7f5b62c5f0944e93d2  FermatPeriodsFiveBudgetAudit.lean
+
+'FermatSquarefree.block_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.block_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.block_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.block_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.prime_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.prime_factor_not_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.squarefree_five_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.exponential_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.prime_core_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.prime_power_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.factor_count_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.index_factor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.prime_block_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatSquarefree.split_divisor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.forbidden_half_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.excludes_half_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.rough_obstructions_of_primes_in_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.unbounded_rough_mersenne_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFiveSource.unbounded_rough_excluded_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatMinimalPeriods.minimal_of_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatMinimalPeriods.subprogression_of_minimal_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatMinimalPeriods.primitive_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatMinimalPeriods.no_finite_divisor_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermatMinimalPeriods.every_progression' depends on axioms: [propext, Classical.choice, Quot.sound]

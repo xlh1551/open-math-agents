@@ -1,0 +1,26 @@
+import FermatBlockSplitting
+import FermatPrimitiveObstructions
+#print axioms FermatSquarefree.block_cast
+#print axioms FermatSquarefree.block_mod_eight
+#print axioms FermatSquarefree.block_dvd
+#print axioms FermatSquarefree.block_order
+#print axioms FermatSquarefree.prime_core
+#print axioms FermatSquarefree.prime_factor_not_one
+#print axioms FermatSquarefree.squarefree_five_source
+#print axioms FermatSquarefree.exponential_budget
+#print axioms FermatSquarefree.prime_core_budget
+#print axioms FermatSquarefree.prime_power_period
+#print axioms FermatSquarefree.factor_count_mersenne
+#print axioms FermatSquarefree.index_factor_budget
+#print axioms FermatSquarefree.prime_block_exception
+#print axioms FermatSquarefree.split_divisor_count
+#print axioms EvenFiveSource.forbidden_half_prime
+#print axioms EvenFiveSource.excludes_half_prime
+#print axioms EvenFiveSource.rough_obstructions_of_primes_in_progressions
+#print axioms EvenFiveSource.unbounded_rough_mersenne_obstructions
+#print axioms EvenFiveSource.unbounded_rough_excluded_indices
+#print axioms FermatMinimalPeriods.minimal_of_progressions
+#print axioms FermatMinimalPeriods.subprogression_of_minimal_periods
+#print axioms FermatMinimalPeriods.primitive_periods
+#print axioms FermatMinimalPeriods.no_finite_divisor_test
+#print axioms FermatMinimalPeriods.every_progression
