@@ -9,9 +9,48 @@ def small (P : Finset ℕ) (t : ℕ) := P.filter (fun p => p≤t)
 def terminals (P B : Finset ℕ) (t : ℕ) := (large P t).filter (fun p => (p+1).primeFactors⊆B)
 def weight (p : ℕ) : ℚ := 1/((p:ℚ)-1)
 
-theorem forest_tail {P B : Finset ℕ} (H : SmoothData P B) (t : ℕ) (tp : 2≤t) :
+def smallTerminals (P B : Finset ℕ) (t : ℕ) := (small P t).filter (fun p => (p+1).primeFactors⊆B)
+
+/-- Any low nonterminal already consumes one low child. A high parent cannot
+use that child again, leaving at most one crossing per low terminal. -/
+theorem crossings {P B L : Finset ℕ} (H : SmoothData P B) {t : ℕ} (f : ℕ → ℕ)
+    (high : L⊆large P t) (lands : ∀p∈L, f p∈small P t ∧ f p∣p+1) :
+    L.card≤(smallTerminals P B t).card := by
+  classical
+  let A := small P t
+  let F := smallTerminals P B t
+  let X := A \ F
+  have FA : F⊆A := filter_subset _ _
+  have AP : A⊆P := filter_subset _ _
+  have LP : L⊆P := high.trans (filter_subset _ _)
+  have take (p : ℕ) (pm : p∈X) : ∃q∈A,q∣p+1 := by
+    obtain ⟨pa,nf⟩ := mem_sdiff.mp pm
+    obtain ⟨q,qp,qd,sm⟩ := (H.next p (AP pa)).resolve_left (fun ss => nf (mem_filter.mpr ⟨pa,ss⟩))
+    have top : p≤t := (mem_filter.mp pa).2
+    have gt := H.big q qp
+    exact ⟨q,mem_filter.mpr ⟨qp,by omega⟩,qd⟩
+  let g (p : ℕ) := if h:p∈X then (take p h).choose else f p
+  have spec (p : ℕ) (pm : p∈X∪L) : g p∈A ∧ g p∣p+1 := by
+    by_cases x : p∈X
+    · rw [show g p=(take p x).choose from dif_pos x];exact (take p x).choose_spec
+    · rw [show g p=f p from dif_neg x];exact lands p ((mem_union.mp pm).resolve_left x)
+  have up : X∪L⊆P := union_subset ((sdiff_subset ..).trans AP) LP
+  have size : (X∪L).card≤A.card := by
+    apply card_le_card_of_injOn g (fun p pm => (spec p pm).1)
+    intro p pm q qm eq
+    exact H.unique p (up pm) q (up qm) (g p) (AP (spec p pm).1) (spec p pm).2 (eq ▸ (spec q qm).2)
+  have dis : Disjoint X L := disjoint_left.mpr fun p xp lp => by
+    have a : p≤t := (mem_filter.mp (mem_sdiff.mp xp).1).2
+    have b : t<p := (mem_filter.mp (high lp)).2
+    omega
+  rw [card_union_of_disjoint dis] at size
+  have complement : X.card+F.card=A.card := card_sdiff_add_card_eq_card FA
+  change L.card≤F.card
+  omega
+
+theorem forest_tail_sharp {P B : Finset ℕ} (H : SmoothData P B) (t : ℕ) (tp : 2≤t) :
     ∑p∈large P t,weight p ≤
-      2*((small P t).card/(t:ℚ)+∑p∈terminals P B t,weight p) := by
+      2*((smallTerminals P B t).card/(t:ℚ)+∑p∈terminals P B t,weight p) := by
   classical
   let U := large P t
   let A := terminals P B t
@@ -34,9 +73,10 @@ theorem forest_tail {P B : Finset ℕ} (H : SmoothData P B) (t : ℕ) (tp : 2≤
   have subL : L⊆V := filter_subset _ _
   have subG : G⊆V := filter_subset _ _
   have lt0 (p : ℕ) (pm : p∈U) : t<p := (mem_filter.mp pm).2
-  have ct : L.card ≤ (small P t).card := card_le_card_of_injOn f (fun p pm =>
-    mem_filter.mpr ⟨(spec p (subL pm)).1,(mem_filter.mp pm).2⟩) (inj.mono subL)
-  have lp : (∑p∈L,weight p) ≤ (small P t).card/(t:ℚ) := by
+  have ct : L.card ≤ (smallTerminals P B t).card := crossings H f
+    (fun p pm => (mem_sdiff.mp (subL pm)).1) (fun p pm =>
+      ⟨mem_filter.mpr ⟨(spec p (subL pm)).1,(mem_filter.mp pm).2⟩,(spec p (subL pm)).2.1⟩)
+  have lp : (∑p∈L,weight p) ≤ (smallTerminals P B t).card/(t:ℚ) := by
     calc ∑p∈L,weight p ≤ ∑_p∈L,1/(t:ℚ) := by
           apply sum_le_sum
           intro p pm
@@ -68,7 +108,14 @@ theorem forest_tail {P B : Finset ℕ} (H : SmoothData P B) (t : ℕ) (tp : 2≤
   have splitU : (∑p∈V,weight p)+(∑p∈A,weight p)=∑p∈U,weight p := sum_sdiff subA
   have splitV : (∑p∈L,weight p)+(∑p∈G,weight p)=∑p∈V,weight p :=
     sum_filter_add_sum_filter_not ..
-  change (∑p∈U,weight p)≤2*((small P t).card/(t:ℚ)+∑p∈A,weight p)
+  change (∑p∈U,weight p)≤2*((smallTerminals P B t).card/(t:ℚ)+∑p∈A,weight p)
   linarith only [gp,lp,splitU,splitV]
+
+theorem forest_tail {P B : Finset ℕ} (H : SmoothData P B) (t : ℕ) (tp : 2≤t) :
+    ∑p∈large P t,weight p ≤ 2*((small P t).card/(t:ℚ)+∑p∈terminals P B t,weight p) := by
+  have cap : ((smallTerminals P B t).card:ℚ)≤(small P t).card := by
+    exact_mod_cast Finset.card_le_card (filter_subset (fun p : ℕ => (p+1).primeFactors⊆B) (small P t))
+  have d := div_le_div_of_nonneg_right cap (by positivity : (0:ℚ)≤t)
+  exact (forest_tail_sharp H t tp).trans (by linarith only [d])
 
 end FiveNoFive

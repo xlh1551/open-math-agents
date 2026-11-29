@@ -1,4 +1,4 @@
-import FiveNoFiveFourForced
+import FiveNoFiveSixForced
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -119,3 +119,21 @@ import FiveNoFiveFourForced
 #print axioms FiveNoFive.cforced53m61
 #print axioms FiveNoFive.four_forced
 #print axioms FiveNoFive.unique_parent_of_31
+#print axioms FiveNoFive.two_sources
+#print axioms FiveNoFive.extra_block
+#print axioms FiveNoFive.deep_sound
+#print axioms FiveNoFive.low_deep
+#print axioms FiveNoFive.six_forced
+#print axioms FiveNoFive.unique_parent_of_37
+#print axioms FiveNoFive.crossings
+#print axioms FiveNoFive.forest_tail_sharp
+#print axioms FiveNoFive.terminal_mass_with_exclusions
+#print axioms FiveNoFive.sharp_high_reciprocal
+#print axioms FiveNoFive.cforced41m67x0
+#print axioms FiveNoFive.cforced41m67x1
+#print axioms FiveNoFive.cforced41m73x0
+#print axioms FiveNoFive.cforced41m73x1
+#print axioms FiveNoFive.cforced53m67x0
+#print axioms FiveNoFive.cforced53m67x1
+#print axioms FiveNoFive.cforced53m73x0
+#print axioms FiveNoFive.cforced53m73x1
