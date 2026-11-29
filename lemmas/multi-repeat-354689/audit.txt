@@ -28,7 +28,21 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'MultiRepeat.binary_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MultiRepeat.listed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MultiRepeat.binary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.separated_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MultiRepeat.combined_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.mixed_value_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.mixed_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.half_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.squarefree_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.many_repeated_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.binary_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.binary_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.component_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.binary_two_valuations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.strengthened_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.prime65648915359956289' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.prime213046137463591281601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.level_five' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -45,5 +59,12 @@ e905d81bb40aa50c43a2df933d83d8d602f08c0a842db278e692b1d59ebc3c00  MultiRepeatPro
 57553aee9bdaf343ead7084b2efb9874f42715312d682f1f8c7c50f631ac60ef  MultiRepeatTowers.lean
 6816966cef15d3076a6e092246d394b19162c99d31e5c89a70bee38002aab629  MultiRepeatCatalog.lean
 b3cc655622f2e7a6354a560307d6db749c2b1b1abb44f82ec84663b3211d306d  MultiRepeatBudget.lean
-5308acbf2e31baf17db0f7f44262fe9c66c86c085020aa437a0974be68b6f405  MultiRepeatBinary.lean
-01fa9197bcf1ac75476138fdbc637e580ea2d3bd3a156d9f5bd02007a33fa9b1  MultiRepeatAudit.lean
+0df4ade6560a7bccd7cba0fc5bee5bcb10de5b288e6ad0b1923c0cfb9ed7a128  MultiRepeatBinary.lean
+38f3b2762f6a7b3eab4ecd666ac0a8dce2fa4d7e524f3ab4c623c5baaa60922c  MultiRepeatMixed.lean
+4aee948c84e3bd579650ec61ee9c460e8cb341b2451c34c36398bfdf851d247a  MultiRepeatSquarefree.lean
+c0b6f2a9ab92a82f58af3c867859fadeb80e5197946b5126e9212a32f35bafdf  MultiRepeatProgressions.lean
+f3f14ea99569b10b50b10cf81b92a65f2e76dc8c0d48f055411cae526244cc7f  MultiRepeatBinaryRefinement.lean
+4ad140c0eafb612d830135c3afa46c7654d5118f92bcab047f3d426ca487f80e  FermatClosureLucas.lean
+88428cd403007036e8502dddd0b600348e5fd04e7e2e7918bc1e142f3712b8a1  MultiRepeatFivePrimes.lean
+85825711f79f2dce10e7c17bd0ebdff079d36715d6847c95209b31cbd4900278  MultiRepeatLevelFive.lean
+2b8c9bde307b3f1dfb793569113df2e061ebb32b3a838eae4eb54662ec3b58c8  MultiRepeatAudit.lean

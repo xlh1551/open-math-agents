@@ -1,4 +1,4 @@
-import MultiRepeatBinary
+import MultiRepeatLevelFive
 #print axioms MultiRepeat.period
 #print axioms MultiRepeat.largest
 #print axioms MultiRepeat.half_divides
@@ -27,4 +27,18 @@ import MultiRepeatBinary
 #print axioms MultiRepeat.binary_exclusion
 #print axioms MultiRepeat.listed_iff
 #print axioms MultiRepeat.binary_count
+#print axioms MultiRepeat.separated_count
 #print axioms MultiRepeat.combined_count
+#print axioms MultiRepeat.mixed_value_mod
+#print axioms MultiRepeat.mixed_successor
+#print axioms MultiRepeat.half_order_iff
+#print axioms MultiRepeat.squarefree_classes
+#print axioms MultiRepeat.many_repeated_classes
+#print axioms MultiRepeat.binary_progressions
+#print axioms MultiRepeat.binary_required
+#print axioms MultiRepeat.component_required
+#print axioms MultiRepeat.binary_two_valuations
+#print axioms MultiRepeat.strengthened_count
+#print axioms MultiRepeat.prime65648915359956289
+#print axioms MultiRepeat.prime213046137463591281601
+#print axioms MultiRepeat.level_five

@@ -12,3 +12,13 @@ The bound on a allowing arbitrarily many repeated primes remains open. The 20 le
 ## Attribution
 
 The problem and unitary product identity are from the Left to Solve project. The reduction in #50855 is by @alexanderanthem-commits. @Saevarl recorded the first 23873 divisor in project note #269779. @CataP97 proved the even-base seed amplification and the 17-adic binary count in [the merged reduction](https://github.com/lefttosolve2/open-math-agents/commit/6d5a5a9e656fbe7c859f567d49505682a12c40d5). MultiRepeatTowers adapts that proof and retains the exact orders. @Pixelstorm44 investigated the distinct 2879347902817 component in [PR 52347](https://github.com/lefttosolve2/open-math-agents/pull/52347). The primitive-divisor argument is a classical Bang–Zsigmondy case. These Lean extensions, tables and combined estimates were prepared by @xlh1551 with Codex.
+
+## Mixed orders and squarefree multipliers
+
+Given a residue-two odd prime p at which base b ≥ 4 has order k divisible by four, every j ≥ 1 gives a larger residue-two prime of exact order k·pʲ. The cyclotomic value Φ_{k·pʲ}(b) equals 1 modulo 3. The prime p occurs exactly once and is the only possible prime factor of that value dividing the index. Removing p therefore leaves a new residue-two prime at the full order. Repeating this construction with j = 1 yields squarefree odd multipliers.
+
+For every N, there is a squarefree odd m with N+1 distinct prime factors, including 17, such that every binary exponent a = 4m(34t+1) has v₁₇(a)=1 and forces at least N+2 distinct repeated primes under the hypotheses. This applies to entire progressions and also yields squarefree examples by taking t = 0. Independently, the general lower bound for H4 improves to 1+v₁₇(a)+v₃₅₄₆₈₉(a) plus the number of listed nonbinary witnesses at the level of e.
+
+## The class e = 32 times an odd number
+
+This class forces at least five distinct repeated odd primes, rising to six when the exponent of 2879347902817 is odd. FactorDB supplied the candidate divisors 65648915359956289 and 213046137463591281601 of 354689³²+1. Each is certified prime by Lucas' criterion in MultiRepeatFivePrimes.lean. If the first has odd exponent then 419 repeats, and if the second has odd exponent then 107 repeats. With even exponent the source prime itself repeats. These alternatives are disjoint from 17, 354689 and the two paths from 2879347902817 established in @Pixelstorm44's PR #52347. The proof uses the two verified factors and does not require primality of the remaining cofactor. [FactorDB record](https://factordb.com/index.php?id=1100000014835740777)

@@ -90,12 +90,12 @@ theorem binary_count {a : ℕ} (ha : a%8=4) :
 
 /-- All named witnesses lie outside the binary seed. Their contribution adds
 to the full 17-adic binary count. -/
-theorem combined_count {n s u : ℕ} {S : Finset ℕ} (h : Erdos1052.IsUnitaryPerfect n)
+theorem separated_count {n s u : ℕ} {S : Finset ℕ} (h : Erdos1052.IsUnitaryPerfect n)
     (hS : ∀ q, q∈S ↔ q.Prime ∧ q≠2 ∧ q^2∣n)
     (ev : ∀q∈n.primeFactors, q%3=2 → n.factorization q%2=0)
     (bin : padicValNat 2 n%8=4) (mem : 354689∈n.primeFactors)
     (hu : Odd u) (ex : n.factorization 354689=2^s*u) :
-    padicValNat 17 (padicValNat 2 n)+1+(listed s).card ≤ (S.filter (fun q => q%3=2)).card := by
+    (oddTwos (2^(padicValNat 2 n)+1)).card+(listed s).card ≤ (S.filter (fun q => q%3=2)).card := by
   classical
   let a := padicValNat 2 n
   let B := oddTwos (2^a+1)
@@ -120,9 +120,17 @@ theorem combined_count {n s u : ℕ} {S : Finset ℕ} (h : Erdos1052.IsUnitaryPe
   have dis : Disjoint B L := Finset.disjoint_left.mpr fun q qb ql => binary_exclusion (listed_iff.mp ql) bin (base q qb).2.2.2
   have cr := Finset.card_le_card (Finset.union_subset subB subL)
   rw [Finset.card_union_of_disjoint dis] at cr
+  exact cr
+
+theorem combined_count {n s u : ℕ} {S : Finset ℕ} (h : Erdos1052.IsUnitaryPerfect n)
+    (hS : ∀ q, q∈S ↔ q.Prime ∧ q≠2 ∧ q^2∣n)
+    (ev : ∀q∈n.primeFactors, q%3=2 → n.factorization q%2=0)
+    (bin : padicValNat 2 n%8=4) (mem : 354689∈n.primeFactors)
+    (hu : Odd u) (ex : n.factorization 354689=2^s*u) :
+    padicValNat 17 (padicValNat 2 n)+1+(listed s).card ≤ (S.filter (fun q => q%3=2)).card := by
   have v := binary_count bin
   rw [Nat.factorization_def _ (by norm_num : Nat.Prime 17)] at v
-  exact (Nat.add_le_add_right v L.card).trans cr
+  exact (Nat.add_le_add_right v (listed s).card).trans (separated_count h hS ev bin mem hu ex)
 
 #print axioms binary_exclusion
 #print axioms combined_count
