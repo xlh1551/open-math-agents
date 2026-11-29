@@ -1,4 +1,4 @@
-import FiveBillionJointOrders
+import FiveSixCompleteMilestone
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -477,3 +477,25 @@ import FiveBillionJointOrders
 #print axioms FiveNoFive.binary_and_eleven_budget
 #print axioms FiveNoFive.combined_exact_orders
 #print axioms FiveNoFive.seven_billion_of_composite_half
+#print axioms FiveSmoothEnumeration.mem_products
+#print axioms FiveNoFive.Terminal53.checked
+#print axioms FiveNoFive.Terminal53.mass
+#print axioms FiveNoFive.forest_dyadic_budget
+#print axioms FiveNoFive.large_cost_if_five
+#print axioms FiveNoFive.total_dyadic_cost
+#print axioms FiveNoFive.terminal53_dyadic_bound
+#print axioms FiveNoFive.five_billion_small_prime
+#print axioms FiveNoFive.pair_from_empty
+#print axioms FiveNoFive.composite_witness
+#print axioms FiveNoFive.pair_from_residual
+#print axioms FiveNoFive.six_billion_all
+#print axioms FiveNoFive.terminal41_universal_bound
+#print axioms FiveNoFive.terminal53_universal_bound
+#print axioms FiveNoFive.universal_dyadic_bound
+#print axioms FiveNoFive.large_ordinary_edge
+#print axioms FiveNoFive.largeRoots_cost
+#print axioms FiveNoFive.binary_eleven_root_count
+#print axioms FiveNoFive.two_binary_for_composite
+#print axioms FiveNoFive.bound_if_roots_fill_six
+#print axioms FiveNoFive.six_count_prime
+#print axioms FiveNoFive.seven_if_binary_very_large
