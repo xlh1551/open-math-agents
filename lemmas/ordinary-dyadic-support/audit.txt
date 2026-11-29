@@ -17,6 +17,23 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'OrdinaryDyadicSupport.grow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OrdinaryDyadicSupport.cardinality_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OrdinaryDyadicSupport.prime_index_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.smooth_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.smooth_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.polynomial_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.tail_from_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.smooth_reciprocal_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.actual_smooth_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.exceptional_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.actual_smooth_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.actual_smooth_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.uniform_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.component_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.component_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.component_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.component_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.next_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.bounded_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.bounded_order_statistic' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -29,4 +46,11 @@ ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryChecked
 7b7e83ebba49701df2f4db63c790a7ac5e7586c32d5bba148067a321adcae979  OrdinaryPrimeIndexBound.lean
 7610d03aa9419c32985df209762adf3af5b01237ee34ad68f386e533265fe7ec  OrdinaryFibreExtension.lean
 2541307b81ee05e587f338bfe0fe4c28b7b650cc4176477105064db7bec72058  OrdinaryFibreCardinality.lean
-468b51b425aee84dc81dfef92b6d0f058adf30cb387d759bb33e7c649fdf9185  OrdinaryAudit.lean
+1bd82dd8786ed2c2757b2361623c5055a4089421fe0dce7e7cc60291d2a0b7dd  OrdinarySmoothSupport.lean
+1426cd990bbf8848bdc130a2a2913ff21f44fc05eabace7f8dac46e6bb67dd49  OrdinarySmoothTail.lean
+51dc559f9f47ce0d7096546c7b038ebcb126c67f509e9fe9a6cecc4b9523fe2c  OrdinaryUniformTail.lean
+a070e95d906171db2756f2cc1b9194fe9c9740f706f09cd44a8e0f28bf238c85  OrdinaryUnitaryComponents.lean
+f1cfa2caa22a2cb3415581931f087f32c220038c2e7fe4a2fbe51ddc80eb4a42  OrdinaryComponentGap.lean
+a58c7e992da5ad96ef2591935f7017fc9a7e0c774594d74a083b8758b6c3777c  OrdinaryComponentRanks.lean
+5a705bca366750a3ae8ca3778bdb721d053b34105a05eea058bbc454d1677535  OrdinaryResults.lean
+5a282a9279b5dd7112c75cfaeb98d87d386dd863e9916104e61ff9ec10e06bd0  OrdinaryAudit.lean

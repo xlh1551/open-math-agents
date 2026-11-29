@@ -1,4 +1,4 @@
-import OrdinaryFibreCardinality
+import OrdinaryResults
 #print axioms OrdinaryDyadicSupport.charge_count
 #print axioms OrdinaryDyadicSupport.actual
 #print axioms OrdinaryDyadicSupport.dyadic_count
@@ -16,3 +16,20 @@ import OrdinaryFibreCardinality
 #print axioms OrdinaryDyadicSupport.grow_prefix
 #print axioms OrdinaryDyadicSupport.cardinality_bound
 #print axioms OrdinaryDyadicSupport.prime_index_cardinality
+#print axioms OrdinaryDyadicSupport.smooth_count
+#print axioms OrdinaryDyadicSupport.smooth_actual
+#print axioms OrdinaryDyadicSupport.polynomial_ratio
+#print axioms OrdinaryDyadicSupport.tail_from_count
+#print axioms OrdinaryDyadicSupport.smooth_reciprocal_tail
+#print axioms OrdinaryDyadicSupport.actual_smooth_data
+#print axioms OrdinaryDyadicSupport.exceptional_card
+#print axioms OrdinaryDyadicSupport.actual_smooth_count
+#print axioms OrdinaryDyadicSupport.actual_smooth_tail
+#print axioms OrdinaryDyadicSupport.uniform_small
+#print axioms OrdinaryDyadicSupport.component_injective
+#print axioms OrdinaryDyadicSupport.component_pos
+#print axioms OrdinaryDyadicSupport.component_mass
+#print axioms OrdinaryDyadicSupport.component_tail
+#print axioms OrdinaryDyadicSupport.next_component
+#print axioms OrdinaryDyadicSupport.bounded_components
+#print axioms OrdinaryDyadicSupport.bounded_order_statistic
