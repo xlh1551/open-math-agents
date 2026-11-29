@@ -1,0 +1,49 @@
+Lean 4.33.1; Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+6b80842d408abce9ed2cf1b0e48e5a0ae89610d3e875dabb214d59b93d0b3123  FiveLargeShiftedSuppliers.lean
+ff7247ce4e0c1f7eb1b4f1b69b1e93747726573487211ca4b56be86b77266d7f  FiveTwoOrderException.lean
+12c393f537c40bbe4dad03c74685cca97829fcfee1e6c0caff8da7ca02335071  FivePairedFactorCount.lean
+d352caa769843151bcd1b7298bb901f83c3716e10172bcf2cc92e37d86981529  FivePairedFactorBudget.lean
+863f4b0593d6a95d44186e7f1b0563503c73b0c38acdba2be689746e11f10018  FivefoldIndexObstruction.lean
+8007020f54c04a14c1a4779e5babea774637b37f44b226205e2a1b3d54ec99b7  FivefoldCompositeObstruction.lean
+1722b6465f954ae7a69d129f094485186b2b67a5ec4845f14580ab4e4cbf942d  FiveShiftedLocal0.lean
+cc90fab452764e579c6971097f20720004eb170379c69dea7b6ff5cf8f24b1d9  FiveShiftedLocal8.lean
+227a81e66a03dec2473bd4ddb57c57107a7786eb9b5ff67bac41468d86c3e099  FiveShiftedLocal16.lean
+3a4f1ef102299e588aff0fe5db3a6f2770922b9af84d4225841f4a3753eaae33  FiveShiftedLocal24.lean
+ca72e7c7db9d6d11319441ba6768d01a390bea8ee04e98c0549a079567e94c36  FiveShiftedLocal32.lean
+16c8f85b0f0d3ce93edc7697040050fdab08bc285338e06085f330844ac42e42  FiveShiftedLocal40.lean
+4b48e6de7ea49389adde01752be69f68c56cadfe3408302dbab7d1f6b8db92ed  FiveShiftedLocal48.lean
+573d75d816a00c5f7a519d4295cff5417ae3f4304cd882bf4e484da8ffc16a16  FiveShiftedLocal56.lean
+45eb6a03ad5708b674b5f66d72901b320ae29ab87f6d1e4f0fecb31d3b32c3a5  FiveShiftedLocal64.lean
+c17bbdb2d8fdc9ea4f401a207236e2fbdf27731eca877039848eeaaa9403d3ed  FiveShiftedLocal72.lean
+63065414e99a2354476d26f2dd87e2fd0cd6fccf6bd37f9158c6e917dd066710  FiveShiftedLocal80.lean
+9606a7b024a2e2b1018095f58e4f22c3c8c58c2ac501d696e213d3ea8c6061aa  FiveShiftedLocal88.lean
+c677b20da423d5e9dffd6a2e17448c0b7390a0687e9babb73fbd226b189bbbb4  FiveShiftedLocal96.lean
+60895d0a3e325870cca03bda055a330da73728331807e3d85c7571d7b945d97f  FiveShiftedLocalAll.lean
+18065a550f1c5654ef4f46db5e3ce34f0b3e5939123320b7065835e1f429918d  FiveShiftedCatalogue0.lean
+eb787f6506f8b25fa924b93a32186d1cd33239f7980e216b6ea8f74f41a86657  FiveShiftedCatalogue8.lean
+3934e5df42334650d04a08a26abfb7688d2643077360ed71a054855a56afdea4  FiveShiftedCatalogue16.lean
+132f1f397b490848877a0808ab37ecc935c2c260e508e4ffb62413f222726e84  FiveShiftedCatalogueAll.lean
+f01f1be8fb16b30d6326e28cb01a248dfb3668c9af99a37cc3e036c5f429f7e1  FiveShiftedFourThousand.lean
+2ae47aebffeb2fd230cc47a6144a522a5507bfa17ee8c50e0a02e6713eea02d6  evidence/fivefold-shift-factors.json
+b75285d0d8ff29dd20d9271b9b5f9b5ecc036967dc73359c25d3dc45686a8698  evidence/fivefold-catalogue-supplement.json
+4b77f96a6518a6d68fa1402174456b3a52a6c37ca4e966d34d2a98a3ac979940  evidence/fivefold-shift-factors.py
+10e8307a358ad7c7777dae87201ea1fd8aa488f064dc41a9406f1b6b01e79fa3  evidence/fivefold-catalogue-supplement.py
+
+'FivefoldSuppliers.large_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivefoldSuppliers.large_supplier_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveOrderSeparation.one_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveOrderSeparation.shift_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveOrderSeparation.block_factor_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveOrderSeparation.paired_factor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveOrderSeparation.root_factor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveOrderSeparation.all_factor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveSuccessorTransfer.no_1777' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSuccessorTransfer.shifted_prime_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveSuccessorTransfer.shifted_small_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSuccessorTransfer.shifted_floor_3469' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSuccessorTransfer.prime_or_large_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
