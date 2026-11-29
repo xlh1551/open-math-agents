@@ -1,4 +1,4 @@
-import FiveNoFiveSupplierBudget
+import FiveNoFiveBlockConsequences
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -358,3 +358,15 @@ import FiveNoFiveSupplierBudget
 #print axioms FiveNoFive.squarefree_index_count
 #print axioms FiveNoFive.suppliers_valuation_budget
 #print axioms FiveNoFive.many_large_suppliers
+#print axioms FiveNoFive.pair_block_mod_five
+#print axioms FiveNoFive.pair_two_nontrivial_residues
+#print axioms FiveNoFive.prime_block_formula
+#print axioms FiveNoFive.prime_block_shift
+#print axioms FiveNoFive.prime_block_only_seven
+#print axioms FiveNoFive.double_index_factors
+#print axioms FiveNoFive.split_order_budget
+#print axioms FiveNoFive.other_prime_index
+#print axioms FiveNoFive.two_large_binary_of_low_eleven
+#print axioms FiveNoFive.prime_block_predecessor_primes
+#print axioms FiveNoFive.prime_block_index_coprime
+#print axioms FiveNoFive.six_large_of_low_eleven

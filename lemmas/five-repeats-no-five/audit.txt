@@ -359,6 +359,18 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'FiveNoFive.squarefree_index_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.suppliers_valuation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.many_large_suppliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.pair_block_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.pair_two_nontrivial_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.prime_block_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.prime_block_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.prime_block_only_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.double_index_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.split_order_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.other_prime_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.two_large_binary_of_low_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.prime_block_predecessor_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.prime_block_index_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.six_large_of_low_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -1519,4 +1531,8 @@ d72a0b7351f7858f8a521f697c73e58de3efcb0971f3f1030a9337048444fe56  EvenFiveSecond
 ee08ef54625f41b6d927ac7362b0d2cfecfc0b5495228a1a2071de3657f2b258  FermatSquarefreeSources.lean
 89370da67b0d255cb387b0cdaba16119fdb5a71ffbabffa75fae3c694f4fda4c  FiveNoFiveSquarefreeSuppliers.lean
 68173d1fa75d9d3faae8af784f47616969061b28482889b6bf324db2ed9c3ddb  FiveNoFiveSupplierBudget.lean
-f2bd907b6fac4aeb0d6f4caa577d4bf2ada558a6ea6a5cdc27b59f4bd18ede96  FiveNoFiveAudit.lean
+5ed78dbc5fc00ff872e7e4549e0d7d361c383785abac1cce74791e7cfdd38a40  FiveNoFivePairBlocks.lean
+c227c78c2e5952813c12898c4cfd5f18d6deafc61d6b8df3e53ab71fbf723e68  FiveNoFivePrimeBlocks.lean
+946234e98efa6f45ea2168d8e8839b7e1d32074b5c74269f5924fe6b27875012  FiveNoFiveSplitOrders.lean
+6af2cefdcb8f1ae8bcc0178dc317c9b11c824ddd6f5f02c2fcd00216a99f8de3  FiveNoFiveBlockConsequences.lean
+7a736e5a888cc138bb7f1be5452a3629da038520428d33a706adba7e29d74341  FiveNoFiveAudit.lean
