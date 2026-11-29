@@ -1,0 +1,20 @@
+import FiveSupplierConsequences
+#print axioms FiveLeafProduct.sparse_bounds
+#print axioms FiveLeafProduct.large_binary_source
+#print axioms FiveLeafProduct.sparse_ordinary_step
+#print axioms FiveLeafProduct.sparse_steps
+#print axioms FiveLeafProduct.mass_for_weight
+#print axioms FiveLeafProduct.sparse_mass
+#print axioms FiveLeafProduct.force_of_rows
+#print axioms FiveLeafProduct.seed_bounds
+#print axioms FiveLeafProduct.seed_thirteen
+#print axioms FiveLeafProduct.seed_steps
+#print axioms FiveLeafProduct.force_seed
+#print axioms FiveLeafProduct.exists_small_supplier
+#print axioms FiveLeafProduct.six_suppliers
+#print axioms FiveLeafProduct.exclude_supplier_149
+#print axioms FiveLeafProduct.five_suppliers
+#print axioms FiveLeafProduct.internal_supplier
+#print axioms FiveLeafProduct.binary_residue_unconditional
+#print axioms FiveLeafProduct.seed_primes_one_mod_twelve
+#print axioms FiveLeafProduct.binary_divisor_obstruction
