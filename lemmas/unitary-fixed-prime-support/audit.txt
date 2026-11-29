@@ -1,0 +1,19 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+bb4895efd9530ef49a70ac07346883daadd1e7375a9ef717b7fc18b183cf90bb  UnitaryFixedParity.lean
+53ad6c58410321bfaed003d59e3635535cbfb69722d037079fe6d5ba86904800  UnitaryFixedCollision.lean
+f38f2288b640970e187794b77a8f1e210aaae8551ccb0ed0df4ac0bd94c87e52  UnitaryFixedInjective.lean
+bccff5a3393256ae7b4fd2d07e8eff3d4ff08ad1debdcf4c99498cf655f768c2  UnitaryFixedSupportResult.lean
+40e1dafe9147a65728fe389b55732ba392ca877b38b807d5ba5f07ee086a2125  UnitaryDivisorRectangle.lean
+ab771584cfb172f05da9e8727036226423490834e94469cc5ba51f184cc57fdc  UnitaryFixedSupportAudit.lean
+
+'UnitaryFixedSupport.exponent_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFixedSupport.gcd_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFixedSupport.no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFixedSupport.cross_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFixedSupport.injective_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFixedSupport.unique_at_fixed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFixedSupport.divisor_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFixedSupport.enumerate_power_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

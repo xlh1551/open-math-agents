@@ -1,0 +1,9 @@
+import UnitaryDivisorRectangle
+#print axioms UnitaryFixedSupport.exponent_parity
+#print axioms UnitaryFixedSupport.gcd_difference
+#print axioms UnitaryFixedSupport.no_collision
+#print axioms UnitaryFixedSupport.cross_product
+#print axioms UnitaryFixedSupport.injective_core
+#print axioms UnitaryFixedSupport.unique_at_fixed_support
+#print axioms UnitaryFixedSupport.divisor_rectangle
+#print axioms UnitaryFixedSupport.enumerate_power_pairs
