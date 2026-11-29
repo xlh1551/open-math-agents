@@ -1,4 +1,4 @@
-import FiveNoFiveSourceProduct
+import FiveSideComplete
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -269,3 +269,28 @@ import FiveNoFiveSourceProduct
 #print axioms FiveNoFive.source_product_prime
 #print axioms FiveNoFive.source_product_squarefree
 #print axioms FiveNoFive.small_source_product_prime
+#print axioms FiveNoFive.close541Leaf0
+#print axioms FiveNoFive.close541Leaf1
+#print axioms FiveNoFive.close541Leaf2
+#print axioms FiveNoFive.close541Leaf3
+#print axioms FiveNoFive.close541Leaf4
+#print axioms FiveNoFive.close541Leaf5
+#print axioms FiveNoFive.close541Leaf6
+#print axioms FiveNoFive.close541Leaf7
+#print axioms FiveNoFive.close541Leaf8
+#print axioms FiveNoFive.support41_exponents_at_least_eight
+#print axioms FiveNoFive.forced541_of_41
+#print axioms FiveNoFive.no11923_of_41
+#print axioms FiveNoFive.only_two_small_binary
+#print axioms FiveNoFive.high_eleven_of_four
+#print axioms FiveNoFive.eleven_misses_support
+#print axioms FiveNoFive.repeated_misses_support
+#print axioms FiveNoFive.all_repeated_ordinary_supply
+#print axioms FiveNoFive.source_product_squarefree_general
+#print axioms FiveNoFive.only_small_source_primes
+#print axioms FiveNoFive.side_exponents
+#print axioms FiveNoFive.side_table
+#print axioms FiveNoFive.side_cover
+#print axioms FiveNoFive.closeSideLeaf0
+#print axioms FiveNoFive.forced541_of_53_odd_half
+#print axioms FiveNoFive.residual11923
