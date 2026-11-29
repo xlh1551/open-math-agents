@@ -1,4 +1,4 @@
-import FiveNoFiveWeightedIndexResults
+import FiveNoFiveDistinctLarge
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -337,3 +337,18 @@ import FiveNoFiveWeightedIndexResults
 #print axioms FiveNoFive.exclusive_small_indices
 #print axioms FiveNoFive.small_index_support
 #print axioms FiveNoFive.gap_for_seven
+#print axioms FiveNoFive.ordinary_order_gap
+#print axioms FiveNoFive.high_repeat_factor
+#print axioms FiveNoFive.repeat_multiple
+#print axioms FiveNoFive.small_special_iff_binary
+#print axioms FiveNoFive.exact_small_special_primes
+#print axioms FiveNoFive.no106963
+#print axioms FiveNoFive.extended_binary_primes
+#print axioms FiveNoFive.extended_root_filter
+#print axioms FiveNoFive.extended_special_roots
+#print axioms FiveNoFive.repeated_source_count
+#print axioms FiveNoFive.binary_source_count
+#print axioms FiveNoFive.combined_source_budget
+#print axioms FiveNoFive.five_distinct_large
+#print axioms FiveNoFive.six_distinct_large
+#print axioms FiveNoFive.residual_six_large
