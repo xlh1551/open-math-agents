@@ -1,4 +1,4 @@
-import FiveSevenBillionAll
+import FiveCountSpectrum
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -527,3 +527,13 @@ import FiveSevenBillionAll
 #print axioms FiveNoFive.binary_shift_size
 #print axioms FiveNoFive.seven_from_enclosure
 #print axioms FiveNoFive.seven_billion_all
+#print axioms UnitaryPrefixBound.loss
+#print axioms UnitaryPrefixBound.next_bound
+#print axioms UnitaryPrefixBound.product_bound
+#print axioms UnitaryPrefixBound.point_bound
+#print axioms UnitaryPrefixBound.binary_exponent
+#print axioms FiveNoFive.exponent_from_large_count
+#print axioms FiveNoFive.large_count_bound
+#print axioms FiveNoFive.low_eleven_count_bound
+#print axioms FiveNoFive.eight_above_threshold
+#print axioms FiveNoFive.eight_above_low_eleven_threshold
