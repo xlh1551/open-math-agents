@@ -13,3 +13,9 @@ Bounding ℓ itself remains open. A bounded descendant could lie far below a roo
 ## Attribution
 
 The project supplies the unitary product balance and the single-repeat simplification. The canonical descendant set, the grouping calculation and its Euler product identity are taken from @tctx's [proof of the sibling divisor-count estimate](https://github.com/lefttosolve2/open-math-agents/pull/72340). OrdinaryCanonicalSource.lean preserves the attribution to Erdos1052MiddleAllocation.grouped and the original-balance supply argument. The dyadic counting, reciprocal estimates, rational spacing and prime-index application were formalized by @xlh1551 with Codex.
+
+## Quantitative iteration
+
+Let t be the number of ordinary vertices in the canonical fibre. Lean also proves 8ℓ < 3+9((E+32)·4^t+1) for every eligible prime ℓ ≠ 257, without a lower threshold on ℓ. Thus a sequence of unbounded prime indices at bounded E would require unbounded fibre sizes.
+
+The proof removes any selected set S with shifted numerator U = ∏(p+1) and denominator W = ∏p. The normalized target is strictly above U/W. Clearing denominators gives a gap of at least 1/(257^(v+1)·W). The uniform tail then locates a further vertex outside S. At stage i the combined numerator budget is at most 257^[(E+32)·4^i+1]. If the fibre had only t vertices, seeking a (t+1)-th vertex would violate its cardinality. The remaining problem is to eliminate the dependence on t or otherwise exclude unbounded indices.

@@ -1,4 +1,4 @@
-import OrdinaryPrimeIndexBound
+import OrdinaryFibreCardinality
 #print axioms OrdinaryDyadicSupport.charge_count
 #print axioms OrdinaryDyadicSupport.actual
 #print axioms OrdinaryDyadicSupport.dyadic_count
@@ -11,3 +11,8 @@ import OrdinaryPrimeIndexBound
 #print axioms OrdinaryDyadicSupport.prime_factor_arithmetic
 #print axioms OrdinaryDyadicSupport.actual_fibre_identity
 #print axioms OrdinaryDyadicSupport.prime_index_witness
+#print axioms OrdinaryDyadicSupport.prefix_spacing
+#print axioms OrdinaryDyadicSupport.extend_prefix
+#print axioms OrdinaryDyadicSupport.grow_prefix
+#print axioms OrdinaryDyadicSupport.cardinality_bound
+#print axioms OrdinaryDyadicSupport.prime_index_cardinality

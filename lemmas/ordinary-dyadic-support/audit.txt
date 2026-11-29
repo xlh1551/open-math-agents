@@ -12,6 +12,11 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'OrdinaryDyadicSupport.prime_factor_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OrdinaryDyadicSupport.actual_fibre_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OrdinaryDyadicSupport.prime_index_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.prefix_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.extend_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.grow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.cardinality_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.prime_index_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -22,4 +27,6 @@ ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryChecked
 2fca1e670b3e13eb4ceff1537e716c545415c68719d8d2702a65d71f23217a84  OrdinaryReciprocalTail.lean
 77c9101b32f663109027631a9dc7d5265c12d5d1c5e1668e5617e5ba6cbcf3a4  OrdinaryFibreFloor.lean
 7b7e83ebba49701df2f4db63c790a7ac5e7586c32d5bba148067a321adcae979  OrdinaryPrimeIndexBound.lean
-1397cc6bf27ba27fd93ffbae06b72bb25b493000c84c91e8c0da9e587035bbab  OrdinaryAudit.lean
+7610d03aa9419c32985df209762adf3af5b01237ee34ad68f386e533265fe7ec  OrdinaryFibreExtension.lean
+2541307b81ee05e587f338bfe0fe4c28b7b650cc4176477105064db7bec72058  OrdinaryFibreCardinality.lean
+468b51b425aee84dc81dfef92b6d0f058adf30cb387d759bb33e7c649fdf9185  OrdinaryAudit.lean
