@@ -1,4 +1,4 @@
-import FiveNoFiveDistinctLarge
+import FiveNoFiveSupplierBudget
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -352,3 +352,9 @@ import FiveNoFiveDistinctLarge
 #print axioms FiveNoFive.five_distinct_large
 #print axioms FiveNoFive.six_distinct_large
 #print axioms FiveNoFive.residual_six_large
+#print axioms FiveNoFive.supplies_repeated_residue
+#print axioms FiveNoFive.squarefree_index_supplier
+#print axioms FiveNoFive.count_squarefree_suppliers
+#print axioms FiveNoFive.squarefree_index_count
+#print axioms FiveNoFive.suppliers_valuation_budget
+#print axioms FiveNoFive.many_large_suppliers
