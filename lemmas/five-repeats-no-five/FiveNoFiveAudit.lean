@@ -1,4 +1,4 @@
-import FiveSixCompleteMilestone
+import FiveSevenCompleteMilestone
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -499,3 +499,18 @@ import FiveSixCompleteMilestone
 #print axioms FiveNoFive.bound_if_roots_fill_six
 #print axioms FiveNoFive.six_count_prime
 #print axioms FiveNoFive.seven_if_binary_very_large
+#print axioms FiveNoFive.forbidden_predecessor_523
+#print axioms FiveNoFive.uniform_pair_residual
+#print axioms FiveNoFive.uniform_empty
+#print axioms FiveNoFive.binary_two_below_3751
+#print axioms FiveNoFive.six_count_only_low_eleven
+#print axioms FiveNoFive.seven_unless_eleven_two
+#print axioms FiveNoFive.seven_in_support_41
+#print axioms FiveNoFive.binary_grandchild_cost
+#print axioms FiveNoFive.exceptional_repeated_source
+#print axioms FiveNoFive.saturation_of_binary_pair
+#print axioms FiveNoFive.singleton_repeated_square
+#print axioms FiveNoFive.singleton_layer_misses_53
+#print axioms FiveNoFive.high_53_budget
+#print axioms FiveNoFive.six_binary_singleton
+#print axioms FiveNoFive.seven_below_3751
