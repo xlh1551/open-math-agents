@@ -1,2 +1,2 @@
-import OrdinaryFibreCardinality
+import OrdinaryIndexFamily
 import OrdinaryComponentRanks

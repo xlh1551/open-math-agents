@@ -33,3 +33,15 @@ import OrdinaryResults
 #print axioms OrdinaryDyadicSupport.next_component
 #print axioms OrdinaryDyadicSupport.bounded_components
 #print axioms OrdinaryDyadicSupport.bounded_order_statistic
+#print axioms OrdinaryDyadicSupport.descendant_closed
+#print axioms OrdinaryDyadicSupport.restrict_fibre
+#print axioms OrdinaryDyadicSupport.local_charge_count
+#print axioms OrdinaryDyadicSupport.prime_index_local_cardinality
+#print axioms OrdinaryDyadicSupport.charge_ge_888
+#print axioms OrdinaryDyadicSupport.window_889
+#print axioms OrdinaryDyadicSupport.core_mass
+#print axioms OrdinaryDyadicSupport.charge_off_core
+#print axioms OrdinaryDyadicSupport.three_anchors_or_charge
+#print axioms OrdinaryDyadicSupport.root_index
+#print axioms OrdinaryDyadicSupport.distinct_fibres
+#print axioms OrdinaryDyadicSupport.family_charge_floor
