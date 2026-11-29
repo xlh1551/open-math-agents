@@ -1,0 +1,16 @@
+import FivePeriodDensity
+import FiveExcludedRuns
+import FivePrimitiveSeedSizes
+import FiveSimultaneousDivisors
+#print axioms FiveLeafProduct.periodPrime_sound
+#print axioms FiveLeafProduct.periodValid_sound
+#print axioms FiveLeafProduct.forbidden_primes_coprime
+#print axioms FiveLeafProduct.period_arithmetic
+#print axioms FiveLeafProduct.required_gcd
+#print axioms FiveLeafProduct.finite_binary_sieve_density
+#print axioms FiveLeafProduct.excluded_binary_runs
+#print axioms FiveLeafProduct.arbitrarily_long_binary_gaps
+#print axioms FiveLeafProduct.squarefree_full_seeds
+#print axioms FiveLeafProduct.both_primitive_sizes
+#print axioms FiveLeafProduct.simultaneous_rough_witnesses
+#print axioms FiveLeafProduct.simultaneous_exponent_obstructions
