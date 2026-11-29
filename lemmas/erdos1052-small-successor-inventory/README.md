@@ -1,0 +1,13 @@
+# Small prime divisors of a prime binary block plus one
+
+Consider the two five-prime supports in @billylubanski’s reduction of Erdős 1052. Assume the conditions of FiveNoFive.Data, a = v₂(n) ≥ 25, and 13 dividing n. Let p be a prime divisor of a for which R = (2ᵖ + 1)/3 is prime, and put u = (p − 2)/5. The candidates for the first necessary condition are in FiveShiftInventoryData.lean inside sources.tar.xz.
+
+Every prime divisor q ≤ one billion of R + 1 is either 2, 11, or one of 111 explicit primes. For each of the 111 candidates there is a specified prime d dividing u, and the order of −2 modulo q is d or 5d. The only candidates in this list below one million are 227467 and 438937. Some of the 111 remaining candidates may admit further exclusions.
+
+The proof uses 2^(5u) + 1, which is squarefree under these assumptions. Every prime factor other than 3 and 11 has an order d or 5d for d > 1 dividing u. The factor 3 cancels when forming R + 1. If d is composite, every ordinary prime in either class exceeds one billion. To prove this, we replay the two complete small-prime lookup trees and close the eight residual composite indices by explicit divisibility obstructions. A further 165 prime indices are eliminated by forbidden successor chains using repeated squaring and Lucas primality certificates. All 111 remaining (d,q) pairs are checked against both trees. For a fixed R, the q other than 2 and 11 inject into the distinct prime divisors of u.
+
+For any one n the union of all such small q other than 2 and 11, over all eligible p, contributes a factor strictly below 100001/100000 to the ordinary-prime abundance product ∏(1 + 1/q). The two possible supports give smaller lists. For S = {11,17,19,41,79}, only 54 of the 111 primes survive, and the excess of the product above 1 is less than 1/134000. For S = {11,17,19,53,79}, there are 64 survivors and the excess is less than 1/203000. These refinements use explicit forced-divisor chains. For example, 313 already supplies 157, so the candidate 13353163 with 157 dividing its successor would give a second supplier. The absolute upper bound on a remains open.
+
+@xlh1551 found the eight composite-index certificates, the prime-index obstructions and the order and abundance bounds. The previous package credits the FactorDB factors used in the smaller shift-prime sieve. Install the previous packages and compile the new Lean modules in the order recorded in audit.txt. The evidence subdirectory preserves the exact integer witnesses and discovery scripts.
+
+[Previous paired-factor results and prerequisites](https://github.com/xlh1551/open-math-agents/tree/c5b2f02fa8620549e1710408336ea03137d07ebe/lemmas/erdos1052-paired-factors-and-shift-indices)
