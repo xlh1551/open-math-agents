@@ -1,0 +1,11 @@
+import FermatFiveCollision
+#print axioms FermatSuccessor.exceptional_iff
+#print axioms FermatSuccessor.corrected_matching
+#print axioms FermatSuccessor.exception_remainder
+#print axioms FermatSuccessor.exception_quadratic
+#print axioms FermatSuccessor.exception_weight_multiple
+#print axioms FermatSuccessor.exception_count_quadratic
+#print axioms FermatSuccessor.prime390001
+#print axioms FermatSuccessor.prime59509429687890001
+#print axioms FermatSuccessor.prime29754714843945001
+#print axioms FermatSuccessor.exclude_two_terminals
