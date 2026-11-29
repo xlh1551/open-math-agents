@@ -1,4 +1,4 @@
-import FiveNoFiveMixedBillion
+import FiveNoFiveExceptionalCounts
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -401,3 +401,7 @@ import FiveNoFiveMixedBillion
 #print axioms FiveNoFive.binary_over_two_million
 #print axioms FiveNoFive.mixed_billion_source_count
 #print axioms FiveNoFive.five_over_two_million
+#print axioms FiveNoFive.exceptional_layer_prime
+#print axioms FiveNoFive.eleven_billion_of_73453
+#print axioms FiveNoFive.five_billion_of_73453
+#print axioms FiveNoFive.six_mixed_of_eleven

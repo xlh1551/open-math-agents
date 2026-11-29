@@ -402,6 +402,10 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'FiveNoFive.binary_over_two_million' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.mixed_billion_source_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.five_over_two_million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exceptional_layer_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.eleven_billion_of_73453' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.five_billion_of_73453' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.six_mixed_of_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -1610,6 +1614,9 @@ adba1eaf8796b592fea7efd20961c27a2d8fb8d1b791f6b0faff089076ddf6ab  FiveBillionRow
 58b9410496e174c3105328c31e33aff6eccccfdef3e6cf0f956457a1bfffe373  FiveBillionRows11At73728.lean
 504f104472ecbcc243073dc1b8bb046d7904cd2f5200e14eff9794657c68a263  FiveBillionTable11.lean
 f4b7ee247b3a7dcf0695184eb9041f613df57e64a73e21e7e9679886dd610e7b  FiveNoFiveBillionFirst.lean
+9364dfce7063426dd7b4d7a01c11136db1e70c7ee75f08e78faea15cc9b00838  FiveExceptionalGrid.lean
+d40f9f593857c4bbcf90f1e0e46f0b7282ef428584af683c8546952945d72596  FiveNoFiveExceptionalLayer.lean
+11e3032585a29e4791a91446bab722d3fd971cd71e5a83e3244bfa3596977ff5  FiveNoFiveExceptionalBillion.lean
 b6643f316a966776c4d08619e30c88fe0caded3f0908375d5fac852c1029cbd0  FiveBillionData17.lean
 5bb2d9848a3dcd6b68c61fdcaf73ee737491aa3eb64d8a7e83e51d4a46850a4f  FiveBillionRows17At0.lean
 1c4f6fcd7c0e25c52913b5d95d6c24eac980b060e990283165616e4c2b5d03f3  FiveBillionRows17At8192.lean
@@ -1655,4 +1662,5 @@ db51785f976de31161970347aa6a428e76698704f2844df432b9a4980e0b48db  FiveBillionTab
 cfd0b0d427ef39d80277b5f6cbb1ea4032d50bd34cb7d18815f1938fdfd74b30  FiveNoFiveBillionAll.lean
 584fe137847466c84d524c94106a0173ad8126a6f598cd0ff15f440ede72832b  FiveNoFiveBigBinary.lean
 dc23c4b26be57163eedfff5812be3cbf2412d8784e60394868e60bb74f2b0b2b  FiveNoFiveMixedBillion.lean
-4c897f56cecba619899ff33e21fc31230669aa968a61c3df035e7d1d47fc2cd7  FiveNoFiveAudit.lean
+cd77358a123337976113190f2862c7542e5fb7264e3e08e1d302dac0d84efaa6  FiveNoFiveExceptionalCounts.lean
+9ae5f7edb20c3320b0bb443e0d5e6dadfa665a574347826b8f619265750c1a95  FiveNoFiveAudit.lean
