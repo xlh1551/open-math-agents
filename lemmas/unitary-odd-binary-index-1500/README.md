@@ -1,0 +1,13 @@
+# Every prime factor of an odd binary exponent exceeds 1,500
+
+Suppose n is unitary perfect, 5 is the only odd prime whose square divides n, and m is the exponent of 2 in n. If m is odd, m > 1,500 and every prime divisor of m is greater than 1,500 and congruent to 1 modulo 6. In particular, this excludes all multiples of the primes in the interval, however large m is. The exponent of 5 is unrestricted.
+
+When m is odd, the seed 2^m+1 already supplies a factor of 3. No simple prime p dividing n can then have 3 dividing p+1. For any d dividing m, even a composite factor z ≡ 2 modulo 3 of 2^d+1 suffices for a contradiction. The separate residue calculation modulo 9 excludes d ≡ 3 or 5 modulo 6. Of the 115 remaining primes up to 1,500, 84 have a direct divisor obstruction. The other 31 are excluded by checking the factors of a seed prime's successor, a repeated factor or the exact parity of the exponents of 2 and 5 in a successor. The proof at m = 1 uses 3+1 = 4 and the unitary product.
+
+Two examples illustrate the extra factor checks. If 547 divides m, the seed forces 1,533,926,272,849, whose successor forces 150,517. The latter's successor is divisible by 17, which would supply another factor of 3. If 739 divides m, the forced chain begins with 33407751111787921302306812882603339179, then 1670387555589396065115340644130166959 and 9867402931. The last successor has exactly two factors of 2 and no factor of 5, contradicting the parity condition. The last edge came from a local elliptic-curve factorization. Lean independently checks every prime and divisibility used, including the 167 explicit Lucas witnesses. For the longest modular exponentiations the source supplies base-sixteen residues which Lean checks one digit at a time.
+
+The finite survey, proof and certificate code are by @xlh1551. The underlying unitary balance and the earlier 1 modulo 6 restriction were developed in the project by @adammcarter and contributors. The source includes the odd-exponent and supplier-parity derivations and credits their dependencies. The numerical hints came from the November 15, 2026 Cunningham tables, the public FactorDB database and local factoring. The result supplies a necessary condition toward Erdős 1052.
+
+The two main Lean declarations are odd_prime_lower_bound and odd_exponent_lower_bound in OddBinaryIndexSieve.lean. Extract sources.tar.gz, add the resulting directory to LEAN_PATH and compile in the SHA-256 manifest order recorded in audit.txt with the specified versions.
+
+[Cunningham project factor tables](https://homes.cerias.purdue.edu/~ssw/cun/pmain1126.txt) · [FactorDB](https://factordb.com/) · [Erdős 1052](https://lefttosolve.com/p/Erdos1052.erdos_1052)
