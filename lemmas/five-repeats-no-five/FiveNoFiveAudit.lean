@@ -1,4 +1,4 @@
-import FiveBinaryAllAndEleven
+import FiveBillionJointOrders
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -465,3 +465,15 @@ import FiveBinaryAllAndEleven
 #print axioms FiveNoFive.billion_combined_divisor_budget
 #print axioms FiveNoFive.six_billion_composite_binary
 #print axioms FiveNoFive.six_billion_special_two
+#print axioms FiveNoFive.half_range_complete
+#print axioms FiveNoFive.eleven_billion_iff
+#print axioms FiveNoFive.six_billion_of_eleven_ne_two
+#print axioms FiveNoFive.at_most_five_billion_bound
+#print axioms FiveNoFive.half_exact_from_residual
+#print axioms FiveNoFive.half_exact_from_large_factor
+#print axioms FiveNoFive.half_exact_complete
+#print axioms FiveNoFive.eleven_exact_billion
+#print axioms FiveNoFive.exact_eleven_divisor_budget
+#print axioms FiveNoFive.binary_and_eleven_budget
+#print axioms FiveNoFive.combined_exact_orders
+#print axioms FiveNoFive.seven_billion_of_composite_half
