@@ -40,3 +40,15 @@ Let v be the sum of the exponents of 257 in p+1 over a particular prime-index fi
 All elements of either set descend to 3, 7 or 31 along ordinary shifts. A fibre missing those anchors is disjoint from the entire set. The complement then occupies Euler mass at least 19989/10000. The fibre identity forces the normalized dyadic mantissa of 257^(v+1) into (1,5003/5000]. The first positive exponent satisfying this numerical condition is 889. Five short monotonicity intervals certify the exclusion, and window_889 checks sharpness of the numerical test. The value 889 certifies only the numerical test.
 
 Distinct prime indices give disjoint fibres because a prime root determines its index by the order of -256. Thus, in any set I of eligible prime indices, 888 max(|I|−3,0) ≤ v₂₅₇(n). The theorem family_charge_floor includes the displayed support alternative as a hypothesis. The [project support proof](https://github.com/lefttosolve2/open-math-agents/pull/54167) credits @RobVanProd and @wtho704. @tctx explains how these cases arise on the [universal 257 branch](https://github.com/tctx/left-to-solve-public-proofs/blob/23c99083804d79ab917cd648e2fc92cea226d8f5/research/erdos1052/Universal257SourceFloors.md). This package applies a dyadic allocation test to each prime-index fibre. Prior work applies related allocation tests to the full binary and repeated-prime source components.
+
+## Which smaller charges are possible?
+
+Both endpoints of an ordinary supply edge belong to the same prime-index fibre. This follows from the uniqueness of the supplier and the fact that a source root cannot have a shift parent. For each possible intersection S between the fibre and the mandatory set C, the identity places (257/256)^(v+1) strictly above 2^j·M(S) and at most 2^j·(1+2^−16)·2/M(C minus S), where M is the ordinary Euler product. The tables certify every comparison with exact rationals in Lean. Each row stores two integer exponents bracketing an interval. The kernel also enumerates the edge-closed subsets of C, verifying that all cases are covered.
+
+| Supplied ordinary primes, in addition to 3, 5, 7, 19, 31 and 223 | Possible values of v below 888 | Bound for t distinct eligible indices |
+|---|---|---|
+| 607 | 185, 311, 390, 576, 702 | 888t ≤ e+1778 |
+| 991 and 1783 | 43, 319, 363, 568, 844 | 888t ≤ e+889 |
+| 607 and 3967 | 390, 576 | 888t ≤ e+498 |
+
+Here e is the total exponent of 257, and v counts copies of 257 supplied by the shifts in an individual fibre. These are necessary conditions. The tables also identify the exact mandatory primes consumed by each surviving low charge. Distinct fibres are disjoint, so they cannot use the same compensating mandatory prime twice. In the 3967 case both low charges require 7 and at most one fibre can have either of them. The remaining problem is to bound the prime indices themselves at fixed e. The allocation computations by @tctx on the full binary and repeated-prime components supplied the comparison method. These tables apply it to each individual prime-index fibre.

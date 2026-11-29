@@ -46,6 +46,19 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'OrdinaryDyadicSupport.root_index' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OrdinaryDyadicSupport.distinct_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OrdinaryDyadicSupport.family_charge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.fibre_edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.actual_block_option' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.actual_block_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.read_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.checked607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.checked1783' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.checked3967' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.actual_charge_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.cost_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.weighted_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.budget607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.budget1783' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.budget3967' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -67,7 +80,10 @@ e96b3dba10a1d8467d909b4f2f548a0f21ce1e4be0a62b0455fcce3eaee8cae4  OrdinaryCharge
 9cfa8d152ab170921620d70bb54a4ffe75352bbd178b98355bf6ccf18041dfef  OrdinaryCoreCharge.lean
 81b7595bea1f836919cbe7a578b8929faecb2820a321d1c684a703bc53106053  OrdinaryDisjointSource.lean
 35fa18f28e1d7b058bffa0e7e59b1c84c6462799239cd821f25cd2f84d374bc9  OrdinaryIndexFamily.lean
+41ad552373d37021694b541626e8ee2f5c7a0d91552511d6c93d1d5bbe1be5ad  OrdinaryBlockMembership.lean
+5c6da58ea557ca238bd179f719178ba849a7a6ea599e5f44065688ac046e17ed  OrdinaryChargeTables.lean
+0a5d92fdf9148d8ea233e0a94e922cae84ea5e7f6eb212768c0715aeabdf2549  OrdinaryWeightedFamilies.lean
 f1cfa2caa22a2cb3415581931f087f32c220038c2e7fe4a2fbe51ddc80eb4a42  OrdinaryComponentGap.lean
 a58c7e992da5ad96ef2591935f7017fc9a7e0c774594d74a083b8758b6c3777c  OrdinaryComponentRanks.lean
-531be6d68e830ed073e33026e3ad694185d9e46911b8db23b00b0b194827f796  OrdinaryResults.lean
-7acac02f07848bae0d5c6a36bf6d8363904bf71bc19e57936726b9aff3db5cfc  OrdinaryAudit.lean
+b9708a40e098dc41f648186203848c6f6b446edcef4ee92ab24808adbbcb7b1b  OrdinaryResults.lean
+05100a8d9e4a409c8f35f55670921fa548196a342b2068e9c5bef7705a018860  OrdinaryAudit.lean

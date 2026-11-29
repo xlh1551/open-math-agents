@@ -45,3 +45,16 @@ import OrdinaryResults
 #print axioms OrdinaryDyadicSupport.root_index
 #print axioms OrdinaryDyadicSupport.distinct_fibres
 #print axioms OrdinaryDyadicSupport.family_charge_floor
+#print axioms OrdinaryDyadicSupport.fibre_edge_iff
+#print axioms OrdinaryDyadicSupport.actual_block_option
+#print axioms OrdinaryDyadicSupport.actual_block_window
+#print axioms OrdinaryDyadicSupport.read_windows
+#print axioms OrdinaryDyadicSupport.checked607
+#print axioms OrdinaryDyadicSupport.checked1783
+#print axioms OrdinaryDyadicSupport.checked3967
+#print axioms OrdinaryDyadicSupport.actual_charge_table
+#print axioms OrdinaryDyadicSupport.cost_checks
+#print axioms OrdinaryDyadicSupport.weighted_families
+#print axioms OrdinaryDyadicSupport.budget607
+#print axioms OrdinaryDyadicSupport.budget1783
+#print axioms OrdinaryDyadicSupport.budget3967

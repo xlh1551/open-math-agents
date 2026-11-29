@@ -1,2 +1,2 @@
-import OrdinaryIndexFamily
+import OrdinaryWeightedFamilies
 import OrdinaryComponentRanks
