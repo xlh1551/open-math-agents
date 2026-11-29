@@ -1,4 +1,4 @@
-import FiveNoFiveSixSources
+import FiveNoFiveCompleteSmallSources
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -373,3 +373,9 @@ import FiveNoFiveSixSources
 #print axioms FiveNoFive.eleven_shift_squarefree
 #print axioms FiveNoFive.eleven_large_or_two
 #print axioms FiveNoFive.six_large_of_thirteen
+#print axioms FiveNoFive.eleven_odd_indices
+#print axioms FiveNoFive.eleven_small_candidates
+#print axioms FiveNoFive.eleven_73453_period
+#print axioms FiveNoFive.exact_eleven_small
+#print axioms FiveNoFive.all_small_special_primes
+#print axioms FiveNoFive.exceptional_73453_chain

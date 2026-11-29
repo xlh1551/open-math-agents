@@ -374,6 +374,12 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'FiveNoFive.eleven_shift_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.eleven_large_or_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.six_large_of_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.eleven_odd_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.eleven_small_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.eleven_73453_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exact_eleven_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.all_small_special_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.exceptional_73453_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -1540,4 +1546,7 @@ c227c78c2e5952813c12898c4cfd5f18d6deafc61d6b8df3e53ab71fbf723e68  FiveNoFivePrim
 6af2cefdcb8f1ae8bcc0178dc317c9b11c824ddd6f5f02c2fcd00216a99f8de3  FiveNoFiveBlockConsequences.lean
 fffc4b3a2bf8c91252ebae1453b314eb3e8a6336b31e48d0477481db571fb3d1  FiveNoFiveElevenPool.lean
 71fc4be78e00afd05e418bbf9b9972833a3287488b4a7f4a5361e3249d94fc09  FiveNoFiveSixSources.lean
-8a6d78efde7f7ca1c857568810fcf55a8ba2868d03af51541261fc12ac60f8cb  FiveNoFiveAudit.lean
+0ffa7f4fb4577aeaf7cb12d43e979f93aad56a7486e46df3bc025c92a3d08b90  FiveNoFiveElevenOddIndices.lean
+f8d1743159ce09d678477b095e6ca00de2eadc2c1da2164c196cb406956b8d7b  FiveNoFiveElevenSmall.lean
+25498be027bc1c40ed24ab0308504df2fc2ee2349552cb56523584f17b0342ee  FiveNoFiveCompleteSmallSources.lean
+a24661091a5a01021109bfd0a10cea75e22c60e65b5e6c95a4622f9c6ba9ac55  FiveNoFiveAudit.lean
