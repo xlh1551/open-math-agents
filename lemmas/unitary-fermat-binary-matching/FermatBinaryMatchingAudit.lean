@@ -1,0 +1,4 @@
+import FermatWholeSeedMatching
+#print axioms FermatSuccessor.twice_five_period
+#print axioms FermatSuccessor.no_pure_binary
+#print axioms FermatSuccessor.whole_seed_matching
