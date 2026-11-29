@@ -1,0 +1,49 @@
+Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
+
+'MultiRepeat.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.half_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.first_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.source_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.order_at_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.pred_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.divisor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.residue_eq' depends on axioms: [propext]
+'MultiRepeat.test' depends on axioms: [propext]
+'MultiRepeat.prime_of_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.base_mod' depends on axioms: [propext]
+'MultiRepeat.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.seed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.checked' depends on axioms: [propext]
+'MultiRepeat.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.four_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.odd_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.prime_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.base_order_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.tower_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.repeat_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.binary_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.listed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.binary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiRepeat.combined_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+680b4672139970af467ecfdf3103bb4042b3fcbb462c2ffa1d7c6fde72760c1b  UnitaryLowValuation.lean
+9951d48275abac4e1e97b7affdc25bb9b8932d80b31614635282d913b48f3ae8  UnitaryFermatCore.lean
+df595c1e46081defe49c5c14526c52b649e8d8f07a10eb3a6f47bdadd696a9bb  OddFiveSeedBalance.lean
+ebc580fd74cd02e8918ac74bea6e7668987579d3c6dadb62d82b115417c61e9a  OddFiveSeedArithmetic.lean
+7350ff9ec2804460b5724e6194bfc1a797192b09a93f40c5febe6003f35e8537  OddFiveDivisorCount.lean
+705a4ff96c5210cb32e9e2bc26565a82f251205d5f4e1c72ea55ba682a6bf13e  OddFivePolynomialTransfer.lean
+8ee58e00c727424502d3b529510f5c0af3f8cb7332c4d68c7d5f40cdac628347  MultiRepeatCyclotomic.lean
+e905d81bb40aa50c43a2df933d83d8d602f08c0a842db278e692b1d59ebc3c00  MultiRepeatProfile.lean
+7d39cd574ca26bef7dda57d741d44a5bb8ff65ebc2b0bbc02cbba1b19c2155e3  MultiRepeatPairs.lean
+57553aee9bdaf343ead7084b2efb9874f42715312d682f1f8c7c50f631ac60ef  MultiRepeatTowers.lean
+6816966cef15d3076a6e092246d394b19162c99d31e5c89a70bee38002aab629  MultiRepeatCatalog.lean
+b3cc655622f2e7a6354a560307d6db749c2b1b1abb44f82ec84663b3211d306d  MultiRepeatBudget.lean
+5308acbf2e31baf17db0f7f44262fe9c66c86c085020aa437a0974be68b6f405  MultiRepeatBinary.lean
+01fa9197bcf1ac75476138fdbc637e580ea2d3bd3a156d9f5bd02007a33fa9b1  MultiRepeatAudit.lean
