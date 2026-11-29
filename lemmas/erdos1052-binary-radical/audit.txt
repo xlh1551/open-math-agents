@@ -1,0 +1,25 @@
+Pinned Lean 4.33.1. Additional modules in dependency order.
+3df570472a2bb672e9de607711a3631827652a0ce4d2ac8fa50fee62599eaa11  FiveBothSquarefree.lean
+678d88f068e80183821785360231f6542bd88f9254166969e7df03e97cb7e460  FiveBinaryRadical.lean
+2089ba940e5c6feebea5bad1e5bc3f1a03ab830a0b66bc0122833af647c66a6a  FiveRadicalCofactor.lean
+d7f005ebf3467393fad811d899a56f0361172310830daf5b707c859f9d62db56  FivePairPowerResidues.lean
+164a649b7d8dbf5b76a4a1aed01f1d4d125b7454568a422e14ee36b221838ff9  FivePairPowerBlocks.lean
+c4f0cfcfa773918517f6b2daf21efe43fa08e79a6ca38a0244b6ddf7c4f574ac  FivePowerPairBudget.lean
+0bbf3a75229c82d20222d616ffe52644b05766e9a369f1d23a83ba8f0339fe8e  FiveWeightedPairCount.lean
+
+'FiveBothSquarefree.every_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveBothRadical.low_same_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothRadical.low_radical_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveBothRadical.low_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePairPowers.block_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePairPowers.split_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairPowers.low_two_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePairPowers.low_power_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairPowers.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePairPowers.weighted_large_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
