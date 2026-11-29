@@ -1,0 +1,7 @@
+'UnitaryFourthFree.wall_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.wall_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Global.excludes_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.necessary_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Small.only_wall_below_128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Small.wall_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryFourthFree.Small.wall_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
