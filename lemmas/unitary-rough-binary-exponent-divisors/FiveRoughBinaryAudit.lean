@@ -1,0 +1,7 @@
+import FiveMinimalBinaryDivisors
+#print axioms FiveLeafProduct.quarter_obstruction
+#print axioms FiveLeafProduct.arbitrarily_rough_binary_divisors
+#print axioms FiveLeafProduct.unbounded_excluded_binary_divisors
+#print axioms FiveLeafProduct.minimal_binary_divisors
+#print axioms FiveLeafProduct.excluded_binary_subprogression
+#print axioms FiveLeafProduct.no_finite_quarter_sieve
