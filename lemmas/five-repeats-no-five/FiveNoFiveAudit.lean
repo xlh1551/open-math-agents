@@ -1,4 +1,4 @@
-import FiveNoFiveSmallSources
+import FiveNoFiveSourceProduct
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -254,3 +254,18 @@ import FiveNoFiveSmallSources
 #print axioms FiveNoFive.small_binary_source
 #print axioms FiveNoFive.large_prime_index
 #print axioms FiveNoFive.small_unique_ordinary_source
+#print axioms FiveNoFive.binary_six_order
+#print axioms FiveNoFive.binary_gap
+#print axioms FiveNoFive.repeated_shift_gap
+#print axioms FiveNoFive.wide_order_witness
+#print axioms FiveNoFive.wide_row_sound
+#print axioms FiveNoFive.wide_rows_sound
+#print axioms FiveNoFive.wide_splice
+#print axioms FiveNoFive.wide_only
+#print axioms FiveNoFive.wide_binary_source
+#print axioms FiveNoFive.wide_binary_source_of_two
+#print axioms FiveNoFive.source_product_dvd
+#print axioms FiveNoFive.repeated_source_gap
+#print axioms FiveNoFive.source_product_prime
+#print axioms FiveNoFive.source_product_squarefree
+#print axioms FiveNoFive.small_source_product_prime
