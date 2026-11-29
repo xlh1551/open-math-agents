@@ -565,6 +565,8 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'FiveBinaryPool.small_seed_product_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveBinaryPool.two_for_semiprime' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FiveNoFive.simultaneous_divisor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBinaryPool.small_seed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBinaryPool.large_seed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 9c3df1c9397d8736605a58f3ee804fdd82410e47ff7ddc5a22ee15aa32e4f25b  FivePoolAuxPrimes30.lean
@@ -2979,4 +2981,5 @@ ac6a39b19090fedcf7ac257443862ff4f2eb34d4e08ba3de8a8007e66eb1dd65  FiveSmallSeedS
 8746829a4a30981d248910ce0c11b07aa759c625fc52fc00193c9468fb7496f2  FiveOutsideOrderFamily.lean
 c52ff502a5953e7cfba4fdbfdb411ed95c51d5f0de1ead38889dc1682128d0f4  FiveEightComposite.lean
 c10d3d030713e965aa88cc1d45e8ac38156f1380dc5f9045e9e3417fe5d0f73b  FiveOrderFamilySpectrum.lean
-5da05ff113d5de0e02b4ced55fead9ade88a85885959770e22882be461e2e3e3  FiveNoFiveAudit.lean
+85d726c93fe5a49a5d15bb75737927bb78bd7d1bc9d3899778e582644f45d320  FiveSmallBinaryMass.lean
+60758ed76eed16a9b9396d03185af70e3e8c7ce1bb446e51069db93c21c08bec  FiveNoFiveAudit.lean

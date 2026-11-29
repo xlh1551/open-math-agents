@@ -1,4 +1,4 @@
-import FiveOrderFamilySpectrum
+import FiveSmallBinaryMass
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -564,3 +564,5 @@ import FiveOrderFamilySpectrum
 #print axioms FiveBinaryPool.small_seed_product_bits
 #print axioms FiveBinaryPool.two_for_semiprime
 #print axioms FiveNoFive.simultaneous_divisor_budget
+#print axioms FiveBinaryPool.small_seed_mass
+#print axioms FiveBinaryPool.large_seed_mass
