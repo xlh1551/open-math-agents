@@ -1,0 +1,47 @@
+Pinned Lean 4.33.1. Additional modules in dependency order.
+d43c4c1ff64994882901854ca9d87dbb61c03005719a1daa34c31173e1fd3c4e  FiveForced41M163High.lean
+3fc952b8718b22fe877edcb37140f30e249154cbd2b6d04ee5aa1fa654896bfe  FiveForced41M241High.lean
+fd740f9c15c78ed2794597c4546b901ab4703ce3ae0b2f847f0dd2918e9f4488  FiveForced41M313High.lean
+8c98dc1c46df089726b2625454ac2f7225bbcb3db28fae837f30416e2bae1614  FiveForced41M373High.lean
+05cd23bb185e05bc9dc1e295591fc97d9e2df1e0eb5d51b2e8b08c8f33c8de65  FiveForced41M577High.lean
+9c5067e1ac400ca8b1a26913d365f67572a1df4ea910a430e65e5f4f75f9a067  FiveForced41M607High.lean
+c1beedd113c4879984080b4c0c2ab3f2bc836bd5bee21c6fe4b87b6e3933952f  FiveForced53M211High.lean
+bec82b68911443ef723699088f388b63831241a5c4e19ff4cf0165227bdb7103  FiveForced53M241High.lean
+7df0f8e748d1c984a2b85fa7d04afe64384f4fca23005a80965e0eaa176f91de  FiveForced53M271High.lean
+65da0c13a8f684cee6a42424de465e6c1a17b28bc3b06be6a8802a98f5e74a33  FiveForced53M211Low.lean
+a6dffc9ef5e93405a3b7e81aa02cc09b8d21f82a61fa86fbc20409534a42f34c  FiveForced53M271Low.lean
+8f30569386c97f0f7ec1a20ad2189e34e03984ceecbe196cc32902b0331f0ce3  FiveForced53M313Low.lean
+da44acc84551b5243340abd4b2c72b265acb88d4f623462ecf325bba28d6933d  FiveForced53M313High.lean
+0c452a93a4158857625f57fd3d31d0137d19ce572e00e9ec1f25f6e7dc502d10  FiveForcedAbundance.lean
+
+'FiveForced41M163High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced41M241High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced41M313High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced41M373High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced41M577High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced41M607High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced53M211High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced53M241High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced53M271High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced53M211Low.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced53M271Low.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced53M313Low.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForced53M313High.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveForcedAbundance.shape41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveForcedAbundance.shape53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveForcedAbundance.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveForcedAbundance.parent157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveForcedAbundance.exponent_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
