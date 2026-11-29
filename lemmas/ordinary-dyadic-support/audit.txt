@@ -1,0 +1,25 @@
+Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
+
+'OrdinaryDyadicSupport.charge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.dyadic_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.reciprocal_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.tail_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.cutoff_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.product_near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.small_descendant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.valuation_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.prime_factor_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.actual_fibre_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryDyadicSupport.prime_index_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
+42c283e37eece2c93af61246ac645e4cfc5384ae5a20e9d6b24eaa291078d6d6  UnitaryBridgeParent.lean
+53efc0ddf17998a69e01aa5491a899227fb664ff8fb8b0d493634a42cb71913f  OrdinaryCanonicalSource.lean
+4d88d918875e3671f178cfc95f0f99bafdb75500692c1627971ddbf31b0f8107  OrdinaryDyadicSupport.lean
+2d5165d2e97f0ce472e0edba040a317befc46f20ebe8110cc35bc6a4a20be8ba  OrdinaryPrimeIndex.lean
+2fca1e670b3e13eb4ceff1537e716c545415c68719d8d2702a65d71f23217a84  OrdinaryReciprocalTail.lean
+77c9101b32f663109027631a9dc7d5265c12d5d1c5e1668e5617e5ba6cbcf3a4  OrdinaryFibreFloor.lean
+7b7e83ebba49701df2f4db63c790a7ac5e7586c32d5bba148067a321adcae979  OrdinaryPrimeIndexBound.lean
+1397cc6bf27ba27fd93ffbae06b72bb25b493000c84c91e8c0da9e587035bbab  OrdinaryAudit.lean

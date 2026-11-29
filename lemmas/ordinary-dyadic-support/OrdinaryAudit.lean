@@ -1,0 +1,13 @@
+import OrdinaryPrimeIndexBound
+#print axioms OrdinaryDyadicSupport.charge_count
+#print axioms OrdinaryDyadicSupport.actual
+#print axioms OrdinaryDyadicSupport.dyadic_count
+#print axioms OrdinaryDyadicSupport.reciprocal_tail
+#print axioms OrdinaryDyadicSupport.tail_small
+#print axioms OrdinaryDyadicSupport.cutoff_tail
+#print axioms OrdinaryDyadicSupport.product_near_one
+#print axioms OrdinaryDyadicSupport.small_descendant
+#print axioms OrdinaryDyadicSupport.valuation_capacity
+#print axioms OrdinaryDyadicSupport.prime_factor_arithmetic
+#print axioms OrdinaryDyadicSupport.actual_fibre_identity
+#print axioms OrdinaryDyadicSupport.prime_index_witness
