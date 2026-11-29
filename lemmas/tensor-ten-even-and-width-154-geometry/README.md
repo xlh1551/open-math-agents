@@ -1,0 +1,9 @@
+# Even ten-slice ranks and the common coordinates at width 154
+
+For 10 × m × (m+1) complex tensors, the dimension-count value is the generic rank for every even m from 10 through 152. For every larger even width the difference is at most one. Axis permutations are allowed. Lean verifies these conclusions in TenEvenFrom48 by extending the exact width-48 construction.
+
+At width 154 the proposed chart uses 753 rank-one points. Across all the blocks, the 753 outer products of their first and last vectors are shared. TenCommon154Geometry.ordinary_span verifies a right inverse for their completed 1,540-column binary basis and identifies the first 753 columns with those outer products coordinate by coordinate. The vanishing of the last 787 inverse coordinates suffices for a vector to lie in their span. TensorTwoQuotientAssembly supplies the abstract combination theorem for the two successive quotients.
+
+The numerical archive includes the coordinates, quotient indices and an independent reconstruction of every private matrix and its inverse. The 22 products give identities of dimension 6,296 or 5,509 and the 161 remaining rows match the previously certified shared residual system. The private matrix identities and their link to the full local tangent maps still need Lean certificates to close width 154. To replay a single numerical group, extract numerical-checks.tar.xz and run python ten154-local-inverse.py followed by a group number from 0 to 21.
+
+@xlh1551 constructed and verified these coordinates and the even-width extension. @mattdorman and contributors supplied the tangent-to-rank bridge used by the preceding stages. Use the pinned dependencies of the [preceding ten-slice package](https://github.com/xlh1551/open-math-agents/tree/8329d0c6879ee163609c85f0f3b3875cb6fc76e9/lemmas/tensor-ten-through-47), then compile the additional sources in audit.txt order.
