@@ -1,0 +1,23 @@
+import FiveSparseForcedSet
+#print axioms FiveLeafProduct.sparse_bounds
+#print axioms FiveLeafProduct.large_binary_source
+#print axioms FiveLeafProduct.sparse_steps
+#print axioms FiveLeafProduct.sparse_mass
+#print axioms FiveLeafProduct.force_of_rows
+#print axioms FiveLeafProduct.force_103
+#print axioms FiveLeafProduct.odd_binary_source
+#print axioms FiveLeafProduct.no_103_when_five_two_mod_four
+#print axioms FiveLeafProduct.core_of_binary_sieve
+#print axioms FiveLeafProduct.binary_two_mod_four
+#print axioms FiveLeafProduct.force_7
+#print axioms FiveLeafProduct.force_13
+#print axioms FiveLeafProduct.force_19
+#print axioms FiveLeafProduct.force_31
+#print axioms FiveLeafProduct.force_37
+#print axioms FiveLeafProduct.force_61
+#print axioms FiveLeafProduct.force_73
+#print axioms FiveLeafProduct.force_79
+#print axioms FiveLeafProduct.force_127
+#print axioms FiveLeafProduct.force_157
+#print axioms FiveLeafProduct.force_199
+#print axioms FiveLeafProduct.twelve_required
