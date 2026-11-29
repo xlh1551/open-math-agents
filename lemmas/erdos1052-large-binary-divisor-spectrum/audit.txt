@@ -1,0 +1,33 @@
+Lean 4.33.1; Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+a4665a37d29527f112a404c200008e80cafc70e2ceb2d47950ad916508debdb3  FiveExceptionalBlocks.lean
+cb7526ce54e327abd4c85a6852ad6e926b0b62d89bcf10fc1c3c139312b7bbee  FiveLargeDivisorSpectrum.lean
+f7008130b9d73552ad5db0115de10f1bc1a30a4c1a81482430d0214dabc6490c  FiveSevenFreeSpectrum.lean
+63854b639fe3332d17ca12b1f504ff6521ae659dde25ba02e3c337bdbdad2e7e  FivePairComplementRule.lean
+b24d58f2a9d8efad21c8ea3d5190469737e03d1045d1809f6ec37145e6e99805  FivePairComplementChecks.lean
+37bf6a2780740fcfc4e1be52fc4152153138a50b27fdb653c520a86b7325528f  FiveAllPowerPairs.lean
+f72b98458c09f78ba82d8decbdcdbb37273461d603f21a5108a0f796f215d6d0  FiveLargeSpectrumFinal.lean
+
+'FiveExceptionalBlocks.small_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveExceptionalBlocks.two_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveLargeDivisorSpectrum.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLargeDivisorSpectrum.low_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveLargeDivisorSpectrum.seven_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FivePairComplementRule.lean:29:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'FivePairComplementRule.forbid_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePairComplementChecks.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveAllPowerPairs.two_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveLargeDivisorSpectrum.all_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLargeDivisorSpectrum.all_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
