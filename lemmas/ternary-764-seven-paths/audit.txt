@@ -20,6 +20,14 @@ Lean 4.33.1 with Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
 'Ternary764.Path.end_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Ternary764.repeated_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Ternary764.quotient_seven_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.parent_of_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.parent_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.Path.ascend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.distinct_root_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.quotient_factor_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.sevenChain.vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.quotient_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary764.quotient_roots_le_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 
 ed7aa73a35d0cbe284d90be23e3b8fabb13efc5f60d70763b1c375005ff4144c  UnitaryCheckedBase.lean
@@ -56,4 +64,6 @@ d50e02c529a99f59cbdccb294f494e2a3ad9714ff99669380c573d337bc53791  Ternary764Seve
 a1b7a540ebb9df5eac3f67bf679ce771e44025d150f32d88f706ce24fc9f6412  Ternary764HalfSlope.lean
 c58fbea5efc93b3a39de5501e0e71d4daf57947676ca0407a4120130298d6325  Ternary764PrimitiveChild.lean
 f17fa1db586cd0e47194891107939e96f24100e5f71d39a36f98b542f907b7be  Ternary764MarkedPaths.lean
-eaf339cf1764d9cd181276ab721b5bcccfd2dcf4734e3d5dde06aab2cebd5b72  Ternary764SevenAudit.lean
+410c37236497c0826048ae92bef93dccdccd68b75527f08b48e5d75cb0639799  Ternary764RootPaths.lean
+429c303fd68d8a15c60963fcafc4a3df09735d5f69a088b3a5cb2f3db899386c  Ternary764RootCounts.lean
+0c7311682c9de3afc2a3155ebc6de6946b29a4ac06dd6b181e5576b95c3bab3a  Ternary764SevenAudit.lean
