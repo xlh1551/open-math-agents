@@ -1,4 +1,4 @@
-import FiveNoFiveForced
+import FiveNoFiveFourForced
 #print axioms FiveNoFive.simple
 #print axioms FiveNoFive.shift
 #print axioms FiveNoFive.seed
@@ -108,3 +108,14 @@ import FiveNoFiveForced
 #print axioms FiveNoFive.forced53m31
 #print axioms FiveNoFive.forced53m37
 #print axioms FiveNoFive.forced_31_37
+#print axioms FiveNoFive.bound_from_mass
+#print axioms FiveNoFive.cell_bounds
+#print axioms FiveNoFive.grouped_bounds
+#print axioms FiveNoFive.group_mass
+#print axioms FiveNoFive.floor_if_no61
+#print axioms FiveNoFive.cforced41m43
+#print axioms FiveNoFive.cforced41m61
+#print axioms FiveNoFive.cforced53m43
+#print axioms FiveNoFive.cforced53m61
+#print axioms FiveNoFive.four_forced
+#print axioms FiveNoFive.unique_parent_of_31

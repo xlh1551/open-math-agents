@@ -6,7 +6,8 @@ open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1
 open OrdinaryDyadicSupport (SmoothData smooth_actual)
 
 def abundance (P : Finset ℕ) : ℚ := ∏p∈P,(1+1/(p:ℚ))
-def repeatedBound (S : Finset ℕ) : ℚ := ∏p∈S,(1+1/(p:ℚ)^(if p=11 then 2 else 4))
+def repeatCeiling (S : Finset ℕ) (e : ℕ → ℕ) : ℚ := ∏p∈S,(1+1/(p:ℚ)^(e p))
+def repeatedBound (S : Finset ℕ) : ℚ := repeatCeiling S (fun p => if p=11 then 2 else 4)
 
 theorem actual_forest {n : ℕ} {S : Finset ℕ} (D : Data n S) :
     SmoothData (ordinary n S) (insert 2 S) := by
@@ -96,6 +97,37 @@ theorem rep_exp_lower {n p : ℕ} {S : Finset ℕ} (D : Data n S) (pm : p∈S) :
     · have := exp53 D pm;omega
     · have := exp79 D pm;omega
 
+theorem bound_from_mass {n t : ℕ} {S : Finset ℕ} (D : Data n S) (big : 25≤padicValNat 2 n)
+    (e : ℕ → ℕ) (floor : ∀p∈S,e p≤n.factorization p) {slackBound ceiling : ℚ} (tail : reciprocal (large (ordinary n S) t)≤slackBound)
+    (productBound : abundance (small (ordinary n S) t)≤ceiling)
+    (numeric : (1+1/(2:ℚ)^25)*repeatCeiling S e*ceiling<2*(1-slackBound)) : False := by
+  let P := ordinary n S
+  let T := large P t
+  let A := small P t
+  let F := (1+1/(2:ℚ)^padicValNat 2 n)*(∏p∈S,(1+1/(p:ℚ)^n.factorization p))
+  have nonnegP (U : Finset ℕ) : 0≤abundance U := by unfold abundance;positivity
+  have slack : (1-slackBound:ℚ)*abundance T ≤1 :=
+    (mul_le_mul_of_nonneg_right (sub_le_sub_left tail 1) (nonnegP _)).trans (product_slack T)
+  have part : abundance A*abundance T=abundance P := by
+    simpa only [A,T,small,large,abundance,not_le] using (Finset.prod_filter_mul_prod_filter_not P (fun p : ℕ => p≤t) (fun p : ℕ => 1+1/(p:ℚ))) 
+  have fBound : F≤(1+1/(2:ℚ)^25)*repeatCeiling S e := by
+    unfold F repeatCeiling
+    apply mul_le_mul
+    · exact add_le_add_right (one_div_le_one_div_of_le (by positivity) (pow_le_pow_right₀ (by norm_num) big)) _
+    · apply prod_le_prod (by intros;positivity)
+      intro p pm
+      have p2 : (2:ℚ)≤p := by exact_mod_cast ((D.repeated p).mp pm).1.two_le
+      have p0 : (0:ℚ)<p := by linarith
+      exact add_le_add_right (one_div_le_one_div_of_le (by positivity) (pow_le_pow_right₀ (by linarith) (floor p pm))) _
+    · positivity
+    · positivity
+  have f0 : 0≤F := by dsimp [F];positivity
+  have g0 : 0≤(1+1/(2:ℚ)^25)*repeatCeiling S e := by unfold repeatCeiling;positivity
+  have smallBound := (mul_le_mul fBound productBound (nonnegP _) g0).trans_lt numeric
+  have full : F*abundance A*abundance T=2 := by rw [mul_assoc,part];exact abundance_identity D
+  have control := mul_le_mul_of_nonneg_left slack (mul_nonneg f0 (nonnegP A))
+  linarith only [show (F*abundance A)*((1-slackBound)*abundance T)=(1-slackBound)*2 by rw [←full];ring,control,smallBound]
+
 theorem bound_from_table {n : ℕ} {S : Finset ℕ} (D : Data n S) (big : 25≤padicValNat 2 n)
     {t : ℕ} (tp : 2≤t) {slackBound : ℚ} (V K : Finset ℕ) (low : small (ordinary n S) t⊆V)
     (known : ∀k∈K,k≠0 ∧ 2*k≤t+1 ∧ k.primeFactors⊆insert 2 S)
@@ -110,30 +142,9 @@ theorem bound_from_table {n : ℕ} {S : Finset ℕ} (D : Data n S) (big : 25≤p
     obtain ⟨mem,p2,_⟩ := mem_filter.mp pm
     exact even_iff_two_dvd.mp ((Nat.prime_of_mem_primeFactors mem).odd_of_ne_two p2).add_one
   have tail : reciprocal T≤slackBound := (high_reciprocal H evenShift tp K V known low).trans cap
-  have nonnegP (U : Finset ℕ) : 0≤abundance U := by unfold abundance;positivity
-  have slack : (1-slackBound:ℚ)*abundance T ≤1 :=
-    (mul_le_mul_of_nonneg_right (sub_le_sub_left tail 1) (nonnegP _)).trans (product_slack T)
-  have part : abundance A*abundance T=abundance P := by
-    simpa only [A,T,small,large,abundance,not_le] using (Finset.prod_filter_mul_prod_filter_not P (fun p : ℕ => p≤t) (fun p : ℕ => 1+1/(p:ℚ))) 
   have aBound : abundance A≤abundance V := by
     apply prod_le_prod_of_subset_of_one_le low
     · intros;positivity
     · intros;exact le_add_of_nonneg_right (by positivity)
-  have fBound : F≤(1+1/(2:ℚ)^25)*repeatedBound S := by
-    unfold F repeatedBound
-    apply mul_le_mul
-    · exact add_le_add_right (one_div_le_one_div_of_le (by positivity) (pow_le_pow_right₀ (by norm_num) big)) _
-    · apply prod_le_prod (by intros;positivity)
-      intro p pm
-      have p2 : (2:ℚ)≤p := by exact_mod_cast ((D.repeated p).mp pm).1.two_le
-      have p0 : (0:ℚ)<p := by linarith
-      exact add_le_add_right (one_div_le_one_div_of_le (by positivity) (pow_le_pow_right₀ (by linarith) (rep_exp_lower D pm))) _
-    · positivity
-    · positivity
-  have f0 : 0≤F := by dsimp [F];positivity
-  have g0 : 0≤(1+1/(2:ℚ)^25)*repeatedBound S := by unfold repeatedBound;positivity
-  have smallBound := (mul_le_mul fBound aBound (nonnegP _) g0).trans_lt numeric
-  have full : F*abundance A*abundance T=2 := by rw [mul_assoc,part];exact abundance_identity D
-  have control := mul_le_mul_of_nonneg_left slack (mul_nonneg f0 (nonnegP A))
-  linarith only [show (F*abundance A)*((1-slackBound)*abundance T)=(1-slackBound)*2 by rw [←full];ring,control,smallBound]
+  exact bound_from_mass D big _ (fun _ pm => rep_exp_lower D pm) tail aBound numeric
 end FiveNoFive
