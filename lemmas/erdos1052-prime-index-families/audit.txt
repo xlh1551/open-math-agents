@@ -1,0 +1,60 @@
+Lean 4.33.1; Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+029929f8fff34a129f2404e7715b2a0a5be789973bd655cdd3e7295ff397bfc8  FiveLongRangeObstructions.lean
+8c4967ecd6876c381330f34af54d50f6a2d78cecb02a53ba444b72e472dd5bb9  FiveHundredRows.lean
+e3a21bd9a2014fe995a01b28c0154c29c014dc0879e0dfd1817907486253e8b5  FivePrimeComplementRule.lean
+fc31f2fcb28dfc4932fb3ec9c260d4bb3d73a28e1750904dd685387b4513949d  FivePrimeSuccessors.lean
+7e4d654b30e8125a30c3882d5c13a612151de260b991039a52c7b69dc3250862  FiveUniversalShiftSize.lean
+4935fc20747deda44d63adeefe8b51666330d6e45b49ee926d46708b71df3bf7  FiveGeneralPrimeFamily.lean
+eb45e3b9cf1a90c1f013bfca5fda96a1b795fde305165df3bfc8bf30a071a300  FivePrimeShiftResidue.lean
+6035035dae4597206bfc49041148526048485efa9f6e6f09907498332847c65a  FivePrimeComplementGroup0.lean
+4594784c646fbae5135e4f6f59e1a88b692f03b2a677b42f434eff302ab1e0b0  FivePrimeComplementGroup1.lean
+70fd00be15397fff3c78c1f360d8c1bab5446484ac57d0a7f3a83f187b62f39a  FivePrimeComplementGroup2.lean
+444bde5a8f1e38805f1ade8a89a4686846d871a4bbcdfb5c1d36720232d74e96  FivePrimeComplementGroup3.lean
+2f95a0e577620e9d668ac696ae1fb2c9aa84d8e53c5b1a9d01bafb204d1ed47d  FivePrimeComplementGroup4.lean
+17bc7f5faa9e6ffe7ff4a5ad3d7c1387b250cb877062e0d9beda510d0396ab9f  FivePrimeComplementGroup5.lean
+e851c5207fe9629f5eda80595cc0f7a88b2b80013567f8fa52b8e52275065d86  FivePrimeComplementGroup6.lean
+774627fd240a57d308db56b3dbe18dd3bd48a65fef4ea69b610cbe34b8d3c64f  FivePrimeComplementGroup7.lean
+5bf7f9a76eda92d62a2ce8d5459c986b3364466815dd859c4584ca6ea01b4637  FivePrimeComplementGroup8.lean
+87dd680303d5c90b3a564d51b5a48568ec69a238516adf4ca24712563b52ac0c  FivePrimeComplementGroup9.lean
+4474e653d29253e85e30ece9b0e06fcf35de24345eca7f13b7b4104312b374f0  FivePrimeComplements.lean
+7aebfdbb81b9039807246d95f0f16e2cf2887c7266614b2e205c06f8ab16d5a4  FivePrimeCatalogComplete.lean
+71158883068bb0eada0949cb47f84a3f7c8bae5908bf9231bb837fa8435222b7  FivePrimeOnlyRemaining.lean
+
+'FiveLongRangeObstructions.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FiveHundredRows.exact_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePrimeComplementRule.two_of_no_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplementRule.successor_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePrimeComplementRule.successor_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplementRule.successor_spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FiveUniversalShiftSize.lean:63:23: warning: exponent 3739 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'FiveNoFive.universal_childless_shift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FiveGeneralPrimeFamily.lean:53:46: warning: exponent 112202 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'FivePrimeComplementRule.family_of_no_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePrimeComplements.no_shift_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePrimeComplements.two_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FivePrimeCatalogComplete.lean:375:66: warning: Variable name `big` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _big
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FivePrimeCatalogComplete.lean:376:5: warning: Variable name `h13` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h13
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FivePrimeComplements.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.indirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.catalog_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FivePrimeComplements.family_of_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.only_prime_block' depends on axioms: [propext, Classical.choice, Quot.sound]
