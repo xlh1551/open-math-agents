@@ -1,0 +1,29 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+6a4c7acde1cc38d68923d0392c41a14d41bf2941f2b4e95f530a0df05161b496  FiveBinaryIndexGaps.lean
+49c8ea6b4c0042978446db901b8bd03bcfce09a8a6e586cfecc4f1bfd8d4c7fa  FiveBinaryRationalCenters.lean
+1bcbde12376d0200d8d93a48145e57003f39face583cb9cf7a5ba1f4918628ce  FiveBinaryTruncatedWindow.lean
+073fd53cbc1624b4d1db933511142e9d6c1090a3b65bb7af88535085fb0b98c7  FiveBinaryRationalPrice.lean
+925adccbc7aa12a1cc91160cd69a9acd5143b8e255a234aeb4c92238cf68cc19  FiveBinaryGapAbundance.lean
+1940103886881807d94a1334a209d3addd3cb3d820ff0c688440df7c7901944f  FiveBinaryBoundedSupport.lean
+126c8e66513148aeabeb160f91601b286b8d27984183bcb7f8eab7c44089d643  FiveBinarySupportDivisorGrowth.lean
+93af7c84de0321e7e812175437a758bacd71f77f13b73a66c0d5004a4a6b50b4  FiveBinaryPriceWords.lean
+e5c7beb0b3287c59c0e1bbcf674697656af188b7faf6f23b422de64644c0e75e  FiveBinaryFiniteCenters.lean
+ce80846e16fda743cfc8bd4b025bdb42eac580a83fa7f0f8a09a529c4b0c50bd  FiveBinaryCertifiedPrices.lean
+75008bee2e8fe01045a4719748f20611209ab54c87caf2e3750a4550fbaf7900  FiveBinaryTripleQuota.lean
+
+'FiveSeedForest.active_indices_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.empty_index_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.truncated_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.truncated_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rational_price_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gap_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.support_price_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.capped_bounded_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bounded_support_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bounded_distinct_divisor_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price_in_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.finite_center_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.finite_price_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.two_charge_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.at_most_sixty_five_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.triple_divisor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
