@@ -1,0 +1,7 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+2e11f75177edd959b8d983ac1ad1dc5fda19b4adc54e43777dec5a7bfac7f525  FivePrice361PaidTailFloor.lean
+c3b4595a42a5440ddecbe13194f3ed2a0d2fdeddd31965cc2d8f6d5a2eab7900  FivePrice361PaidWeightedTail.lean
+
+'FiveSeedForest.price361_paid_terminal_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_paid_terminals_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_tail_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
