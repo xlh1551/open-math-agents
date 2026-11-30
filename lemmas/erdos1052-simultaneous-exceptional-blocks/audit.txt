@@ -1,0 +1,13 @@
+Lean 4.33.1. Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+5534acadeab2a2cffe45740e41d51a2faac4bef512abef7973288c221c8ea5b3  FiveBinaryForbiddenProducts.lean
+7e357a96d4d4df4edc8e56525a91fb28487bd1c98950b26a5b29b9e6d62d88ec  FiveBinarySimultaneous.lean
+526de5c3acca884a21d2d654d681f3f939547f2066443dfaca81ed2860d1ec91  FiveBinaryExceptionalSupports.lean
+1c25c90e37ea3c84924f0ea44dbad834fe89ceda74689403c20bb0d86dbd204e  evidence/no5-exception-index-products.json
+244430a338105793a670863071b68762c4fd841fc1fbfe9b7461ab73efa912aa  evidence/no5-exception-index-subsets.json
+
+'FiveBinaryIndexProducts.excluded_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.at_most_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.at_most_two_of_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.sole_low_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.three_candidates_on_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.every_composite_has_pair_of_low_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
