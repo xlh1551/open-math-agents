@@ -1,0 +1,12 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+d948a050428fa5e01821c59964382f4c5b8315bc8751c0c3c32e5a2e923c63a2  FiveBinaryRemove43.lean
+4c64d3fb5094d7d72d3fdb82d4907b7b68e2736de57be17ed5a681e720bd4db0  FiveBinaryIsolatedEleven.lean
+b3213ee767e00e807280e60ca8fa41f22369cf38d8fab9ea310fe628e545ecf5  FiveBinaryExclusive43.lean
+eb33099f6d0fb5bf5830eabb9c7dd65f51ae26341bea596c107aa4cdaac4abf3  FiveSourceSmallCut.lean
+
+'FiveSeedForest.erase_43_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.no_seven_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price_eleven_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.exclusive_43_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.single_cost_index_or_small_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.small_forest_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
