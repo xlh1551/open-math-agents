@@ -1,0 +1,58 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+d53e9bad763f2f4e51a7b57e6ed37aa4872680cb847eb3636dc791df72d55272  FiveRequired31Table.lean
+adeaaecb43ea8d3ffeb44263872a3ef4c54107c939e0a59842e144dd761defa9  FiveRequired31Sound.lean
+3e18e342c987474a6dbc349db59e404d48b485a88d5f8c04d418cccc91db84c6  FiveRequired31Case121.lean
+b423d42c4fae977033bcd01c96288cb0822f70dacc098848ad4d25bf4a7e629a  FiveRequired31Case187.lean
+d1b858bb528b3ab29ca9ef1b6d6c484d3f406bb8aa1b5f902c9f5fb110071b4c  FiveRequired31Case209.lean
+0ef40135eae7a5b9b613b0e6f6844ed393fc203145f0a3ee8d5a788657e94a9a  FiveRequired31Case289.lean
+042699cdec5a9d49bf53a54cbb3fed57dc0e0a0f5ad964b123dd5d0509d9d00c  FiveRequired31Case323.lean
+fd1e5b195b77f82556865a91bbde4c9252769d9894775c42c53c2829af716712  FiveRequired31Case451.lean
+97bbc688d26d9024b9646af6c0fabd3bae723fa1db5698755eddd08a12c60db4  FiveRequired31Case583.lean
+a80f53cd34dbfe1b99cd04ea6393180876f58e01fd4acd6bf4f12ed60af0f959  FiveRequired31Case697.lean
+78313de780262396ce1bd606bd5c615f0ccb65677980ae8bbd817ffdef32c9e0  FiveRequired31Case779.lean
+b59d964bef9a9289cdb391b0f9494b0d6210fde66e12ead996b0320c4ff09e7e  FiveRequired31Case869.lean
+650a661e1fc28e425d0a4bd54ef1e2d8ca44c77705e7ab11fe7117e1658f6651  FiveRequired31Case1007.lean
+ecb68538a8cd8d9f585cc93e90a1d37b5db36c198c2de2ce29d47cb8c36fb8e7  FiveRequired31Case1343.lean
+7d5d59a86939d892cb4ef3919c570978fb4de5420fabe4c43cdfe38f146efa2c  FiveRequired31Case1681.lean
+8091ebbf54c78eee03f24ee4f36ecf0ff4d1536f91ba209ffa4a7bb71d535334  FiveRequired31Case2809.lean
+7dee68706236fe43f5b14cf09a24529275c01e79228b04732b96e41bba93c00c  FiveRequired31Case3239.lean
+cdb03eb709755fe3c5acff3181c7294fab6ca4caff2a653641b1c68bb77c6830  FiveRequired31Case4187.lean
+e312124c5425629b2c80bcb7b42ce294c1e2bd46a2f6845d523c3d2dd8b1364e  FiveRequired31Case6241.lean
+04f71eead16161ad673402d7762c51cd5a5835196bf80b51494324cef1f74a73  FiveRequired31Finalists.lean
+
+'FiveSeedForest.required31_case_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Required31Table.Case121.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case121.checked' depends on axioms: [propext]
+'Required31Table.Case187.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case187.checked' depends on axioms: [propext]
+'Required31Table.Case209.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case209.checked' depends on axioms: [propext]
+'Required31Table.Case289.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case289.checked' does not depend on any axioms
+'Required31Table.Case323.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case323.checked' depends on axioms: [propext]
+'Required31Table.Case451.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case451.checked' depends on axioms: [propext]
+'Required31Table.Case583.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case583.checked' does not depend on any axioms
+'Required31Table.Case697.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case697.checked' does not depend on any axioms
+'Required31Table.Case779.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case779.checked' depends on axioms: [propext]
+'Required31Table.Case869.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case869.checked' does not depend on any axioms
+'Required31Table.Case1007.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case1007.checked' depends on axioms: [propext]
+'Required31Table.Case1343.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case1343.checked' does not depend on any axioms
+'Required31Table.Case1681.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case1681.checked' does not depend on any axioms
+'Required31Table.Case2809.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case2809.checked' does not depend on any axioms
+'Required31Table.Case3239.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case3239.checked' does not depend on any axioms
+'Required31Table.Case4187.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case4187.checked' does not depend on any axioms
+'Required31Table.Case6241.cover' depends on axioms: [propext, Quot.sound]
+'Required31Table.Case6241.checked' does not depend on any axioms
+'Required31Table.two_cost_price_finalists' depends on axioms: [propext, Classical.choice, Quot.sound]
