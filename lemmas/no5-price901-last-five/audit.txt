@@ -1,0 +1,34 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+eec738bb2d13c619cda9205377f786e50540f6f1f56ea9fd0aa413c326ec3fd7  FivePrice901RouteCore.lean
+81f2a46ebb28a89dd9d8d45dc194e670072b79780fe2812d49c6055b715dfb55  FivePriceExtensionCover.lean
+2b2ead0651145dc55efe6d2415bb707e1d367a123802bea1d7a53f2f5cb49d6a  FivePrice901RouteCoverage.lean
+8d88f35555339c20956553929c82651e34a28a0dfe4b2c07403f7ad93088ae0f  FivePrice901RouteSound.lean
+273610de5dfdc3aac1d91c2fe6cc3047ebd45e008e462fdede5228feec179371  FivePrice901LargeWeightsCore.lean
+9949e98c2546282b519e893f3f33a1514f367c8a9340207e8703eb7732ab5f20  FivePrice901LargeWeightsSound.lean
+e7c90607fa5961889731ed6a7a087fcc1c9f03021d70082e4565134bda01cf37  FivePrice901Route45Weights0.lean
+e5f6fa9760e9db8879a2ffdd08ab0f34149e8111abdac7449fa1a99b2dc11577  FivePrice901Route45Primes.lean
+781edebb592334d90f503578a933da1b7546efec0ac300229f19523c54c424e7  FivePrice901Route45Case0.lean
+fb6dfeecfbb13e3cb92989b7bcf9e10496bd980a85014c6d9b6721c0abba9ed9  FivePrice901Route45Case1.lean
+04ca1f873406169ac594378d8073e4395a4d40fea0fed739871cb8ff3fdd5d3b  FivePrice901Route45Case2.lean
+08725715715aa037c86fbfcbe37fb817b6cb1b53e4748aa7bd3b083f2f2122f0  FivePrice901Route45Case3.lean
+2a728486f8dd039c26e23d54a89f5bcec8fd4e46e535456aa3fc56c816dc4d6a  FivePrice901Route45Case4.lean
+0e35f03ada67feb239ca4c28a3b2a7c6d7052c8d1dabbeeef2c6a148d7ac0ffa  FivePrice901Route45.lean
+94591e4aa399010790bf1d3c5113b5bf88419402cb812e87d2dee54cbb833067  FivePrice901Mersenne29.lean
+
+'Price361Extended.extension_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.route_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.route_classifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901SmallWeights.excludes_large_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.Stage45.linked_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.Stage45.Case0.checkedCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.Stage45.Case0.checkedWalk' depends on axioms: [propext]
+'Price901Route.Stage45.Case1.checkedCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.Stage45.Case1.checkedWalk' depends on axioms: [propext]
+'Price901Route.Stage45.Case2.checkedCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.Stage45.Case2.checkedWalk' depends on axioms: [propext]
+'Price901Route.Stage45.Case3.checkedCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.Stage45.Case3.checkedWalk' depends on axioms: [propext]
+'Price901Route.Stage45.Case4.checkedCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price901Route.Stage45.Case4.checkedWalk' depends on axioms: [propext]
+'Price901Route.Stage45.excludes_prior_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mersenne_weight_above_29' depends on axioms: [propext, Classical.choice, Quot.sound]
