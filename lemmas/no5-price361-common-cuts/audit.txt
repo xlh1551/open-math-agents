@@ -1,0 +1,7 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+f53cb756c8d3ea55426303e4f284d6743c46924a502028f4f5686265c309e00f  FivePrice361PreciseAbundance.lean
+275fbfcc64f77645fcf4658d8e42612666be85f3535dc103c52f6be28a1eca71  FivePrice361CommonSupplierCut.lean
+
+'FiveSeedForest.prime_price361_exact_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_price361_abundance_lower_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_excludes_common_supplier_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
