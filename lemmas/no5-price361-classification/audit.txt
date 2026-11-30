@@ -1,0 +1,15 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+019c5a583b7add519cc6f61e639ba48992edd27df03dcb5a645652b63d11e20f  FivePrice361CutTable.lean
+c2128f939229dd67707ff24316f8f16f9aabcfe82264af651f48c53a35108542  FivePrice361CutWalk0.lean
+7f0f30ecdc9e33fd29027b09d2bd373c48c9763432b0de2c3b591e1c4178526e  FivePrice361CutCover.lean
+5edf2aa7515067ecc12ad3a1de1639cf41a672a2a705f08e2390069a6d8ad88c  FivePrice361CutDone.lean
+ffcdc8f4df785da5e5e2d99c3460c9fb3e730edc1cb1d2be0424d9e7f1dd640d  FivePrice361CutWalkSound.lean
+e4f735f60365f10494d6a1a6da274ff863b2ce80f9c9cd43e75a5f57fb8b57a8  FivePrice361CutCoverage.lean
+66d49bc4f499cdfa991f420c9317a31627fae4e52f0ec2a058b0ddcd8326e319  FivePrice361ClassifiedCut.lean
+
+'Price361Cut.checkedCover' depends on axioms: [propext, Quot.sound]
+'Price361Cut.checkedWalk' depends on axioms: [propext]
+'FiveSeedForest.extract_price361_cut_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_cut_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_cut_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_remaining_cut_count' does not depend on any axioms
