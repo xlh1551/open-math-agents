@@ -1,0 +1,17 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+49a2b147de8b14c91c0d9c6164eba8bc45b0d0937fc184ba4717217383718b2b  FiveBinaryBlockMobius.lean
+219fb7768a041a8f72f62466636ae727c943d66e73cbf9f69d9f234567ff5ef6  FiveBinaryCorrectionTail.lean
+e585504e5b0e603accaba7d703d9dbd37e80e1beb3d328408cc1718ffab810f4  FiveBinaryBlockWindow.lean
+d6ddec3280c45cdb610aa33de48c214bef6093905424c0ec1ec27811f9768221  FiveBinaryBlockPayment.lean
+ac8e04e271d5ea22ab28f9110ade06c4ddc28b97b3e4c3dcf3e4b2fbf0bdad08  FiveBinaryAllDivisorQuota.lean
+
+'FiveSeedForest.quotient_mobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.scale_dvd_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.correction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.normalized_leading_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.block_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.proper_block_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nonsquarefree_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.squarefree_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.all_nontrivial_blocks_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.divisor_count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
