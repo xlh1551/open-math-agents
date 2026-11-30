@@ -1,0 +1,9 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+8901fd5adf0dd216328cc76f22dc3582b3f50c5dd7b8928c0b45ada70679d3da  FivePrice361AbundanceBudget.lean
+1841ae811e5bcba0021e8f1d9f445434f7a870507443ffd99a379579a9da36bf  FivePrice361PrimeCap.lean
+
+'FiveSeedForest.price361_extra_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_exact_extra_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.normalized_prime_block_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_price361_abundance_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_price361_extra_vertex_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
