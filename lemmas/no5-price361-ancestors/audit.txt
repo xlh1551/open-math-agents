@@ -1,0 +1,7 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+9a6cafb199a3983762870bb524a2645d26394758c246d9582e6f09fef01ae7c3  FivePrice361SmallSupplierAncestors.lean
+
+'FiveSeedForest.price361_small_suppliers_nonroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.binary_has_parent_of_small_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.small_supplier_parent_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_contains_large_ordinary_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
