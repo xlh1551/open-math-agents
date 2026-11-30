@@ -1,0 +1,33 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+94bd3c9fd5c18a550f68d9cb556de1ee725d1474299934883c4eb0348841abaf  FiveBinaryDigitSeparation.lean
+30df762f5a842666fa62ca192be6a7d4b532eea365714e255caeec94987376a3  FiveBinaryDigitProfiles.lean
+4b5eef3c7c3cd9a829ee2585a3f86d312cff6fad166808f611e694b0ccf5ff41  FiveBinarySparseLocalSupport.lean
+cd2472d6454c14ab8dc18ea3472a2d7f0d57f3cee1fcd556fe0fc17a18c49e51  FiveBinaryDivisorProfiles.lean
+eec2c1fdf55325aed0a1e4db8e9a1c672b93ec510416240c60b50be69cf9535e  FiveBinaryPriceWindow.lean
+f89e3a6caee87b9c3afdfa6fb516e13ec9b06829d10f7ab364475dd20f35a4b0  FiveBinaryDistantWindow.lean
+d814f5c50537781909552d865d360665ccd49c2dc31bcbcac9582f59b89fd5a6  FiveBinaryLongGapBudget.lean
+623d1a19802701e9ed96bfd89c299b26a1d5a939329fb4ef06d665276686c429  FiveBinaryPaymentLabels.lean
+931b0f6af544733514bcd04d57cee48c4f82cc36c166e68c775370ad17fe2b0e  FiveBinaryGroupedPayments.lean
+e0daf9a4ba9ad74d32db02269a71172b69a55f891d1c089c7f5ecbcac18e88d7  FiveBinaryUniformMean.lean
+
+'FiveSeedForest.prefix_at_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.first_digit_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.near_equal_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.radical_digit_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.active_below_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.few_local_price_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aligned_support_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.digit_class_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price_window_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.distant_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.distant_price_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.initial_gap_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_count_279' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.multiplicity_280' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.payment_label_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.count_positive_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.many_small_primes_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bounded_price_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uniform_mean_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bounded_mean_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bounded_cost_density' depends on axioms: [propext, Classical.choice, Quot.sound]
