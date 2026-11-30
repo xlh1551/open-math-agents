@@ -1,0 +1,43 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+e084c720d051fb1be2a0838a8217eaf37221c272e4d1ef0241a147b2be386c35  FiveSuccessorLayerMass.lean
+d86699f1d1197b82f7e5615bd9081df6559a725fc1469b34ff0e59b4bd419b8f  FiveSuccessorThirdGeneration.lean
+27cc895870e453588d126f9d22de3224cdcb7994987aa1d368049feacc722660  FiveBinarySeedForest.lean
+cbade8b799dfb4e4b74d6eb1fc5dec9845a479ba6dd2d065c8aad3970e43707e  FiveBinaryDisjointForests.lean
+04fafd9dd7e19b836a21b305b3387a9527e608e6548244e9d6eba9391b68f8bf  FiveBinaryForestCharges.lean
+0308aaf3b9bfaef259832afd10aea1e823cbfd369828ceeadb8afafb2df53fd5  FiveBinaryForestPartition.lean
+5f6480fd788d9b8b1a47e7bc32fa31ecf8f0ecdf369d8895ad0bc733271bb7eb  FiveBinaryForestInterval.lean
+eb56d3f71631d86d82a6684a0ef2a64648bace9f4fb4eb71750f4fdcae4ad83e  FiveBinaryDyadicLeaves.lean
+cba5ec2c46912c034b2d5f42c521c5d6e2adaf15a22a293dc0b95b8bce69fcd0  FiveBinaryMersenneAlternative.lean
+9ee169c7ac8bab50d08821475ac16caa61f67b4f77d1902a7bb7085ac6d9c8a0  FiveBinaryMersenneWindow.lean
+e61ab3782ad381fc22541cf449b729cfd39f45b6f4d044476119a4befc56139e  FiveBinaryMersenneSieve.lean
+f107c643962515bf48286abaaeaf043a53ca5fc8625d5822a5a9fae2b2bcea3c  FiveBinaryMersenneRow1987.lean
+86f4af0adc483acdfe6ff98ed4f217dd1bdfbc6a86acc758ee41c293ef2c7190  FiveBinaryMersenneRow12637.lean
+e2d5e9a4d8415ac5d48a46b35d13d1f1788ee016b76c9799c274c546a9d50272  FiveBinaryMersenneRow67987.lean
+9e729b4d5a79265e8052b3aa535bfdfdf45765f5941090663de830d336e009b5  FiveBinaryMersenneRow2550853.lean
+99024f8051f0bacc1d28217d5249283161eb59c495fd3b1f1f907b3383a6cb9a  FiveBinaryMersenneRow59494867.lean
+
+'FiveSuccessorCatalog.shiftProduct_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSuccessorCatalog.joint_terminal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSuccessorCatalog.terminal_index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSuccessorCatalog.exceptional_third_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.seed_shiftProduct_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.forest_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.disjoint_forests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.forest_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.block_valuation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.total_block_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.block_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.all_block_forests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.exact_block_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.payment_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dyadic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dyadic_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.subexponent_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.logarithmic_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.leafTest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.paid_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.paid1987' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.paid12637' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.paid67987' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.paid2550853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.paid59494867' depends on axioms: [propext, Classical.choice, Quot.sound]
