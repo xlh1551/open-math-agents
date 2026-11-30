@@ -1,0 +1,8 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+15b71a6f5a3c7a02e6b4169d85edcd39cce1b91d4d0936a390c828a2c252a05f  FiveSourceWeightedSmallCut.lean
+c536101d357758e554381d3e851c5accf59c278661e9b62c93ecd2b7e4ad279e  FivePrice361TailHeadBounds.lean
+
+'FiveSeedForest.small_forest_tail_weighted_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.small_forest_tail_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mersenne_weight_above_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_pure_head_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
