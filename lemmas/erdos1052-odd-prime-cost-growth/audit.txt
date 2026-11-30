@@ -1,0 +1,24 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+9fd0d71a16fa6daa5cd1aca8ee8d6022f4c6a39bf812a07618540762a7cb136b  FiveBinaryNormalizedCenters.lean
+9da2c91ea824e20ddb70e53fb12e2a7cd3dbaefa0fcd1434f2e635919fac77a7  FiveBinarySingleCost.lean
+6f87b97b72797a87c4e651e8debbb74d4718a17aaf3c464c7328f6849ffadfbe  FiveBinaryDoubledQuota.lean
+4830ee9f945d6ff52b647eb64feb677ce3d170f4882f9de1b40082fa93daac7c  FiveBinaryOddPrices.lean
+feeeba5345345122f8696c9cfcacb8ca5a92f20e8efdfef11633ea6499e35f4a  FiveBinarySparseWindow.lean
+e3f9f0dbc2989cd9e88324f48559f721b66d461a9e4c617fc7cda01f52a0b189  FiveBinaryCostGrowth.lean
+d515a15e4cf57544605eefb5afeab4b039ebf9286ec4d5877db69ef29b217768  FiveBinaryPrimePowerGrowth.lean
+804c871b010e8a02869eba106b8e9be3bf94514d2611b82a7f8cf4dc45ccb196  FiveBinaryMultiplicityCount.lean
+
+'FiveSeedForest.center_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.single_cost_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.proper_forest_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.at_most_seventeen_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.doubled_divisor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.isolated_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.separated_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.capped_price_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.capped_prime_power_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_power_multiplicity_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.power_indices_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.multiplicity_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
