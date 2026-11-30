@@ -1,0 +1,26 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+eeb1a9336a8d3e24f684faf9f9369e5e49bc98289eebd5e6d6da3e7d27cd4b47  FiveBinarySevenComponent.lean
+c89e55128ac2da3457df1415e807315d617e18dcf4e1726ae37f298ecbb7a6f0  FiveBinarySourceExclusion.lean
+6f03a2ae32498c4776b4de1ca06e71ab3188e0db10d1acf4d23dad2220422930  FiveSourcePartition.lean
+1b1e6d9537d55aa9a844eeedbb6d138af7f0ebf0a34a76949110481965eb4a2b  FiveSourceConservation.lean
+cc5dcb92fee6bd5f2b965f3f151b8f5642a79e092662d59a32b501da0a876bd6  FiveBinarySinglePrice.lean
+86512a5b15f9fac56769e86c84e10ebda0842f6c15fc5135425204229ffb1636  FiveBinarySingleLeafMass.lean
+7be71629a48a4b18e6d67ba0e2cb83b3148b24c373d895dd07d6ada868cfc442  FiveBinaryThreeSingleTerminals.lean
+4d7b6a01298e8c6b09cab6a28628d9fc2a4e7f382b8a0214f79be1f55c6c3f6c  FiveBinarySingleComponentCount.lean
+
+'FiveSeedForest.seventh_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.seventh_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.forest_owns_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.binary_excludes_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.source_forests_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ordinary_source_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_at_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.source_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.single_price_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.local_price_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pure_leaf_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.single_paid_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.three_single_terminals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.at_most_three_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.at_most_two_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.single_sevenfold_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
