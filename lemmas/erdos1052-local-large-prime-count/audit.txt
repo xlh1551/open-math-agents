@@ -1,0 +1,131 @@
+Lean 4.33.1. Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+96055ce8e29d8585bfe682c7faaf082cc3aacb92ed77587812c1a60970c3beac  FiveBinaryLocalCounting.lean
+d7f005ebf3467393fad811d899a56f0361172310830daf5b707c859f9d62db56  FivePairPowerResidues.lean
+377dfb62425a1f7c36048a3fdbd88f58634cc74dcabff686f3089a6fdb479d96  FiveBothDivisorExclusions.lean
+5cbf34dabc44f47324c67fd27090c8a4a05692239723edb1cf59a6a110820fa7  FiveBothFurtherExclusions.lean
+8a179daa06a2b0a54241ce4219ac84aed177decad1e62355c0ef3de0f8bed995  FiveBothCollisionExclusions.lean
+41e99ae65bb59eebbac577588b27c3522e29d9e088eaaaa662319343ae374c89  FiveBothSubindex.lean
+0852816f4df6898df6e23159add72320a8d738a45e052ec88b51740bcfcab2c8  FiveBothTree.lean
+c87d9ffb5051359fb7f157aa5c8879e27da6af4f77473ee75d8256f40c06be20  FiveBothPoolData.lean
+8265bbc0f10464284b9eb8a6f87333ab8e6052183e55d6832d2331f5fcbc8f75  FiveBothOrdersBase.lean
+7e045de758816738e2b46d2f632ac830615fb4a7998a302b2e62593d7b813f41  FiveBothOrderFacts0.lean
+40e6e9df9f2b23f409f9ff860eb82e381ce37fc8ba3885235d3d8c787f2eac47  FiveBothOrderFacts1.lean
+4e478413f9e3be1425349559b8a3027abed5fe8b9a6027fcaff91d609963b031  FiveBothOrderFacts2.lean
+40f88e91022412cc163fdf61d562d377986ce941ff9106a166ecdee717f1e948  FiveBothOrderFacts3.lean
+65a91c595be2280def98449ad925aa5f5ca039a20d3757145e4aa141517c04e5  FiveBothOrderFacts4.lean
+15d579787225b09a706ebd0dc648e81f7fa18a17b6dc12e7157005e592d82836  FiveBothOrderFacts5.lean
+86cc7425aeead7741107b5f672a27ef06f0e959bdce877f6d289f35fd161489c  FiveBothOrderFacts6.lean
+6d462519829c7ec42f7cad5d821a90685e345c5449ca9b50adfbdb5cd14567e3  FiveBothOrderFacts7.lean
+625a9e60ebf056a52d41b049ccc2ba36065e5cfb4d17b2eada88d02cb2d407a1  FiveBothOrderFacts8.lean
+3c82bd6b0e655ff61c24140d27096936ea70c46b285010c6490500c08fd318d3  FiveBothOrderFacts9.lean
+0873d99cfd269b4e1e12e00f77f624724c3cb38e204012e9fbfc5b4fe3f14c86  FiveBothOrderFacts10.lean
+970f917788952263dc5fdbeabcaaf4d1cc34e9d1259210288c34ce29d6365263  FiveBothOrderFacts11.lean
+f72c5926d3bc0d2ddbca759605e0639ca9ca72999480816ac5fef26fad73cb81  FiveBothOrderFacts12.lean
+a4c9950006643d53922d46bcd4a892486c0e27a548239928d714d84e3179f236  FiveBothOrderFacts13.lean
+19af48dac028f02d3fac05aefe6d67ac14feb374b59ef3c14b88a83843796a32  FiveBothOrderFacts14.lean
+399ad8f1c97d8edd0e20cc5a7838f66920c8eeb2d360571a92938ec2899d2ab7  FiveBothOrderFacts15.lean
+0fc92accdf74d2b5f207e7a150b4880a7543332b6482c4ad373b80fd318a41f0  FiveBothOrderFacts16.lean
+ab416d28abf7a7b27636bbc038d1c36f69a466d516cbda37d54f23e02d8239a1  FiveBothOrderFacts17.lean
+f6ae9636500b4f6143247cec38f66088cee44399788ecc99230923ff9ca82705  FiveBothOrderFacts18.lean
+9414c1c1864c4f0d0d7fd6e0ff53245b6b676ff8f66da1d9d991f5c8f49207b2  FiveBothOrderFacts19.lean
+fb7f571ee8ade097b8422e9e942ec435e9c0f347f4867773102f1c3ad715a1d1  FiveBothOrderFacts20.lean
+8ad9dcd9f7a4963194fcbdf77eddffb5782f1753fd3f76e9a9b12c3405731bdb  FiveBothOrderFacts21.lean
+a89eb573f6cba42b24ec1da95870187de77fc1ea5d2d0389e1a37d3ebd085a6f  FiveBothOrderFacts22.lean
+da58a5acddbd8a833d742a030fd079ffedb89589527d20b0ca37ddd55ec17960  FiveBothOrderFacts23.lean
+43e7f0f3478ead13db9fddbec2a350a11957e11a8e0fc293d8e4601abd0636ea  FiveBothOrderFacts24.lean
+fca1df1e52ceb84049dcfe91cb76a71ef1f01b64bfcc929908d6901a047f54b1  FiveBothOrderFacts25.lean
+de6f3e0ab42161daa40ce7f139fdebeb5ba6c9d43174625ef46f58b292df45ed  FiveBothOrderFacts26.lean
+d0cc2e4f639a49369c94a994200db6956fa7e4daa7fa33d1b57f01ae1162e3d9  FiveBothOrderFacts27.lean
+a7870c80cdb08b2268f30a4d92c5a0d22d4fa3bfb7aee01492cb0969df3cba50  FiveBothOrderFacts28.lean
+407502a12c7b56c0e39f97bc705a797d298c81059d2205b2e22e557e62957d31  FiveBothOrderFacts29.lean
+464d9ed3f6c0a69702d4b075e9e8bd5c05721054a5f643bfb236fad2783e9a02  FiveBothOrderFacts30.lean
+8cb9ef771d45a24c3a9101829e245088d6fee7736b9dd87244246dc1af261604  FiveBothOrderFacts31.lean
+3f3f457e7632a66fff6cdcf83acaa9fcaa92bcf6203a205611cf99279e74c1b3  FiveBothOrderFacts32.lean
+c3a00a952b261e8fd9abbc6abfda45f612954d0221a5eae456f6fa44865058ec  FiveBothOrderFacts33.lean
+0ea3b5265bcc47c7466f926ee96f97c0c837c16d12ff3091e482adefef909b93  FiveBothOrderFacts34.lean
+b989bbd585911e3dbeb306a7bb887ced4440c5f7d03eaed0b996480d8bf8378b  FiveBothOrderFacts35.lean
+e2c5de4971c486e09d110fba5536c46585580a1ba5d3523868bbc675a4b1a6e5  FiveBothOrderFacts36.lean
+3480744ca4d793c791da15ae6e7a356823cc91cc7d9718e9d09fee68709a241e  FiveBothOrderFacts37.lean
+781632f16df57b0e03bd1a24df90eb96034efb3072d44d16d8d648684bb0a076  FiveBothOrderFacts38.lean
+906f37e6ae7cf76001d06797f84092f500ffb25b0dd6a355c5a1a7273d6c9e1e  FiveBothOrderFacts39.lean
+042a1f3fc21175b1dd3c904e3879f3bd97acc61084d4c25bd50c9dd04d901fe5  FiveBothOrderFacts40.lean
+d420bd0ef4964ba1cfb6e9f6d608aea779fcabd27d82558b24552e7ea12d6a7e  FiveBothOrderFacts41.lean
+0fc97914af565459a517b9dfdbfdbc3d6aaac9796aa7158752fb142979a72c91  FiveBothOrderFacts42.lean
+fdc5a08733c47024434efb20e8f94968f24bf86ecd1a9e9ce086b413aa23f819  FiveBothOrderFacts43.lean
+5aaeb61d14baa9b585dfb581cf63a3051ebd756cacaab23af00e7644e52b4d49  FiveBothOrderFacts44.lean
+3c0aaad24bd3b170c07d140ab50849ba8c9af28f39e1d5fc111d194a9e03aa1f  FiveBothOrderFactsAll.lean
+9cbee951a27823e0cc9e18cb5c0d2542d0f32f01485c2457aab577a942da57d9  FiveBothEnclosure.lean
+2e8ecb9f30fa6eca4cc0641740176fab5f10fe73ebca010ab93a140f25d6c747  FiveBothMassRule.lean
+81e2d03d4249a5982b2a4cbaa878199e3c8561fe107cdeffec07a060d74cf160  FiveBothWeights.lean
+a1a95ca1aa254448b72d080291b59d244bc53d09006c68d087429b372516ca62  FiveBoth4507.lean
+95a26d3d011afefbc6112c9fe2cd9e7cf14828c2cbad167bb9f02f8865aa2f59  FiveBothMassConsequence.lean
+64dbece44ba4a6fcb065335dbce3fb874cf559564aaa856ffe2fc71269425389  FiveBothDivisorRule.lean
+109d684e24ec57c1daadb097ae9075383bb0f9e7cf36c790da336d91dc96ff86  FiveBothExactOrders.lean
+2f326bf7e0c1b84d6d3105193a5242282fc7d3753e42ad4f820c6d31973f5cb7  FiveBothSurvivors.lean
+3df570472a2bb672e9de607711a3631827652a0ce4d2ac8fa50fee62599eaa11  FiveBothSquarefree.lean
+e0946242e542dae6f25c97f71aad40f7fda144d8244f8df0ce224786c19f23b5  FiveBothCubicRule.lean
+4b6c301f7bd44b4c88ac390f1b2eb91b60716241b67b4655f33c6ce52332264f  FiveBothCubicGrowth.lean
+6634600385edfbd67dade8878f57e71bd08de74ae4f3cdc88d3ad81ed1ab9994  FiveLowCubic.lean
+678d88f068e80183821785360231f6542bd88f9254166969e7df03e97cb7e460  FiveBinaryRadical.lean
+655c3a9d57c9a5fc4ea7ff8c1c92b7ca76797b3651ea67ef67369e01e2c7da75  FiveBothSemiprimeCases.lean
+f42175c747d793e880cdf772bd16cf04693314e94a20b3516b3a171f38421552  FiveBothSemiprimeCount.lean
+23da6b2cb5a31a1ca492d6c43f979740eb7493596843fb8732feca6e9b241b03  FiveSemiprimeDirect.lean
+164a649b7d8dbf5b76a4a1aed01f1d4d125b7454568a422e14ee36b221838ff9  FivePairPowerBlocks.lean
+1fb161e14424b57f67885c18600c841ac7969780bc6ab462e4864c8b505cd114  FiveSemiprimeBudget.lean
+c4f0cfcfa773918517f6b2daf21efe43fa08e79a6ca38a0244b6ddf7c4f574ac  FivePowerPairBudget.lean
+0bbf3a75229c82d20222d616ffe52644b05766e9a369f1d23a83ba8f0339fe8e  FiveWeightedPairCount.lean
+2116b99825fcd8d3437fb479a111d9b46d2f91e561b3bd1c907970abbd45d37a  FiveBinaryWeightedLocal.lean
+8f04bd70d4424fa2dcd992491d598156bdd7268eec2327f882201888d46c02bd  FiveBinaryResidueCount.lean
+432a991d9c1073372fd760e0581c16d2d62ae49f59f7a6eec4f97ada5d8ed666  FiveBinaryLowPrimeCount.lean
+
+'FivePrimeComplements.divisor_at_own_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.local_binary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairPowers.block_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothExclusions.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothFurtherExclusions.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothFurtherExclusions.size' does not depend on any axioms
+'FiveBothCollisions.cannot_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad628579' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad2386009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad8869669' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad13416487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothCollisions.bad32149279' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothSubindex.not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.complete_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothPool.encloseAbstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.weighted_mass_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.row_of_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.all_weights' depends on axioms: [propext, Quot.sound]
+'FiveBothOrders.no4507' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.exception_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.small_mass_of_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.large_mass_of_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.divisor_mass_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.exact_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.survivors_size' does not depend on any axioms
+'FiveBothSquarefree.every_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.cubic_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.small_cubic_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.large_cubic_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.low_small_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothOrders.low_large_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothRadical.low_same_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothRadical.low_radical_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothSemi.primitive_small_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothSemi.two_for_semiprime_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothSemi.low_block_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothSemi.low_two_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairPowers.split_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairPowers.low_two_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveBothSemi.low_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairPowers.low_power_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairPowers.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairPowers.weighted_large_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.weighted_local_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.weighted_loss_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.weighted_loss_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.weighted_loss_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.lossless_residue_count_of_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.residue_count_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePrimeComplements.low_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
