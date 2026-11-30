@@ -1,0 +1,8 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+736034fb60ae1cb839ad8e00f87b35c8411fbaf9a71bb289d1bfeb20bd5df6d4  FivePrice361FurtherArithmetic.lean
+a331f0ae4fc78b5d7b53e76516e7d0e39aef8e2fb5c1f4b83e26e15e5402ea70  FivePrice361FurtherCuts.lean
+
+'Price361Further.arithmetic_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_excludes_six_further_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_four_cut_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price361_final_cut_count' does not depend on any axioms
