@@ -1,0 +1,46 @@
+import TenPrivate154PartialSum
+import TenPrivate154FirstComplete
+import TenGrouped154B0Complete
+import TenGrouped154B2Complete
+import TenGrouped154B3Complete
+namespace TenDual154
+open Finset Module LinearMap
+set_option maxRecDepth 24000
+set_option maxHeartbeats 2600000
+private def groups : Finset (Fin 22) := {0,1,2,3}
+set_option backward.isDefEq.respectTransparency true
+private theorem pack (g : Fin 22) (d : BlockP g→X×Z)
+    (h : Function.Injective ((blockRestriction g).comp (projectedParameters g d))) :
+    ∃e : BlockP g→X×Z, Function.Injective ((blockRestriction g).comp (projectedParameters g e)) := ⟨d,h⟩
+private theorem w0 : ∃d : BlockP (0 : Fin 22)→X×Z, Function.Injective ((blockRestriction 0).comp (projectedParameters 0 d)) :=
+  @pack 0 TenGrouped154B0.directions TenGrouped154B0.certified
+private theorem w1 : ∃d : BlockP (1 : Fin 22)→X×Z, Function.Injective ((blockRestriction 1).comp (projectedParameters 1 d)) :=
+  @pack 1 TenPrivate154B1.directions TenPrivate154B1.first_certified
+private theorem w2 : ∃d : BlockP (2 : Fin 22)→X×Z, Function.Injective ((blockRestriction 2).comp (projectedParameters 2 d)) :=
+  @pack 2 TenGrouped154B2.directions TenGrouped154B2.certified
+private theorem w3 : ∃d : BlockP (3 : Fin 22)→X×Z, Function.Injective ((blockRestriction 3).comp (projectedParameters 3 d)) :=
+  @pack 3 TenGrouped154B3.directions TenGrouped154B3.certified
+private theorem on_four (P : Fin 22→Prop) (h0 : P 0) (h1 : P 1) (h2 : P 2) (h3 : P 3)
+    (g : Fin 22) (hm : g∈groups) : P g := by
+  simp only [groups,mem_insert,mem_singleton] at hm
+  rcases hm with e|e|e|e
+  · exact e.symm ▸ h0
+  · exact e.symm ▸ h1
+  · exact e.symm ▸ h2
+  · exact e.symm ▸ h3
+private def admitted (g : Fin 22) : Prop :=
+  ∃d : BlockP g→X×Z, Function.Injective ((blockRestriction g).comp (projectedParameters g d))
+private theorem has_directions (g : Fin 22) (hm : g∈groups) : admitted g :=
+  on_four admitted w0 w1 w2 w3 g hm
+
+theorem four_group_lower : 139556 ≤ finrank F ↥(oldSpace ⊔ range shared : Submodule F Ambient) := by
+  classical
+  let d (g : groups) := (has_directions g.val g.property).choose
+  have h:=partial_chart_rank groups d (fun g => (has_directions g.val g.property).choose_spec)
+  have count : (∑g : groups,Fintype.card (BlockP g.val))=22680 := by
+    simp only [BlockP,Fintype.card_prod,Fintype.card_fin]
+    decide +kernel
+  rw [count] at h
+  exact h
+end TenDual154
+#print axioms TenDual154.four_group_lower
