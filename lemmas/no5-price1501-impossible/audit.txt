@@ -1,0 +1,30 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+dd2a57eae53fcb2dc6073f84907dab19f86421faa6b6d04af89e54ed155ed6fd  FivePrice1501ExtensionCore.lean
+41e86bad8ce96ca08312f5cb890ed3ad22113b5e55820d4b675fbc965cc4d532  FivePrice1501ExtensionPrimes.lean
+86fce03b462686bc15f5f0bc6fff02bc1c783bb428ac0d953305b6ef8117d8cc  FivePrice1501ExtensionSound.lean
+e70816c4815a8c4638d89b052d7105a0a9219669d537700ccbfeae2c5b3a9330  FivePrice1501ExtensionCase0.lean
+68d62c79e39832be96cf2c59b9916a6084df90a5c6e7f984e1da03f1cf09393b  FivePrice1501ExtensionCase1.lean
+144e5022c1d1fba4b6e206ec4c8d9e6ca11cce2931d653fa9f40a08a3d69b486  FivePrice1501ExtensionCase2.lean
+2edebd1b78dd64a9d5b146de17bcbd7b1d83252d55f297bde16a93be7dbee936  FivePrice1501ExtensionCase3.lean
+c7febf58389b990dafd10968a7ce18d0c198266dca72ae6a3f39ea52dc9bdca2  FivePrice1501ExtensionCase4.lean
+e3cff1f3cb819681c6060ca49257e3de4415474ec76275c703e7e95a55163aae  FivePrice1501ExtensionCase5.lean
+9dfaef661d6645edb7928c7d630bd522aa2cba8a272ba5b06ece34094e9cd7ec  FivePrice1501ExtensionCase6.lean
+d22a19cf5135750694a69d819428bd4e868332dda7207e8f773a35abcfccc4a1  FivePrice1501Impossible.lean
+
+'Price1501Extension.linked_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price1501Extension.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price1501Extension.Case0.coverage' depends on axioms: [propext, Quot.sound]
+'Price1501Extension.Case0.checked' does not depend on any axioms
+'Price1501Extension.Case1.coverage' depends on axioms: [propext, Quot.sound]
+'Price1501Extension.Case1.checked' does not depend on any axioms
+'Price1501Extension.Case2.coverage' depends on axioms: [propext, Quot.sound]
+'Price1501Extension.Case2.checked' does not depend on any axioms
+'Price1501Extension.Case3.coverage' depends on axioms: [propext, Quot.sound]
+'Price1501Extension.Case3.checked' does not depend on any axioms
+'Price1501Extension.Case4.coverage' depends on axioms: [propext, Quot.sound]
+'Price1501Extension.Case4.checked' does not depend on any axioms
+'Price1501Extension.Case5.coverage' depends on axioms: [propext, Quot.sound]
+'Price1501Extension.Case5.checked' does not depend on any axioms
+'Price1501Extension.Case6.coverage' depends on axioms: [propext, Quot.sound]
+'Price1501Extension.Case6.checked' does not depend on any axioms
+'FiveSeedForest.price1501_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
