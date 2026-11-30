@@ -1,0 +1,12 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+98c969622e932c02a599c57f1bb471260334cce77248e5a5caf8153a70cad1fe  FivePrice361Extend23Data.lean
+5a68e3022bf12605df5d07e57ad225fac153c0c8a8829046d94221153f3bc8cf  FivePrice361Extend23Cover.lean
+fb6ccc731057b867b206139a51f842d8cbcc7cbf05585e89ec219df8a11fdcb2  FivePrice361Extend23Search.lean
+127edb57198b5a22f7ec5769d64b184dfdee60e20fc7183813948ebc7c1289df  FivePrice361Extend23.lean
+
+'Price361Extend23.candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price361Extend23.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price361Extend23.no_extended_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price361Extend23.excludes_44041_and_131071' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price361Extend23.three_cut_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price361Extend23.remaining_cut_count' does not depend on any axioms
