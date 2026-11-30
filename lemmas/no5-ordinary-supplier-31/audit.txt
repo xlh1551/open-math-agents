@@ -1,0 +1,7 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+e88033c7cd7cf42b9f1ade723bf2c1710970ec7cbd7d295305030bb576affdc7  FiveDoublePrimeOwnedPair.lean
+cc7b027840c721ff1fc1aa2cbe9b98cc56cd9eab6da9c1e7a6094e1537cbcc82  FiveBinaryParent61.lean
+
+'FiveSeedForest.binary_owns_31_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.binary_owned_31_abundance_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.binary_owns_31_has_parent_of_61' depends on axioms: [propext, Classical.choice, Quot.sound]
