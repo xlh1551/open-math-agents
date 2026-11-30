@@ -1,0 +1,7 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+873776d9fc3b1d26978cfe535668382924a6c9ec9571f1e3b653657d115b1d18  FivePrimeExactPriceMass.lean
+
+'FiveSeedForest.prime_exact_price_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_exact_price_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_price1501_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_price901_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
