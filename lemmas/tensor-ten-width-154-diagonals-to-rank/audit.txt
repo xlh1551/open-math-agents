@@ -1,0 +1,11 @@
+Lean 4.33.1. Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Dependency order and SHA-256.
+387e207f06fb3e6b23d2790c5d104c69f24edf71d251e1199d0390e00c9f28f3  TensorCurriedChart.lean
+2fa6e896a4e53589af57a208813ad6f690f13146e184d17a93dabfbee044152f  TenDual154ChartTangent.lean
+61d12f2c63e5cebc219dc635e3bf1014e017e8339f08ea74babb8aee54a94fa4  TenDual154WidthBridge.lean
+3e8ee2d65a4753cf560639cde8238fba974cd3e2d1d6e907d3147c737e525ac2  TenDual154AllWidths.lean
+
+'TensorCurriedChart.spans_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenDual154.chart_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenDual154.width_anchor_of_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenDual154.width_anchor_of_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenDual154.all_ten_of_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
