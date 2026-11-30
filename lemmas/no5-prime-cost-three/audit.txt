@@ -1,0 +1,7 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+e0344d9ebc25c3d6aa42e06d8d1d534cdb522558ff14d6304cb971f995ba840f  FivePrimeEnhancedBudget.lean
+979079bd231915387ab16f560fd567d1be19c3360bf3e7fc7bcf7616b85773ec  FivePrimeCostThree.lean
+
+'FiveSeedForest.prime_enhanced_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_cost_at_least_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_cost_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
