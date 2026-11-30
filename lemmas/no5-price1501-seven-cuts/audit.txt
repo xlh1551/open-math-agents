@@ -1,0 +1,18 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+db98876cc5f359dfbfeebb7ca66eca3bc39b9a42b0c6df7ad9ea76cfcabefb56  FivePrice1501CutTable.lean
+48ba7e710ca0875415757917c479ad7a7d6de4e0019167e15b026377f647af17  FivePrice1501CutCover.lean
+ad031b87ded229f0a37a9fc485275857b1c9f046ab1cfe17b5021fda0df171ec  FivePrice1501CutCoverage.lean
+8832b12bdc0ba2877108d19eb456236e7749197e55e56dedc82d4da8ea4354ae  FivePrice1501CutWalk0.lean
+da92096df863a318857a1c0dcc097a344584d971eb3f7ad20035ef3e4135513b  FivePrice1501CutWalk1.lean
+77d0ec6bc7303fc1e10b415553c3e3ec2c47a54b52cd5c091b011e3bbc29a5c0  FivePrice1501CutWalk2.lean
+8165a23f0590e071635d1fd0b541887d69fd363c76e523ee9821ba4eef940f92  FivePrice1501CutWalk3.lean
+6390063e96704f6ec052f0f7109c9a9ec2de44607ab22e443edc2f847bea0782  FivePrice1501CutDone.lean
+63dc576446cd90b8c7b90138837abe5c3a22b9cbfd527d6e2b4c5e0587d9f4bd  FivePrice1501HighInterval.lean
+23f65cd9fa7658b1c0f189cdf8fed0c4ecbb32e7cee849e1242640cb745df6a0  FivePrice1501ClassifiedCut.lean
+
+'Price1501Cut.checkedCover' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.price1501_cut_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price1501Cut.checkedWalk' depends on axioms: [propext]
+'FiveSeedForest.price1501_cut_cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price1501_cut_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price1501Cut.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
