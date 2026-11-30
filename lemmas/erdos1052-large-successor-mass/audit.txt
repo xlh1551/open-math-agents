@@ -1,0 +1,16 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Compile in this order.
+
+98c3510e43949af77b202a40aed66eb3a44a0aa9b295c7119d458deeddfa912e  FiveShiftDivisorSize.lean
+'FiveOrderSeparation.small_radical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+455daad8adae3569ff44865d74d1df55d63a5744a03f3fb41dbef2584956d183  FiveShiftSuccessorProduct.lean
+'FiveOrderSeparation.successor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveOrderSeparation.large_successor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+93b7f7cc211bcd88e77e99d7864ea3e72ec0e850277face16195c5ce35db2675  FiveShiftExponentialMass.lean
+'FiveOrderSeparation.exponential_large_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+dde6d590ecaf1b68323d8e8fc12d063f7c1fe6bdd098136aec89e41c09193560  FiveShiftJointMass.lean
+'FiveOrderSeparation.large_families_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveOrderSeparation.joint_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveOrderSeparation.joint_mass_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
