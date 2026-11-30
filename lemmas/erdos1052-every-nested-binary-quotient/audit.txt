@@ -1,0 +1,18 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+138e747e9ca8dfdc21b155a7d91c0cbee0703f46abcfe0ab8818c3c35296e39e  FiveBinaryForestLeaves.lean
+e37b22ee25ded0a4a0c2bd5ad99a6d66b71bd8b19ade85464bea5dafe49dfd2d  FiveBinaryLeafSeries.lean
+ea4418ffb5cffb3526a8d17446909412666c505455f2e10ff784b8e04e3d6640  FiveBinaryForestDensity.lean
+0ed6a0b0c983ccbb94df332ef6101f853668397c38fd9f162ada84d36140dfd1  FiveBinaryEveryQuotient.lean
+789c5edbdb963dad2a044e88f2f695b6bb8ba0727a8f3026071798e7c8823e4f  FiveBinaryFirstOddCost.lean
+b439f488ea033b7a48cbc37d35a64916e9fda63307e52290889c4e7dd2ad0995  FiveBinaryPrimePowerQuota.lean
+
+'FiveSeedForest.terminals_are_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.forest_weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.odd_leaf_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.unpaid_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.every_quotient_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.first_quotient_exhausts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.first_quotient_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_power_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prime_power_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.paid_indices_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
