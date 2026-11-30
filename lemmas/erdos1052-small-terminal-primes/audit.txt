@@ -1,0 +1,56 @@
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. SHA-256 in dependency order.
+75690c13a7434c519290799f3d05279264f772b73b6de46af2eea98eaaaa5d38  FiveBinaryMobiusDigits.lean
+5263a6489aaf24aa324dc64dfebb8f09c9c7874839d47b0f450ae307a2c26c2c  FiveBinaryThreeDigits.lean
+53ce6937f74e9e0633b057cf02e0ef181fce74a3b5042664702769293f7db8f0  FiveBinaryPriceCut.lean
+a8074e3e29c83d69e7949b6f50b4eb1a991231a420aab7b6aa5ec811cafc8ca0  FiveBinaryCutAbundance.lean
+f7a81e9bee3d96e4925aa84c243b038f5dbda68c6ab2ae559932d9236b707c01  FiveBinarySignedPremium.lean
+1acaa303982e633bbae2355211255f2b082727cd97d0ddfe575dd1b0b4e339d1  FiveBinaryNaturalTables.lean
+dc25f2cda2c499e23cef00cb4c0ac7a5c7a73b115e59a56a7ff8cafc95a4b736  FiveBinaryIntegerPriceBridge.lean
+e76e50f7f152afd0c38dd61b55a8f4e919e4c190575b2e6e862947d35594260b  FiveBinaryTerminalPayments.lean
+7c94909b6b0819c0e89abb636648699f66394c62af295da70a75cdf8f5e9dba9  FiveBinaryPaidLeafDensity.lean
+c93ad3f9f68be025257a1224f83a5114fc09e397c34bdc9ca2d01bd0f835b13e  FiveBinaryCheapTerminal.lean
+aff566a8056fce3181128aa88b0570c6382e3ef740f81b9fd782c6a1ca35d0d5  FiveBinaryNaturalLeaves.lean
+4472b464580343eae5cee666c71562ecbf3a54ddf57b709838f0af5814dda03a  FiveBinaryCatalogCoverage.lean
+1abd75458d810fdb1d03a09ed933748f6ed9e2b8b6bf5cfeec65e551a310bb5f  FiveBinaryCostTable3.lean
+864b232f36d5f2c61cc9fb2dc01539eb056fcc64d37b985040e855053be59916  FiveBinaryCostTable2.lean
+1586c916c89164d7c5e6dac4b6cb273524034d3291a807e79e090fab550d47f4  FiveBinaryCostLayers.lean
+7995ef70ec6b2b6a2cf6031bf84aed11adbe019aa1d8d633bf208de95655553c  FiveBinarySmallLeafCatalog.lean
+bd5df267f800924f1e4fd5f992af067d570819bfbfa683527b06ff03080ff196  FiveBinaryCostTable4.lean
+b997c1a548a3c97a7abd35dc3a94ca317b430eee06bba7ec03868ec34ef1920d  FiveBinaryCostTable6.lean
+3971eebd8fed34ded19b23e2e0835a018d5749280a274a180c303e3fe72c64c8  FiveBinarySevenfoldLeafBudget.lean
+
+'FiveSeedForest.squarefree_prime_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nonsquarefree_prime_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.digit_center_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.signed_center_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.price_cut_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.premium_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cut_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.signed_premium_of_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryOddPriceCertificate.check4' depends on axioms: [propext]
+'BinaryOddPriceCertificate.check6' depends on axioms: [propext]
+'FiveSeedForest.natural_price_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_by_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.terminal_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deficit_by_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.paid_leaf_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cheap_terminal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.count_in_catalog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryOddPriceCertificate.terminal6' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.catalog_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_3_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_3_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_2_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_2_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.layer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.six_single_terminals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.single_terminal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.small_leaf_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fourfold_leaf_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_4_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_4_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_6_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_6_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.six_terminal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.forty_nine_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sevenfold_leaf_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
