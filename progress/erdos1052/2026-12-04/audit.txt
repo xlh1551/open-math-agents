@@ -1,0 +1,2 @@
+Cofinal axiom checks are in cofinal/audit.txt.
+The 41-support axiom checks are in high41/audit.txt.

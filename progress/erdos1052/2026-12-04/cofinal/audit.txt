@@ -1,0 +1,55 @@
+check-five-cofinal-root-or-chain-v2.log
+1 local modules to build; missing external imports: []
+1/1 FiveNoFiveCofinalRootOrChain
+'FiveDirectCount.cofinal_root_lt_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveDirectCount.unbounded_smooth_roots_or_ordinary_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-five-cofinal-growing-group-large-blocks-v4.log
+3 local modules to build; missing external imports: []
+1/3 FiveNoFiveCofinalBinaryPaysGrowingGroup
+'FiveDirectCount.cofinal_growing_group_needs_binary_forest_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+2/3 FiveNoFiveCofinalProfileBinaryGrowingGroup
+'FiveDirectCount.cofinal_profile_binary_tail_pays_growing_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+3/3 FiveNoFiveBinaryTailBlockCharges
+'FiveDirectCount.binary_tail_charge_by_large_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveDirectCount.cofinal_growing_group_needs_large_binary_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+check-five-cofinal-proper-descendant-tail-v2.log
+2 local modules to build; missing external imports: []
+1/2 FiveNoFiveCofinalProperDescendantTail
+'FiveDirectCount.cofinal_single_growing_proper_descendant_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+2/2 FiveRepeatedDirectChildPrice
+'FiveSeedForest.direct_child_cofactor_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.repeated_divisible_root_self_paying_child_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+check-five-cofinal-five-index-payment.log
+1 local modules to build; missing external imports: []
+1/1 FiveNoFiveCofinalFiveIndexPayment
+'FiveDirectCount.cofinal_single_growing_five_index_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-five-repeated-selected-root-budget.log
+1 local modules to build; missing external imports: []
+1/1 FiveRepeatedSelectedRootBudget
+'FiveSeedForest.high_subtree_eq_root_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.repeated_block_proper_tail_by_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.five_index_payment_by_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-five-repeated-selected-root-source.log
+2 local modules to build; missing external imports: []
+1/2 FiveRepeatedSelectedRootDyadic
+'FiveSeedForest.repeated_proper_root_scaled_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.five_index_scaled_dyadic_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2/2 FiveRepeatedSelectedRootSource
+'FiveSeedForest.five_index_source_log_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.five_index_root_height_le_source_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+

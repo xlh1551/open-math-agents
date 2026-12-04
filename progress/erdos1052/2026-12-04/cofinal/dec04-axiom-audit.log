@@ -1,0 +1,7 @@
+1 local modules to build; missing external imports: []
+1/1 FiveRepeatedCanonicalTwoDelayedPacking
+'FiveSeedForest.two_delayed_certified_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.canonical_two_delayed_charge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.five_index_exact_fork_two_delayed_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.five_index_two_delayed_height_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+0 local modules to build; missing external imports: []

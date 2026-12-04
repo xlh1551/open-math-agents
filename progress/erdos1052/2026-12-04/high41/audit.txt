@@ -1,0 +1,44 @@
+check-five-high41-closure487.log
+'FiveHigh41Forces487.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-five-high41-closure-remaining.log
+'FiveHigh41Forces631.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveHigh41Forces967.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-high41-suppliers-and-divergence.log
+'FiveNoFive.high41_supplier_of_61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.high41_small_ordinary_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.high41_supplier_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.high41_supplier_lower_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveDirectCount.cofinal_indices_finite_of_stable_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveDirectCount.cofinal_41_infinite_indices_forces_repeat_divergence' depends on axioms: [propext,
+
+check-five-sparse41-split-final-v8.log
+'FiveNoFive.ordinary_cover_of_half_successors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.half_successor_power_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.decode_halfSuccessorRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSparse41.sparseCover823' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSparse41.forced823' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-five-special-criterion-supplier823-v2.log
+'FiveDirectCount.repeatProfile_finite_payments_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveDirectCount.repeatProfile_infinite_ordinary_primes_from_special' depends on axioms: [propext,
+'FiveNoFive.ordinary_cover_of_half_successors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.half_successor_power_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.decode_halfSuccessorRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.sparse41_supplier823' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.sparse41_supplier_of_103' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-five-pair-and-quota.log
+'FiveHigh41Forces1087Or1153.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.weighted_table_bound_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.quota_divisibility_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-five-quota-final-v2.log
+'FiveHigh41ForcesFiveOfSix.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+check-five-quota-suppliers.log
+'FiveNoFive.high41_quota_suppliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.high41_quota_supplier_lower_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveNoFive.high41_quota_shared_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+
