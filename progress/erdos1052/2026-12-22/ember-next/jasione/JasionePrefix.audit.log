@@ -1,0 +1,5 @@
+'FiveSeedForest.jsn_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jsn_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jsn_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jsn_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jsn_child' depends on axioms: [propext, Quot.sound]

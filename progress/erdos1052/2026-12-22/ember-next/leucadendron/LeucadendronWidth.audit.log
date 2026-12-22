@@ -1,0 +1,7 @@
+'FiveSeedForest.lcd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lcd_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lcd_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lcd_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lcd_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lcd_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lcd_width' depends on axioms: [propext, Classical.choice, Quot.sound]

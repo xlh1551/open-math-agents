@@ -1,0 +1,5 @@
+'FiveSeedForest.kmp_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kmp_nine' depends on axioms: [propext]
+'FiveSeedForest.kmp_three' depends on axioms: [propext]
+'FiveSeedForest.kmp_short' depends on axioms: [propext]
+'FiveSeedForest.kmp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
