@@ -1,0 +1,5 @@
+'FiveSeedForest.qja_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qja_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qja_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qja_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qja_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.mnd_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mnd_phase' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.mnd_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mnd_low' depends on axioms: [propext, Classical.choice, Quot.sound]

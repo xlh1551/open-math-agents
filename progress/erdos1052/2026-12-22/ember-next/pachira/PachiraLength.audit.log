@@ -1,0 +1,5 @@
+'FiveSeedForest.pac_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pac_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pac_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pac_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pac_start' depends on axioms: [propext, Classical.choice, Quot.sound]

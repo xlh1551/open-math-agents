@@ -1,0 +1,6 @@
+'FiveSeedForest.oen_three_eight' depends on axioms: [propext]
+'FiveSeedForest.oen_three_twelve' depends on axioms: [propext]
+'FiveSeedForest.oen_seven_eight' depends on axioms: [propext]
+'FiveSeedForest.oen_seven_twelve' depends on axioms: [propext]
+'FiveSeedForest.oen_eight_eight' depends on axioms: [propext]
+'FiveSeedForest.oen_eight_twelve' depends on axioms: [propext]
