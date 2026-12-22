@@ -1,0 +1,2 @@
+'FiveSeedForest.oregano_room' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.oregano_compare' depends on axioms: [propext, Quot.sound]

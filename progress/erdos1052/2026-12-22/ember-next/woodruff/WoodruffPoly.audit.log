@@ -1,0 +1,2 @@
+'FiveSeedForest.woodruff_log' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.woodruff_poly' depends on axioms: [propext, Classical.choice, Quot.sound]

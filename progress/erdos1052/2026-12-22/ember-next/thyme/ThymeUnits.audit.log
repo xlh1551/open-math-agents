@@ -1,0 +1,3 @@
+'FiveSeedForest.thyme_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thyme_left_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thyme_right_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

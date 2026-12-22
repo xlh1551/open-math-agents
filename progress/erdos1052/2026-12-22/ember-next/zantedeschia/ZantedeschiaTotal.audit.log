@@ -1,0 +1,8 @@
+'FiveSeedForest.zt_bank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zt_bank_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zt_accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zt_cmono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zt_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zt_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zt_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zt_support' depends on axioms: [propext, Classical.choice, Quot.sound]

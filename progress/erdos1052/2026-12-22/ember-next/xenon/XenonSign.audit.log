@@ -1,0 +1,2 @@
+'FiveSeedForest.xenon_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xenon_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

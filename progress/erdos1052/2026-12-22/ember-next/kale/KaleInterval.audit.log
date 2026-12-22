@@ -1,0 +1,2 @@
+'FiveSeedForest.kale_bounds' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

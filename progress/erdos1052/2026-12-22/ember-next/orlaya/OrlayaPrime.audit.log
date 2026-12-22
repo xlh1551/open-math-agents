@@ -1,0 +1,2 @@
+'FiveSeedForest.or_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.or_path' depends on axioms: [propext, Classical.choice, Quot.sound]

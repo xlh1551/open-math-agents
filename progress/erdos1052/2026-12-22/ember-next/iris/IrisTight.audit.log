@@ -1,0 +1,4 @@
+'FiveSeedForest.iris_early' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.iris_factor' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.iris_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.iris_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

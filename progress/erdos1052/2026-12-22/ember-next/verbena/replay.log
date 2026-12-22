@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+VerbenaWord verified
+VerbenaAvoid verified
+VerbenaBoth verified
+VerbenaDigits verified
+VerbenaPosition verified
+VerbenaData verified
+13:00:56 VerbenaPair
+13:01:02 VerbenaResult
+8 modules and 9 theorem reports checked
+All reports checked

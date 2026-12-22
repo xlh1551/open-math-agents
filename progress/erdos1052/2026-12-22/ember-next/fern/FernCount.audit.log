@@ -1,0 +1,3 @@
+'FiveSeedForest.fern_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fern_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fern_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]

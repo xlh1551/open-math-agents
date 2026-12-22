@@ -1,0 +1,4 @@
+'FiveSeedForest.edel_rows' does not depend on any axioms
+'FiveSeedForest.edel_total_weight' does not depend on any axioms
+'FiveSeedForest.edel_check' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.edel_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

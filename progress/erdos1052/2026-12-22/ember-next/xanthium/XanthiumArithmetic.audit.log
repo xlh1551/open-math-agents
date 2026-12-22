@@ -1,0 +1,2 @@
+'FiveSeedForest.xanthium_rearrange' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xanthium_below' depends on axioms: [propext, Classical.choice, Quot.sound]

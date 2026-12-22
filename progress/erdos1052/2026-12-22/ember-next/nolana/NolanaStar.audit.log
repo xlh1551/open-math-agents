@@ -1,0 +1,5 @@
+'FiveSeedForest.nolana_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nolana_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nolana_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nolana_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nolana_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.yucca_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yucca_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yucca_long' depends on axioms: [propext, Classical.choice, Quot.sound]

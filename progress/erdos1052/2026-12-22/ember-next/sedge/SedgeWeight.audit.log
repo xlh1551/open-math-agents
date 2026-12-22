@@ -1,0 +1,2 @@
+'FiveSeedForest.sedge_weight' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sedge_slack' depends on axioms: [propext, Quot.sound]

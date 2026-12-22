@@ -1,0 +1,4 @@
+'FiveSeedForest.magnolia_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_one' depends on axioms: [propext, Classical.choice, Quot.sound]

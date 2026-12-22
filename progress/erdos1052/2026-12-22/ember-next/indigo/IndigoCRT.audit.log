@@ -1,0 +1,2 @@
+'FiveSeedForest.indigo_cycle' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.indigo_crt' depends on axioms: [propext, Classical.choice, Quot.sound]

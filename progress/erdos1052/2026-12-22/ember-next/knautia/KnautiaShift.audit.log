@@ -1,0 +1,2 @@
+'FiveSeedForest.kna_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kna_data' depends on axioms: [propext, Quot.sound]

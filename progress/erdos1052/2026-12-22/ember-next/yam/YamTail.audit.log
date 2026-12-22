@@ -1,0 +1,2 @@
+'FiveSeedForest.yam_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yam_divide' depends on axioms: [propext, Quot.sound]

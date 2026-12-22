@@ -1,0 +1,3 @@
+'FiveSeedForest.imp_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.imp_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.imp_negative' depends on axioms: [propext, Classical.choice, Quot.sound]

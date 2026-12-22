@@ -1,0 +1,2 @@
+'FiveSeedForest.ivy_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_forest' depends on axioms: [propext, Classical.choice, Quot.sound]

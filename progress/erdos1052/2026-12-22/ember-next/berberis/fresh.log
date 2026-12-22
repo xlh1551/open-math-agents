@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+09:10:25 BerberisOrder
+09:10:30 BerberisSeries
+09:10:35 BerberisMoment
+09:10:41 BerberisGaps
+09:10:45 BerberisBound
+09:10:49 BerberisRelative
+09:10:54 BerberisZero
+09:10:59 BerberisScale
+09:11:04 BerberisMoving
+09:11:10 BerberisResult
+09:11:15 BerberisOvershoot
+11 modules and 26 theorem reports checked
+All reports checked

@@ -1,0 +1,4 @@
+'FiveSeedForest.edel_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_strip' depends on axioms: [propext, Quot.sound]

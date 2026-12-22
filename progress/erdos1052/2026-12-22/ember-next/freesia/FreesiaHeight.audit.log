@@ -1,0 +1,3 @@
+'FiveSeedForest.freesia_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.freesia_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.freesia_euler' depends on axioms: [propext, Classical.choice, Quot.sound]

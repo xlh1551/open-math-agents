@@ -1,0 +1,2 @@
+'FiveSeedForest.celandine_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.celandine_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]

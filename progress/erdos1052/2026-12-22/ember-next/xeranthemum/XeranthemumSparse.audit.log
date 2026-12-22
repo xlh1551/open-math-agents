@@ -1,0 +1,3 @@
+'FiveSeedForest.xer_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xer_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xer_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]

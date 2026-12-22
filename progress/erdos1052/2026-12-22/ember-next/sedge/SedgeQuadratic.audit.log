@@ -1,0 +1,2 @@
+'FiveSeedForest.sedge_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sedge_constant' depends on axioms: [propext, Quot.sound]

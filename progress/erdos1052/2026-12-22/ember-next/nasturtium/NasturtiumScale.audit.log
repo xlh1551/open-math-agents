@@ -1,0 +1,3 @@
+'FiveSeedForest.nast_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nast_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nast_fit' depends on axioms: [propext, Classical.choice, Quot.sound]

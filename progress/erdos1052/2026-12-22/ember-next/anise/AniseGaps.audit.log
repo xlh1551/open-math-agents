@@ -1,0 +1,3 @@
+'FiveSeedForest.anise_omit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]

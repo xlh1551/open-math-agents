@@ -1,0 +1,15 @@
+OreganoBox
+OreganoRadius
+OreganoLinear
+OreganoCost
+OreganoRecurrence
+OreganoLift
+OreganoApply
+OreganoSlack
+OreganoSmall
+OreganoCompare
+OreganoNumeric
+OreganoDivisor
+OreganoScale
+OreganoTransfer
+OreganoData

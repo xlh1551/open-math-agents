@@ -1,0 +1,4 @@
+'FiveSeedForest.pl_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pl_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pl_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pl_three' depends on axioms: [propext, Classical.choice, Quot.sound]

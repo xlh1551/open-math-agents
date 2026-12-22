@@ -1,0 +1,2 @@
+'FiveSeedForest.uvularia_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uvularia_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

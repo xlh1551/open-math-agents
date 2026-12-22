@@ -1,0 +1,2 @@
+'FiveSeedForest.euphorbia_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euphorbia_odd_run' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.elder_cpow' depends on axioms: [propext]
+'FiveSeedForest.elder_plus' depends on axioms: [propext, Classical.choice, Quot.sound]

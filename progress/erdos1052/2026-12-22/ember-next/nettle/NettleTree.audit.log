@@ -1,0 +1,5 @@
+'FiveSeedForest.nettle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_split' depends on axioms: [propext, Classical.choice, Quot.sound]

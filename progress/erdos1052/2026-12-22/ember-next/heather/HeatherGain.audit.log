@@ -1,0 +1,2 @@
+'FiveSeedForest.heather_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.heather_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

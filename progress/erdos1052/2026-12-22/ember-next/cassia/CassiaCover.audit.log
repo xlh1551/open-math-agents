@@ -1,0 +1,3 @@
+'FiveSeedForest.cassia_index' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cassia_cover' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cassia_table' depends on axioms: [propext, Quot.sound]

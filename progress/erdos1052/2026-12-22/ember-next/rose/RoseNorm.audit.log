@@ -1,0 +1,4 @@
+'FiveSeedForest.rose_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rose_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rose_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rose_end' depends on axioms: [propext, Classical.choice, Quot.sound]

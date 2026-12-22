@@ -1,0 +1,2 @@
+'FiveSeedForest.ginger_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ginger_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

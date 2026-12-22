@@ -1,0 +1,3 @@
+'FiveSeedForest.ixora_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixora_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixora_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.anise_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_density' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.wisteria_scale' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.wisteria_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

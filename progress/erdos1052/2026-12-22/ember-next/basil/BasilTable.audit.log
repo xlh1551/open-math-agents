@@ -1,0 +1,2 @@
+'FiveSeedForest.basil_rows' depends on axioms: [propext]
+'FiveSeedForest.basil_check' depends on axioms: [propext, Quot.sound]

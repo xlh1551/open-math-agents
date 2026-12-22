@@ -1,0 +1,3 @@
+'FiveSeedForest.aspen_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aspen_binomial' depends on axioms: [propext]
+'FiveSeedForest.aspen_rise' depends on axioms: [propext, Classical.choice, Quot.sound]

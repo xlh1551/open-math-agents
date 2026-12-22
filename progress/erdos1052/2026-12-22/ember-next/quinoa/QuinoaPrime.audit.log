@@ -1,0 +1,2 @@
+'FiveSeedForest.quinoa_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quinoa_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

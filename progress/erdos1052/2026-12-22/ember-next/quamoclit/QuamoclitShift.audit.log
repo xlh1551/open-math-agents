@@ -1,0 +1,2 @@
+'FiveSeedForest.qm_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qm_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

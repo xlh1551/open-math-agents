@@ -1,0 +1,4 @@
+'FiveSeedForest.peony_order' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.peony_quadratic' depends on axioms: [propext]
+'FiveSeedForest.peony_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.peony_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

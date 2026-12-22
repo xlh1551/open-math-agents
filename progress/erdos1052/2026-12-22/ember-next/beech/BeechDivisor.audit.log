@@ -1,0 +1,4 @@
+'FiveSeedForest.beech_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_forest' depends on axioms: [propext, Classical.choice, Quot.sound]

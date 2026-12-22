@@ -1,0 +1,3 @@
+'FiveSeedForest.zinnia_secondary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_primary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_equal' depends on axioms: [propext, Classical.choice, Quot.sound]

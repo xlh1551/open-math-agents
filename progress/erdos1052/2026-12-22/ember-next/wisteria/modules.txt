@@ -1,0 +1,8 @@
+WisteriaMajor
+WisteriaCoefficient
+WisteriaScale
+WisteriaShrink
+WisteriaFixed
+WisteriaMaximum
+WisteriaQuadratic
+WisteriaUniform

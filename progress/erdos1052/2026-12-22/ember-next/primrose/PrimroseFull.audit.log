@@ -1,0 +1,3 @@
+'FiveSeedForest.primrose_order' depends on axioms: [propext]
+'FiveSeedForest.primrose_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.primrose_full' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.zizia_table' does not depend on any axioms
+'FiveSeedForest.zizia_pair' depends on axioms: [propext, Quot.sound]

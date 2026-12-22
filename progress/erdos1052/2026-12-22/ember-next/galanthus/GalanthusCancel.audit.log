@@ -1,0 +1,7 @@
+'FiveSeedForest.gal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_unscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_odd_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_scale' depends on axioms: [propext]
+'FiveSeedForest.gal_scale_unit' depends on axioms: [propext]

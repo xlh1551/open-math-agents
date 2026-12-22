@@ -1,0 +1,2 @@
+'FiveSeedForest.ostara_four' depends on axioms: [propext]
+'FiveSeedForest.ostara_distance' depends on axioms: [propext, Classical.choice, Quot.sound]

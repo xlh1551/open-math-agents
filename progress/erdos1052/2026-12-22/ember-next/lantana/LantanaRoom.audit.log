@@ -1,0 +1,3 @@
+'FiveSeedForest.lantana_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.lantana_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lantana_size' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.sorrel_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sorrel_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sorrel_squares' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FiveSeedForest.linden_scale' depends on axioms: [propext]
+'FiveSeedForest.linden_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.linden_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.linden_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.linden_read' depends on axioms: [propext, Classical.choice, Quot.sound]

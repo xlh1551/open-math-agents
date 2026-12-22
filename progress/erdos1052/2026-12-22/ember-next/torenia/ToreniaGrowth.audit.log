@@ -1,0 +1,6 @@
+'FiveSeedForest.tr_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tr_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tr_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tr_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tr_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tr_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

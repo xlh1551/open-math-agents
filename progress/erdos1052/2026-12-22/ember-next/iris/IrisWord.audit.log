@@ -1,0 +1,3 @@
+'FiveSeedForest.iris_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.iris_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.iris_mod_four' depends on axioms: [propext]

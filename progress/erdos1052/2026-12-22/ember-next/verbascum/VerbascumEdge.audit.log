@@ -1,0 +1,2 @@
+'FiveSeedForest.vb_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vb_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

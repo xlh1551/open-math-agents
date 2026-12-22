@@ -1,0 +1,4 @@
+'FiveSeedForest.zephyr_delta_local' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zephyr_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zephyr_delta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zephyr_mark_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

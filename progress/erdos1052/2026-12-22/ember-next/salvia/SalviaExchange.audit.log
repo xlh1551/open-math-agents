@@ -1,0 +1,2 @@
+'FiveSeedForest.salvia_exchange' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.salvia_move' depends on axioms: [propext, Quot.sound]

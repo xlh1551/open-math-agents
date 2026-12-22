@@ -1,0 +1,4 @@
+'FiveSeedForest.ulmus_next' does not depend on any axioms
+'FiveSeedForest.ulmus_linear' depends on axioms: [propext]
+'FiveSeedForest.ulmus_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulmus_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

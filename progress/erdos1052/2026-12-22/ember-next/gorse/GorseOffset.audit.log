@@ -1,0 +1,2 @@
+'FiveSeedForest.gorse_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gorse_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]

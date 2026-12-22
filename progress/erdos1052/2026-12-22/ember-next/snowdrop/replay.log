@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+SnowdropRate verified
+SnowdropShape verified
+SnowdropWindows verified
+SnowdropRatio verified
+SnowdropRecord verified
+SnowdropBound verified
+SnowdropSigned verified
+SnowdropOffset verified
+SnowdropWidth verified
+11:53:19 SnowdropThreshold
+11:53:25 SnowdropPrime
+11:53:30 SnowdropHeight
+12 modules and 17 theorem reports checked
+All reports checked

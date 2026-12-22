@@ -1,0 +1,3 @@
+'FiveSeedForest.umber_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.umber_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.umber_mem_all' depends on axioms: [propext, Classical.choice, Quot.sound]

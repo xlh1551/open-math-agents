@@ -1,0 +1,2 @@
+'FiveSeedForest.tansy_upper_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tansy_upper_small' depends on axioms: [propext, Classical.choice, Quot.sound]

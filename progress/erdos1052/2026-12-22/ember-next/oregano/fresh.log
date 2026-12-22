@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+07:36:51 OreganoBox
+07:36:57 OreganoRadius
+07:37:01 OreganoLinear
+07:37:05 OreganoCost
+07:37:09 OreganoRecurrence
+07:37:13 OreganoLift
+07:37:16 OreganoApply
+07:37:20 OreganoSlack
+07:37:25 OreganoSmall
+07:37:33 OreganoCompare
+07:37:37 OreganoNumeric
+07:37:41 OreganoDivisor
+07:37:46 OreganoScale
+07:37:50 OreganoTransfer
+07:37:56 OreganoData
+15 modules and 32 theorem reports checked
+All reports checked

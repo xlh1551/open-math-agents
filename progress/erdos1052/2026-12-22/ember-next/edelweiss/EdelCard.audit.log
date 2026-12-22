@@ -1,0 +1,4 @@
+'FiveSeedForest.edel_ratio' depends on axioms: [propext]
+'FiveSeedForest.edel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_card_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_card_wide' depends on axioms: [propext, Classical.choice, Quot.sound]

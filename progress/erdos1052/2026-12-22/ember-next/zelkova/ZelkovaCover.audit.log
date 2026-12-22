@@ -1,0 +1,2 @@
+'FiveSeedForest.zelk_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zelk_codes' depends on axioms: [propext, Classical.choice, Quot.sound]

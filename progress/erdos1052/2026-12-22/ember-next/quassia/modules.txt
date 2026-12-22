@@ -1,0 +1,3 @@
+QuassiaScale
+QuassiaWindow
+QuassiaResidue

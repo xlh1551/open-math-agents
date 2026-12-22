@@ -1,0 +1,2 @@
+'FiveSeedForest.elder_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elder_large' depends on axioms: [propext, Classical.choice, Quot.sound]

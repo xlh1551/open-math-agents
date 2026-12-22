@@ -1,0 +1,3 @@
+'FiveSeedForest.vervain_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.vervain_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vervain_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

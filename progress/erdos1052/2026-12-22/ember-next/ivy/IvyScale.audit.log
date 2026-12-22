@@ -1,0 +1,7 @@
+'FiveSeedForest.ivy_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_room' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ivy_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_return' depends on axioms: [propext, Classical.choice, Quot.sound]

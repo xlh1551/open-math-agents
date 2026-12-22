@@ -1,0 +1,4 @@
+'FiveSeedForest.quill_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_strip' depends on axioms: [propext, Quot.sound]

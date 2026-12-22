@@ -1,0 +1,3 @@
+'FiveSeedForest.kalmia_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kalmia_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kalmia_partner' depends on axioms: [propext, Classical.choice, Quot.sound]

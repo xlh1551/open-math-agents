@@ -1,0 +1,4 @@
+'FiveSeedForest.edel_half' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.edel_res' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_pad' depends on axioms: [propext]

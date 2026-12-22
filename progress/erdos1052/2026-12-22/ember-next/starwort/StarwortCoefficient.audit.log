@@ -1,0 +1,2 @@
+'FiveSeedForest.starwort_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.starwort_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

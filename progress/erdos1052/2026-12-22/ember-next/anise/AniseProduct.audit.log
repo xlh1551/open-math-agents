@@ -1,0 +1,2 @@
+'FiveSeedForest.anise_pairs_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_pairs_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

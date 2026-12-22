@@ -1,0 +1,3 @@
+'FiveSeedForest.larkspur_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.larkspur_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.larkspur_qpower' depends on axioms: [propext, Classical.choice, Quot.sound]

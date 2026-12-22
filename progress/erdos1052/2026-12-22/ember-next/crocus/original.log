@@ -1,0 +1,19 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+09:26:19 CrocusIdentity
+09:26:32 CrocusSize
+09:26:45 CrocusNonzero
+09:26:56 CrocusCancel
+09:27:10 CrocusCut
+09:27:24 CrocusBound
+09:27:35 CrocusBase
+09:27:45 CrocusNormalize
+09:27:57 CrocusEstimate
+09:28:08 CrocusStrip
+09:28:19 CrocusSigned
+09:28:34 CrocusSide
+09:28:50 CrocusFailure
+09:29:08 CrocusPeriod
+09:29:21 CrocusRemainder
+09:29:33 CrocusResult
+16 modules and 37 theorem reports checked
+All reports checked

@@ -1,0 +1,3 @@
+'FiveSeedForest.oxal_low' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.oxal_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.oxal_cut' depends on axioms: [propext]

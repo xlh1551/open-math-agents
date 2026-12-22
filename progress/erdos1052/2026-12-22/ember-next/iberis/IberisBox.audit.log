@@ -1,0 +1,2 @@
+'FiveSeedForest.ib_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ib_encode' depends on axioms: [propext, Classical.choice, Quot.sound]

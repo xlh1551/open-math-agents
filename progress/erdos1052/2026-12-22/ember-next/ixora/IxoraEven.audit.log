@@ -1,0 +1,2 @@
+'FiveSeedForest.ixora_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixora_deep' depends on axioms: [propext, Classical.choice, Quot.sound]

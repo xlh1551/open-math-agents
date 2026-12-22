@@ -1,0 +1,3 @@
+'FiveSeedForest.kale_cut' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_sign_of_abs' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

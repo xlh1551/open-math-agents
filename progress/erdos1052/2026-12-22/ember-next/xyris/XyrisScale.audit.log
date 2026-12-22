@@ -1,0 +1,4 @@
+'FiveSeedForest.xyris_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xyris_scale' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xyris_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xyris_size' depends on axioms: [propext, Classical.choice, Quot.sound]

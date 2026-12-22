@@ -1,0 +1,2 @@
+'FiveSeedForest.ostara_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ostara_head' depends on axioms: [propext, Classical.choice, Quot.sound]

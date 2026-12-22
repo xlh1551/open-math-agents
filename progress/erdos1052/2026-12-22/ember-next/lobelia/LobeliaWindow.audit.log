@@ -1,0 +1,3 @@
+'FiveSeedForest.lb_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lb_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lb_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

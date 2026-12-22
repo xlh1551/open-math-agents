@@ -1,0 +1,25 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+KaleWord verified
+10:55:57 KaleNorth
+10:56:04 KaleEast
+10:56:14 KaleSouth
+10:56:21 KaleWest
+10:56:34 KaleTable
+10:56:40 KaleScale
+10:56:45 KaleInterval
+10:56:50 KaleQuotient
+10:56:55 KaleEstimates
+10:57:01 KalePolynomial
+10:57:05 KaleSecond
+10:57:11 KaleErrors
+10:57:15 KaleLift
+10:57:20 KaleRemainder
+10:57:25 KalePrecision
+10:57:30 KaleJoin
+10:57:35 KaleCut
+10:57:41 KaleInverse
+10:57:45 KaleRecord
+10:57:51 KaleRatio
+10:57:57 KalePrime
+22 modules and 58 theorem reports checked
+All reports checked

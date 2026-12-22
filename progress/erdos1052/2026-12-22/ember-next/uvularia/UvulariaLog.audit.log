@@ -1,0 +1,3 @@
+'FiveSeedForest.uvularia_linear' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.uvularia_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uvularia_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]

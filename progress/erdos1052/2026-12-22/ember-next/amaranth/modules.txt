@@ -1,0 +1,8 @@
+AmaranthGrowth
+AmaranthDivisors
+AmaranthMaximum
+AmaranthFactors
+AmaranthDyadic
+AmaranthProgression
+AmaranthWidth
+AmaranthGap

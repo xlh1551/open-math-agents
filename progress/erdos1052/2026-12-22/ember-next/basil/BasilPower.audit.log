@@ -1,0 +1,5 @@
+'FiveSeedForest.basil_steps' depends on axioms: [propext]
+'FiveSeedForest.basil_chunks' depends on axioms: [propext]
+'FiveSeedForest.basil_iter' depends on axioms: [propext]
+'FiveSeedForest.basil_small' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.basil_iter_lt' depends on axioms: [propext, Quot.sound]

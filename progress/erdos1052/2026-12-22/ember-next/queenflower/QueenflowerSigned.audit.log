@@ -1,0 +1,2 @@
+'FiveSeedForest.queenflower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.queenflower_signed' depends on axioms: [propext, Classical.choice, Quot.sound]

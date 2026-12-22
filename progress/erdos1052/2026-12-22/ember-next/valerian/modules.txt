@@ -1,0 +1,8 @@
+ValerianCollect
+ValerianShape
+ValerianQuadratic
+ValerianUniform
+ValerianRange
+ValerianPrime
+ValerianBelow
+ValerianEndpoint

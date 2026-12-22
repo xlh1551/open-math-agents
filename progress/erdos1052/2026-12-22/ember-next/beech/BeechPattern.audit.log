@@ -1,0 +1,4 @@
+'FiveSeedForest.beech_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

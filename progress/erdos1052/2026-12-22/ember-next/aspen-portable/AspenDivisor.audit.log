@@ -1,0 +1,3 @@
+'FiveSeedForest.aspen_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aspen_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aspen_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

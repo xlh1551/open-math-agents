@@ -1,0 +1,2 @@
+'FiveSeedForest.oregano_small' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.oregano_scaled' depends on axioms: [propext, Quot.sound]

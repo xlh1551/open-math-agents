@@ -1,0 +1,3 @@
+'FiveSeedForest.acacia_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_descent' depends on axioms: [propext, Classical.choice, Quot.sound]

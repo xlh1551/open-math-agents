@@ -1,0 +1,4 @@
+'FiveSeedForest.quill_six_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_wide_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

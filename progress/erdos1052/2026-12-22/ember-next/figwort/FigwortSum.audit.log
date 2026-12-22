@@ -1,0 +1,2 @@
+'FiveSeedForest.fg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fg_mod' depends on axioms: [propext, Classical.choice, Quot.sound]

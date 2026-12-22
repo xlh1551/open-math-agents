@@ -1,0 +1,8 @@
+GladiolusPhase
+GladiolusPosition
+GladiolusLength
+GladiolusIdentity
+GladiolusNegative
+GladiolusSmall
+GladiolusOrders
+GladiolusBound

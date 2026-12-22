@@ -1,0 +1,3 @@
+'FiveSeedForest.snowdrop_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.snowdrop_short' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.snowdrop_long' depends on axioms: [propext, Quot.sound]

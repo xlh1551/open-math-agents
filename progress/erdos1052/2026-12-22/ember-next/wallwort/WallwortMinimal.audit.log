@@ -1,0 +1,2 @@
+'FiveSeedForest.ww_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ww_middle' depends on axioms: [propext, Classical.choice, Quot.sound]

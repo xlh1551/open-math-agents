@@ -1,0 +1,4 @@
+'FiveSeedForest.laurel_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

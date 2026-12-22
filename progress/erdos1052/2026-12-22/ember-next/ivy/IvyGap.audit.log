@@ -1,0 +1,4 @@
+'FiveSeedForest.ivy_small_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]

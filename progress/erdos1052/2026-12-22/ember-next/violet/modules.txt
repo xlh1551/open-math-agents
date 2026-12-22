@@ -1,0 +1,7 @@
+VioletWords
+VioletCount
+VioletBand
+VioletPhase
+VioletPath
+VioletScale
+VioletForest

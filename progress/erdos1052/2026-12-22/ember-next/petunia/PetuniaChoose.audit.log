@@ -1,0 +1,3 @@
+'FiveSeedForest.pet_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pet_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pet_choose' depends on axioms: [propext, Classical.choice, Quot.sound]

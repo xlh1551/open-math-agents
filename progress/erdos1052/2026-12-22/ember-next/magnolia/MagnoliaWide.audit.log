@@ -1,0 +1,4 @@
+'FiveSeedForest.magnolia_wide_error' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.magnolia_wide_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_wide_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_wide_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]

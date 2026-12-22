@@ -1,0 +1,8 @@
+'FiveSeedForest.factor_shape_of_large_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_quill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_near_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

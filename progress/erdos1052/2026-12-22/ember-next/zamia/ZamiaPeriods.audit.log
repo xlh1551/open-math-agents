@@ -1,0 +1,2 @@
+'FiveSeedForest.zamia_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

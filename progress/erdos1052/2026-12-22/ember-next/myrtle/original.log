@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+02:32:34 MyrtlePeriod
+02:32:48 MyrtlePair
+02:32:57 MyrtleCombine
+02:33:04 MyrtleProduct
+02:33:13 MyrtleBounds
+02:33:24 MyrtleLift
+02:33:30 MyrtleEven
+02:33:37 MyrtleSize
+02:33:45 MyrtleExclude
+02:33:52 MyrtleData
+02:33:59 MyrtleRange
+11 modules and 19 theorem reports checked
+All reports checked

@@ -1,0 +1,2 @@
+'FiveSeedForest.xylosma_table' depends on axioms: [propext]
+'FiveSeedForest.xylosma_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

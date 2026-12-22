@@ -1,0 +1,2 @@
+'FiveSeedForest.nerine_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nerine_power' depends on axioms: [propext, Classical.choice, Quot.sound]

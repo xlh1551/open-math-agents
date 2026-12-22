@@ -1,0 +1,2 @@
+'FiveSeedForest.xyris_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xyris_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

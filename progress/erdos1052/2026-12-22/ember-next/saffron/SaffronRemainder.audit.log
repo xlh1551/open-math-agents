@@ -1,0 +1,2 @@
+'FiveSeedForest.saffron_digit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.saffron_block' depends on axioms: [propext, Classical.choice, Quot.sound]

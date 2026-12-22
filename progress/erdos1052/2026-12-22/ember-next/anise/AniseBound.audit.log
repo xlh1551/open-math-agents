@@ -1,0 +1,3 @@
+'FiveSeedForest.anise_mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_per_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

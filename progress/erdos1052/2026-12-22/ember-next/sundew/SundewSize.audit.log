@@ -1,0 +1,2 @@
+'FiveSeedForest.sundew_size' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sundew_radius' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,12 @@
+IxoraCheck
+IxoraWord
+IxoraSplit
+IxoraLow
+IxoraLift
+IxoraHigh
+IxoraWidth
+IxoraEven
+IxoraIndex
+IxoraExclude
+IxoraGain
+IxoraOffset

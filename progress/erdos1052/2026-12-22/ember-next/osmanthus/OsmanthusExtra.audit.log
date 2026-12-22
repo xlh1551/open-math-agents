@@ -1,0 +1,3 @@
+'FiveSeedForest.osmanthus_extra' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.osmanthus_no' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.osmanthus_power' depends on axioms: [propext, Classical.choice, Quot.sound]

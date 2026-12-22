@@ -1,0 +1,4 @@
+'FiveSeedForest.ka_recover' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ka_test' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ka_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ka_right' depends on axioms: [propext, Classical.choice, Quot.sound]

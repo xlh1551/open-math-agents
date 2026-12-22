@@ -1,0 +1,3 @@
+'FiveSeedForest.anise_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]

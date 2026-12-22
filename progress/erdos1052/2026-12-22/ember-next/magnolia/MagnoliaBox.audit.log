@@ -1,0 +1,5 @@
+'FiveSeedForest.magnolia_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_count' depends on axioms: [propext, Classical.choice, Quot.sound]

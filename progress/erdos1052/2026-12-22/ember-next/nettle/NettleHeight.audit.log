@@ -1,0 +1,5 @@
+'FiveSeedForest.nettle_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_log_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_log_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_multiple_height' depends on axioms: [propext, Classical.choice, Quot.sound]

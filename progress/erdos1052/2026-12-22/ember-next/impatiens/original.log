@@ -1,0 +1,17 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+15:34:07 ImpatiensLower
+15:34:20 ImpatiensUpper
+15:34:33 ImpatiensGap
+15:34:48 ImpatiensEight
+15:35:00 ImpatiensCandidates
+15:35:16 ImpatiensShift
+15:35:31 ImpatiensCycle
+15:35:42 ImpatiensCrt
+15:35:55 ImpatiensJump
+15:36:06 ImpatiensEstimate
+15:36:19 ImpatiensTop
+15:36:30 ImpatiensTransfer
+15:36:44 ImpatiensTable
+15:36:56 ImpatiensHeight
+14 modules and 27 theorem reports checked
+All reports checked

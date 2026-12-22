@@ -1,0 +1,2 @@
+'FiveSeedForest.nast_read' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.nast_split' depends on axioms: [propext, Quot.sound]

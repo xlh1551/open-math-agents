@@ -1,0 +1,4 @@
+'FiveSeedForest.quill_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_widest' depends on axioms: [propext, Classical.choice, Quot.sound]

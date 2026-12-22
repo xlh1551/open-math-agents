@@ -1,0 +1,2 @@
+'FiveSeedForest.or_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.or_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

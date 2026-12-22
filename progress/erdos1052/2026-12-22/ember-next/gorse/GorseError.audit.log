@@ -1,0 +1,2 @@
+'FiveSeedForest.gorse_error' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.gorse_close' depends on axioms: [propext, Classical.choice, Quot.sound]

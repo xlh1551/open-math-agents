@@ -1,0 +1,4 @@
+'FiveSeedForest.ng_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ng_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ng_auto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ng_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

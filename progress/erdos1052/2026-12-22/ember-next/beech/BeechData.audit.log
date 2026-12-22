@@ -1,0 +1,4 @@
+'FiveSeedForest.beech_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_data' depends on axioms: [propext, Classical.choice, Quot.sound]

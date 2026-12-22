@@ -1,0 +1,2 @@
+'FiveSeedForest.imp_dyad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.imp_low_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ZiziaTable verified
+ZiziaCarry verified
+ZiziaObstructions verified
+ZiziaRows verified
+ZiziaFirstSum verified
+ZiziaFirstCut verified
+17:52:10 ZiziaLastSum
+17:52:23 ZiziaLastCut
+8 modules and 12 theorem reports checked
+All reports checked

@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+NasturtiumSeries verified
+NasturtiumLift verified
+NasturtiumRead verified
+NasturtiumDigits verified
+NasturtiumResidues verified
+NasturtiumPrefix verified
+NasturtiumScale verified
+NasturtiumOrder verified
+NasturtiumSolution verified
+16:12:48 NasturtiumResult
+10 modules and 21 theorem reports checked
+All reports checked

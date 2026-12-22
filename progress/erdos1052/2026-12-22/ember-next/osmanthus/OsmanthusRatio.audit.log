@@ -1,0 +1,3 @@
+'FiveSeedForest.osmanthus_ratio' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.osmanthus_scale' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.osmanthus_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

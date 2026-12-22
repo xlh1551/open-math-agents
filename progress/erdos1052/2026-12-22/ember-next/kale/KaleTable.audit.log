@@ -1,0 +1,4 @@
+'FiveSeedForest.kale_table' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_scan' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_hit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_forbid' depends on axioms: [propext, Quot.sound]

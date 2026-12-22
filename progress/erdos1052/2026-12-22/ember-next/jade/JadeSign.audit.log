@@ -1,0 +1,3 @@
+'FiveSeedForest.jade_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jade_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jade_partner' depends on axioms: [propext, Classical.choice, Quot.sound]

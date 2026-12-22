@@ -1,0 +1,2 @@
+'FiveSeedForest.ng_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ng_small' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.zinnia_odd' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zinnia_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

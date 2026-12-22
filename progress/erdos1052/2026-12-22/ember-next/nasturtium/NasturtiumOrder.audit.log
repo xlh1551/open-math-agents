@@ -1,0 +1,2 @@
+'FiveSeedForest.nast_neg' depends on axioms: [propext]
+'FiveSeedForest.nast_order' depends on axioms: [propext, Classical.choice, Quot.sound]

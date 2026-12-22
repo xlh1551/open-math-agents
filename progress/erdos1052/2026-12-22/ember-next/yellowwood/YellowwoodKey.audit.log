@@ -1,0 +1,3 @@
+'FiveSeedForest.yellow_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_params' depends on axioms: [propext, Classical.choice, Quot.sound]

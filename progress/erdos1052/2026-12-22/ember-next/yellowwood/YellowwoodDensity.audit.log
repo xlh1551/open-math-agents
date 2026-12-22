@@ -1,0 +1,2 @@
+'FiveSeedForest.yellow_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

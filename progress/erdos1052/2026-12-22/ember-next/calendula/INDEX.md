@@ -1,0 +1,333 @@
+# Erdős 1052 | Height estimates on 22 December 2026
+
+## What is proved
+
+For a putative unitary perfect number n in the restricted five-prime case, suppose d > 1 divides 2ᵉ+1, is coprime to 3 and has an associated forest with zero odd cost. The [exact assumptions](../camellia/README.md) are `FiveNoFive.Data n S` and `CamelliaFree n S d`. Set
+
+- e = v₂(n), the exponent of 2 in n,
+- s = ⌊log₂ e⌋ and j = ⌊log₂ d⌋+1,
+- h = the least odd integer at least j−⌊log₂(2ʲ−d)⌋.
+
+The central goal **4h+s ≤ e+15** remains open in general. The new results apply to every width j except where a width restriction is explicit. They do not prove the original cost bound or solve Erdős 1052.
+
+| Cases | Lean-checked conclusion | Proof guide |
+|---|---|---|
+| All exponents, all widths | Failures have at most four prime factors counted with multiplicity. The limit drops to two for e ≤ 2j+25s. The small cases use the original classification. | [Parsley](../parsley/README.md) |
+| Any failure, with g = e+4−4h and N path nodes | For t = j−h+2−N, **e < gt²** and t ≡ 1 modulo 4. | [Wintergreen](../wintergreen/README.md) |
+| Low j−h bits of d, d−1 or 2ʲ−d | For every period p from 1 through s, the bits must differ at least ten times from their shifts by p. Even a partition into ten pieces with independently chosen periods in this range is impossible at a failure. | [Xeranthemum](../xeranthemum/README.md) |
+| Any e with 0 < u = e−2j ≤ s, for any signed R ≡ 2^⌊e/2⌋ modulo e | A failure requires **2ᵘ < 648R²** and **2^(u+g) < 2²³R⁴**, where g = e+4−4h. | [Bellflower](../bellflower/README.md) |
+| Prime e in any N-term progression of positive step, with 3(e−2j−s) ≤ 5⌊log₂ N⌋+6 | The number P of positions admitting a failure satisfies **P⁸⁶⁴ ≤ C N⁸⁴⁷** with an absolute constant C. | [Amaranth](../amaranth/README.md) |
+| Prime e in any interval of length N with e ≤ 2j+s+2⌊log₂ N⌋ | The number P of positions admitting a failure satisfies **P¹⁶² ≤ 2⁹⁷⁰⁰N¹⁵⁵**. The starting point is arbitrary. | [Yellowwood](../yellowwood/README.md) |
+| Any interval of length N | For t = ⌊log₂ N⌋ the number P of distinct exponents admitting a failure satisfies tP ≤ 14N. | [Zamia](../zamia/README.md) |
+| e < 524,599 | The central goal holds. For e < 2²¹ any failure has e modulo 240 in {7, 151, 163, 199, 211}. | [Jasmine](../jasmine/README.md) |
+| e < 2³⁹ and e ≤ 2j+28 | The central goal holds, including every e < 2j in this range. | [Dill](../dill/README.md) |
+| For u = e−2j ≥ 0 and g = e+4−4h, suppose d ≡ ±A modulo 2ʷ, 0 < A ≤ 2ᵖ, u < 2w ≤ 2u and 4p+g ≤ u | Any failure requires **A > 4,157,528,342,528**, u ≥ 181, 17w+3 ≤ 10u, g ≥ 7 and j ≡ 1 modulo 4. | [Wallflower](../wallflower/README.md), [Tulip](../tulip/README.md), [Ursinia](../ursinia/README.md) |
+| e < 2j | Any failure satisfies 4h+2j ≤ 2e. If e ≡ 1 modulo 4, the left side is at most 2e−10. | [Endive](../endive/README.md) |
+| e < 2j, e a prime square, e < 2⁸⁵ | The central goal holds. | [Fennel](../fennel/README.md) |
+| Prime e with Ae ≡ c modulo 2ˢ, A positive odd, A ≤ 2ᴸ, −2ᴸ ≤ c ≤ 2ᴸ | A failure needs **18⌊log₂ s⌋ ≤ 589+5(e−2j−s+L)**. The earlier polynomial estimate remains useful for smaller s. | [Snowdrop](../snowdrop/README.md), [Ranunculus](../ranunculus/README.md) |
+| Prime e = 2ᵃ+c, a ≥ 2, −2ᴸ ≤ c ≤ 2ᴸ, L < a | For g = e+4−4h a failure needs **2a+⌊log₂ a⌋ ≤ e−2j+g+2L+⌊log₂(2g+3)⌋+67**. | [Sundew](../sundew/README.md) |
+| Prime e within 15 of 2ᵃ, a ≥ 57 | A failure needs e−2j ≥ s+46. The Mersenne case needs e−2j ≥ s+57. | [Hyssop](../hyssop/README.md), [Indigo](../indigo/README.md) |
+| e = 80Pᵧ+1 for y ≥ 9, with Pᵧ the product of primes through y | 4h+2s ≤ e+7. A separate 512-bit prime E satisfies 4h+2s+7 ≤ E at e = E. | [Lotus](../lotus/README.md) |
+| Arbitrarily long runs of consecutive e above any prescribed bound | 4h+3s+4 ≤ e throughout each constructed run. | [Meadowsweet](../meadowsweet/README.md) |
+| Each odd residue modulo 16 | Infinitely many e = X²+X+1 in that residue satisfy 4h+s ≤ e+1. Every prime factor can be required to exceed a given threshold and be 1 modulo 6. | [Narcissus](../narcissus/README.md) |
+
+The infinite families are families of exponents. Existence of a witness n at one of these exponents is a separate question. The first exponent left by the all-width finite analysis is e = 524,599 with h = 131,149. This is a necessary candidate only.
+
+## How many prime factors can a failure have?
+
+[Oregano](../oregano/README.md) and [Parsley](../parsley/README.md) prove that for **every divisor p > 1 of e** and a = max(225,p), the inequality e < 9a⁴(e+4−4h) holds. At a failure this implies e < 9a⁴(s−12).
+
+- Every failure has **at most four prime factors**, including multiplicity.
+- When e ≤ 2j+25s, any failure has **at most two**. In the composite case e = pr, with p ≤ r both prime, p ≥ 1777 and r ≥ 1987.
+
+The portable proof gives the two counts starting at 2⁴⁰ and 2³³ respectively. [IndexBounds](../parsley/IndexBounds.lean) uses the original small-index classification to cover the smaller exponents. The archive contains this separate source and its audit. Replaying the classification step requires the original project dependencies.
+
+## Prime exponents near multiples of powers of two
+
+**[Xanthium](../xanthium/README.md) allows exponentially growing multipliers.** For every fixed B and b, there exist constants D and C such that a failure at prime e with e ≤ 2j+s+b and |e−A·2ᵃ| ≤ B requires
+
+    a ≤ D⌊log₂ A⌋ + C    for every positive multiplier A satisfying the distance bound.
+
+In particular, there is an H ≥ 1 such that once a is sufficiently large, the height estimate holds for e ≤ 2j+s+b at all these prime exponents with 1 ≤ A ≤ 2^⌊a/H⌋. This includes 1 ≤ A ≤ aᵗ for any fixed t once a is large enough. The argument gives existence of constants. The thresholds can be extremely large.
+
+[Valerian](../valerian/README.md) proves that **for any fixed B and b**, once a is sufficiently large, every failure with prime e, 1 ≤ A ≤ B and |e−A·2ᵃ| ≤ B satisfies 2j+s+b ≤ e. This is the earlier bounded-multiplier version.
+
+### Explicit estimates near powers of two
+
+For prime e write u = e−2j. If a ≥ 56 and |e−2ᵃ| ≤ 15, then [Rue](../rue/README.md) proves that a failure needs
+
+    5s + 18⌊log₂ s⌋ ≤ 5u + 475.
+
+Thus u−s must eventually exceed every fixed bound. For example, s ≥ 2⁴⁵ gives u ≥ s+67. The constant bounds above apply at much smaller exponents.
+
+[Quinoa](../quinoa/README.md) proves the same growth for every fixed upper offset bound. When e ≤ 2ˢ+2ᴸ the right side becomes 5(u+L)+437. This estimate also holds when e modulo 2^⌈s/2⌉ is at most 2ᴸ.
+
+## A restriction on every shifted value
+
+Write Y = ⌊(d−1)/2ⁱ⌋ for any i ≥ 0. [Saffron](../saffron/README.md) proves that **Y+1 has no odd prime factor below 2ʰ−1** for any failure. This gives an explicit limit on how many low bits of Y can satisfy certain congruences. It holds even for composite e.
+
+[Tarragon](../tarragon/README.md) makes the restriction apply to all sufficiently high powers Qⁿ of an odd denominator Q. For p dividing Q, it suffices to take n ≥ vₚ(2^φ(Q)−1).
+
+[Ulmus](../ulmus/README.md) applies this to a quadratic congruence. For a fixed odd Q > 1, fixed integers A, B and C a fixed power of two, put X = 2ʷ. If e ≥ 8Q and (Q+AX+BX²)d ≡ 1+CX²d² modulo 2ʲ, then there is a fixed K such that w < K or j < Kw.
+
+[Wisteria](../wisteria/README.md) allows the coefficients to grow. For fixed Q and a prime p dividing Q set D = 2(vₚ(2^φ(Q)−1)−1). When |A| ≤ 2ʳ, |BQ| and C are at most 2²ʳ, the conclusion becomes w ≤ Dr+K or j < (D+1)w.
+
+## How often could the height estimate fail?
+
+[Zamia](../zamia/README.md) covers **all widths and all exponents** under the hypotheses above. In any interval of length N, let P count distinct exponents with a failure and t = ⌊log₂ N⌋. Then
+
+    t P ≤ 14 N,     improving to t P ≤ 10 N for t ≥ 83.
+
+This gives zero upper Banach density. The proportion of possible exceptions tends to zero uniformly over all starting points. For any fixed positive step D the same conclusion holds along arithmetic progressions, with a bound depending on D.
+
+[Ylang](../ylang/README.md) counts positions in **any arithmetic progression** E, E+D, …, E+(N−1)D with E ≥ 0 and D ≥ 1. Count a position once if e there is prime and some d gives a failure with e ≤ 2j+s+b. For that count P,
+
+| Allowance | Uniform bound |
+|---|---|
+| Any fixed b ≥ 0 | P¹⁸ ≤ 2^(18(52+b)+5) N⁵ |
+| 3b ≤ 2⌊log₂ N⌋ | P¹⁸ ≤ 2^953 N¹⁷ |
+| b ≤ 2⌊log₂ N⌋ and 2ᵇ divides D | P⁶ ≤ 2^317 N⁵ |
+
+In each case the fraction of positions tends to zero as N grows, even as the starting point and spacing vary. The constants are large. These estimates allow individual failures, and the fraction is measured among all N positions.
+
+## Counting chosen height gaps
+
+Write g = e+4−4h. In any interval of length N with t = ⌊log₂ N⌋, [Aster](../aster/README.md) bounds the count P of distinct exceptional exponents with g ≤ Z by **t²P ≤ 6145 NZ**. When 2Z ≤ t the same estimate holds for every exponent admitting a restricted witness with g ≤ Z, even without assuming failure. A separate bound works for any finite set of allowed gaps when t ≥ 252.
+
+[Berberis](../berberis/README.md) allows any set G(s) of o(s) gaps chosen separately at each s = ⌊log₂ e⌋. Only o(π(N)) exponents up to N can admit a failure at one of those gaps. Here π(N) counts all primes through N, while the exceptional exponents counted can be prime or composite.
+
+In particular for **any w(s) = o(s)**, only o(π(N)) exponents up to N can admit a small violation
+
+    0 < 4h+s−e−15 ≤ w(s).
+
+Larger violations remain possible. For one fixed set G at cutoff N, t ≥ 252, the count P of exceptional exponents through N with gap in G satisfies t P² ≤ 2³⁰ |G| π(N)².
+
+## Repeated bits at any position
+
+[Crocus](../crocus/README.md) gives a test for **a single possible failure**, whether e is prime or composite. In the low ℓ = j−h bits of any of d, d−1 and 2ʲ−d, take v consecutive digits starting anywhere. If those digits repeat with period p ≥ 1, even with a partial last repeat, failure requires
+
+    125v < 7e + 300p,    5v ≤ ℓ + 6(|e−2j|+s+2p+6) + 2.
+
+Thus one block of length at least e/16 with period at most e/370 proves the height estimate. The same holds for length at least e/17 with period at most e/850. Period one includes a run of either all zeros or all ones.
+
+[The signed congruence theorem](../crocus/CrocusFailure.lean) gives the same bounds if W(2ʲ−d) ≡ T modulo 2^(a+v) for a+v ≤ ℓ, odd 1 ≤ W ≤ 2ᵖ and |T| ≤ 2^(a+p). This leaves open the case of irregular digits.
+
+## Path length and scattered digits
+
+Let N count the labels in the forest of d. On failure they form a single path. [Daffodil](../daffodil/README.md) gives **both bounds at every width, including composite exponents**.
+
+    12e < 25N²,    e < 12g(ℓ+2−N)²,    where g = e+4−4h and ℓ = j−h.
+
+If z is any label except 2ʰ−1, then its individual cost v = v₂(z+1) also satisfies 125v < 7e+125.
+
+For any odd 1 ≤ W ≤ 2ᵖ put U = W(2ʲ−d), L = ℓ+p+1 and f = (|e−2j|+g)/2+2p. If n and r count the binary ones in U and 2ᴸ−U respectively, a failure needs
+
+    2L ≤ n(n+1)+4f+2,    L ≤ 4f+3+(f+3)r+2r².
+
+These tests include arbitrary scattered digits. For W = 1 and p = 0 the two counts are exactly N and ℓ+2−N. Intermediate counts remain possible.
+
+## Signed half-power residues
+
+Take any integer r congruent to 2^⌊e/2⌋ modulo e. When **e < 2j**, [Elder](../elder/README.md) proves the height estimate if |r| ≤ 180. This test uses the exponent alone once the side of 2j is known.
+
+For a failure on this side, write u = 2j−e and t = (u+1)/2. Whenever 2ᵘ+(1−2ᵗr)² < e we also need 2ᵗ ≤ 4r² and 2ᵍ < 4608r⁸. Both conclusions apply to arbitrarily large signed remainders satisfying that condition.
+
+[Freesia](../freesia/README.md) extends the test to **e ≤ 2j+s** for every |r| ≤ 180. It includes composite exponents with half-power congruent to either +1 or −1. In the next two positions, e ≤ 2j+s+2, a failure needs e ≡ 1 modulo 4 and r odd. In those surviving cases the quotient is exactly 1+2(2^⌊(e−2j)/2⌋−r)²−2e. For primes [Jade](../jade/README.md) already gives a stronger bound.
+
+## Rational approximations at prime exponents
+
+Let u = e−2j, w = ⌈s/2⌉ and A be any positive odd integer. [Gorse](../gorse/README.md) proves that at a prime failure,
+
+    5s + 18⌊log₂ s⌋ ≤ 5(u+L) + 437
+
+whenever Ae ≡ c modulo 2ʷ, 5A ≤ 6c and c ≤ 2ᴸ. The same bound holds for Ae = 2ᵃ+c with 0 < c < A ≤ 127 and c ≤ 2ᴸ. In particular **3e = 2ᵃ+1 permits L = 0**. This is a growing asymptotic restriction. It does not assert the existence of arbitrarily large primes of this form.
+
+## Rational approximations with small signed remainders
+
+[Heather](../heather/README.md) proves the same bound for **any e** with |r| ≤ 180, where r represents the half-power modulo e. For Ae ≡ c modulo 2ʷ, take A odd positive, c ≤ 2ᴸ and ⌈s/2⌉ ≤ w ≤ (u+3)/2. This version assumes 2^(u−s)c ≥ 4(3+2r²)A. For A = 1 the remaining obstruction reduces to ck = 2r², where q+ek = 1+2(2^⌊u/2⌋−r)².
+
+[Ixora](../ixora/README.md) **removes the threshold when A = 1**. If |r| ≤ 180 and the residue of e modulo 2^⌈s/2⌉ is at most 2ᴸ, every failure has
+
+    5s + 18⌊log₂ s⌋ ≤ 5(u+L) + 437.
+
+For example this applies within 2ᴸ above a power of two. For fixed L and b the gap u−s must be at least b once s ≥ 2^⌊(5(b+L)+454)/18⌋. The exceptional equality ck = 2r² is excluded at large s by testing two linked strings of binary digits.
+
+## Large multipliers and a sharper count
+
+[Jacaranda](../jacaranda/README.md) improves the earlier constant 455 to 437 throughout the rational bounds above. It also handles the opposite sign of the residue in a second range. For prime e and odd A with Ae ≡ c modulo 2^⌈s/2⌉ and c ≤ 2ᴸ, a failure must satisfy
+
+    16A ≤ 17c · 2^(u−s)    and    2j+s+⌊log₂ A⌋ ≤ e+L
+
+as soon as 18⌊log₂ s⌋ > 447+5⌊log₂ A⌋. The proof uses a forbidden isolated one to rule out repeated windows when 2A < Q ≤ 3A and Qd ≡ A.
+
+## An integral ratio at a prime exponent
+
+[Kale](../kale/README.md) uses three separated blocks of 17 bits. For positive odd A, signed c and Ae ≡ c modulo 2ˢ, consider the integer k from the Ginger record. At a prime failure,
+
+    (3A−ck) divides A    ⇒    4s < 3u+8⌊log₂ A⌋+21.
+
+In the range u ≤ s+24 the coefficient k can be computed just from e and u. The underlying inverse obstruction holds for either sign and allows a growing multiplier. It leaves nonintegral ratios to be addressed separately.
+
+## Nonintegral ratios
+
+[Larkspur](../larkspur/README.md) treats an odd signed multiplier P and an odd Q with a prime factor p that does not divide P. If X = 2^⌊s/2⌋, Pq = Q+αX+βX² and qd ≡ 1+2ᵗX²d² modulo 2ʲ, the coefficient and width conditions in the linked theorem force **s < 2^(16R)** at a failure. Here R ≥ 16 bounds |P| and 4Q < R, with |α| ≤ R², |βQ| and P²·2ᵗ ≤ R⁴. This bound is explicit and holds without assuming e prime.
+
+## Prime exponents with a small offset
+
+[Marigold](../marigold/README.md) combines the two cases above. For **any positive odd A** and a prime failure,
+
+    Ae ≡ c (mod 2ˢ),    0 < c ≤ 2ᴸ,    s ≥ 2^(256A)
+    imply    5s + 18⌊log₂ s⌋ ≤ 5(u+L) + 437.
+
+For any fixed signed integer c and any b ≥ 0, put R = 16(A+1+(|c|+1)·2^(b+1)). A prime failure with Ae ≡ c modulo 2ˢ and s ≥ 2^(16R) must have u > s+b. In particular u−s tends to infinity along any unbounded sequence of prime failures with Ae = 2ᵃ+c and fixed A and c. The proof gives no examples of failures.
+
+## The first loss of divisibility
+
+[Nolana](../nolana/README.md) gives a separate recurrence for the coefficients used in the nonintegral case. Let Λ = 2^ℓ−1 be a positive multiple of Q. Under the stated hypotheses there is a truncation at n ≤ 2ℓ−2 for which the reduced denominator fails to divide Λ but divides ΛQ²(n+2). This bounds the extra factor needed to extend the period. A single Q in this formula can fail.
+
+## The exact order
+
+[Osmanthus](../osmanthus/README.md) reduces the fraction from Nolana to ξ / D. With G = gcd(D,Λ), the extra factor T = D/G is the exact order of 2^ℓ modulo D. For every prime p dividing T the quotient (2^(ℓT)−1)/D exceeds 1 and is coprime to p. The full precision of the congruence for d survives cancellation.
+
+## Counting windows before a return
+
+[Primrose](../primrose/README.md) proves a precision bound for the reduced congruence Dd ≡ ξ modulo 2ᴶ. Suppose |ξ| < 2ᵃ and the m-bit windows of d−1 lie in a set of size C with 2ᵐ ≥ T. Under the linked failure and period hypotheses,
+
+    J < a + ℓ max(49,C) + m + 3.
+
+An entire cycle with T ≥ 8 forces the forbidden word 010. Shorter cycles force a divisibility collision. A partial cycle uses distinct windows, so the number of admissible words controls its length.
+
+## Replacing the exponential threshold
+
+[Quercus](../quercus/README.md) applies the count twice. Assume a prime failure and Ae ≡ c modulo 2ˢ with A positive odd and c signed. Write k for the Ginger coefficient and choose R ≥ 16 with A ≤ R, 2k ≤ R and 4|3A−ck| < R. Then
+
+    s⁴ < 2⁴⁴ R⁷,    324⌊log₂ s⌋ ≤ 16888 + 295(⌊log₂ R⌋+1).
+
+The first is useful at smaller sizes. The exponent 295/324 in the second is below one, with a larger constant.
+
+## New thresholds for prime failures
+
+[Ranunculus](../ranunculus/README.md) replaces Marigold’s size requirement. Assume A positive odd and Ae ≡ c modulo 2ˢ. For 0 < c ≤ 2ᴸ, either of these conditions is sufficient for 5s + 18⌊log₂ s⌋ ≤ 5(u+L)+437 on a prime failure,
+
+    s⁴ ≥ 2⁴⁴(12A)⁷,
+    324⌊log₂ s⌋ > 16888 + 295(⌊log₂(12A)⌋+1).
+
+For any signed c with A and |c| at most 2ᴸ, put b = u−s. With no size threshold, a prime failure requires both
+
+    4⌊log₂ s⌋ < 63 + 7(b+L),
+    324⌊log₂ s⌋ ≤ 17773 + 295(b+L).
+
+This also covers Ae+c = 2ᵃ for natural c. Each implication gives a height bound by contraposition. Neither one handles arbitrary prime exponents.
+
+## A stronger divisibility theorem
+
+[Senna](../senna/README.md) proves that when P, α and γ are coprime to the odd denominator Q, the first failing index satisfies Q^(n+1) ∣ (2^ℓ−1)². In particular T divides 2^ℓ−1. The proof uses the last two nonzero terms of a convolution modulo each prime of Q.
+
+## A fixed number of shifts
+
+[Silene](../silene/README.md) uses D ∣ (2^ℓ−1)² to show J < a + 226ℓ + 3 for the reduced congruence Dd ≡ ξ modulo 2ᴶ, |ξ| < 2ᵃ, under the stated period and height hypotheses. For T > 16 the first 225 shifts would contain eight equally spaced remainders, forcing the forbidden binary block 010 in d−1.
+
+## Stronger width estimates for signed residues
+
+[Snowdrop](../snowdrop/README.md) combines the square divisibility and the fixed sweep. For prime e let z = ⌊log₂ s⌋ and b = e−2j−s. Suppose odd A ≥ 1 and signed c satisfy Ae ≡ c modulo 2ˢ. If A and |c| are at most 2ᴸ, a failure requires
+
+    18z ≤ 589 + 5(b+L).
+
+For example, z = 64 forces b+L ≥ 113, up from 28. Both signs are covered with no minimum size requirement.
+
+If 0 < c ≤ 2ᴸ, the stronger 18z ≤ 437 + 5(b+L) follows once 574 + 5(⌊log₂(12A)⌋+1) < 18z. For A = 2⁴⁰+1 it suffices to have s ≥ 2⁴⁵. These estimates still leave the case in which every usable pair A and c is large.
+
+## A restriction on the quotient itself
+
+[Spirea](../spirea/README.md) uses the lower equation dq ≡ 1 + 2ᵘd² modulo 2ʲ. Write u = 2w+t with t odd and g = e+4−4h. In a prime failure, if w ≥ g+t+3 then q cannot be 1 or −1 modulo 2ʷ. The proof uses a separated block of the bits of d−1 and does not require any small residue of e.
+
+[Starwort](../starwort/README.md) goes further. In any prime failure, at every split u = 2w+t and for every signed δ with q ≡ δ modulo 2ʷ and |δ| ≤ 2ᴸ,
+
+    324⌊log₂ ⌊w/(g+t+1)⌋⌋ ≤ 16888 + 295(L+5).
+
+The convention at zero is log₂ 0 = 0. This forces the size of the smallest signed representative to grow if g and t stay bounded as w grows. Large, irregular residues remain possible.
+
+## A logarithmic gain near powers of two
+
+[Sundew](../sundew/README.md) applies the quotient bound to prime e = 2ᵃ+c with a ≥ 2, |c| ≤ 2ᴸ and e ≥ 2^(a−1). A failure must satisfy
+
+    2a + ⌊log₂ a⌋ ≤ u + g + 2L + ⌊log₂(2g+3)⌋ + 67.
+
+This holds on both sides of the power of two. For fixed g and L the required excess u−2a grows without bound. When e+1 = 4h the right side becomes u+2L+73.
+
+## Short signed residues of d
+
+[Sweetpea](../sweetpea/README.md) applies even when e is composite. If 2j ≤ e, set u = e−2j and g = e+4−4h. For u/2 < w ≤ u, if d ≡ −A modulo 2ʷ with 0 ≤ A ≤ 2ᵖ then a failure needs both
+
+    u < 4p+g,      w < 3p+g.
+
+Two separated blocks in d−1 would otherwise force incompatible residues modulo 3.
+
+[Sycamore](../sycamore/README.md) proves w ≤ 3p+g+2 for **either sign** of d ≡ ±A modulo 2ʷ with 0 < A ≤ 2ᵖ under the same lower-side hypotheses. An expansion through the square of Aq−1 gives a second separated block of d−1.
+
+[Tamarisk](../tamarisk/README.md) shows that a signed residue of size at most \(2^p\) in the lower case with \(u<2w\le2u\) and \(4p+g\le u\) forces \(j\equiv1\pmod4\). The key is another legal binary word obtained by shifting \(d-1\) right by \(u\) bits.
+
+[Thistle](../thistle/README.md) proves \(A>1\) and \(5w+2\le3u\) under the same assumptions. Two low binary positions must agree or differ by one. A formula for the inverse of \(A\) bounds the smaller position independently.
+
+[Tulip](../tulip/README.md) strengthens this to \(17w+3\le10u\). Shifting by three times the smaller position isolates a block whose value must be divisible by three.
+
+[Ursinia](../ursinia/README.md) rules out \(g=3\) under the same assumptions, leaving \(g\ge7\). A gap of nine zeros forces the upper block to be divisible by 11. The leading digits of \(A-1\) then imply that \(2(2^j-d)<3\cdot2^{j-h}\).
+
+[Verbena](../verbena/README.md) uses each suitable prime twice to constrain the binary words on both sides of the zero gap. A separate calculation relates the low bits of the two words via the shifted quotient.
+
+[Wallflower](../wallflower/README.md) verifies the search at all even widths from 8 to 40 in the Lean kernel. With the same short-residue hypotheses, \(p\ge42\), \(A>121\cdot2^{35}\) and \(u\ge181\). The 42-bit survivors in the independent arithmetic check are partial patterns only.
+
+
+## A stronger path bound at every width
+
+[Wintergreen](../wintergreen/README.md) returns to all restricted height failures. If \(N\) counts the path nodes and \(r=j-h+2-N\), then
+\[
+e<gr^2,\qquad r\equiv1\pmod4,\qquad 4e+60\le8r^2+(|e-2j|+g+100)r+43|e-2j|+31g.
+\]
+This strengthens Daffodil's \(e<12gr^2\) on both sides of \(e=2j\). Counting blocks of four ones controls the product, and the divisibility test at 11 forbids long gaps on both sides of a single block. No short-residue assumption is needed here.
+
+
+## How many bits have to break a pattern?
+
+[Xeranthemum](../xeranthemum/README.md) gives a growing lower bound on departures from periodicity. In the low \(j-h\) bits of \(d,d-1\) or \(2^j-d\), let \(m\) count pairs of unequal bits \(p\) positions apart. If \(1\le p\le s\), a restricted height failure requires
+\[
+m\ge10,\qquad m+\lfloor\log_2g\rfloor+7\ge s.
+\]
+The same bounds hold for the number of errors relative to any periodic pattern of period \(p\), the number of boundaries between pieces with individually chosen periods at most \(p\), and the number of nonzero coefficients in a bounded signed expansion. The full theorem also covers larger periods with an explicit inequality.
+
+
+## Counting prime failures on progressions
+
+In any progression \(e=E+Di\) with \(0\le i<N\) and \(D,N\ge1\), count positions at which \(e\) is prime and a restricted height failure has \(e\le2j+s+2\lfloor\log_2N\rfloor\). [Yellowwood](../yellowwood/README.md) proves
+\[
+P^{162}\le2^{9700}D^{45}N^{155}.
+\]
+For \(D^9\le N\), the fraction \(P/N\) tends to zero uniformly in the starting point and step. One sample of the high bits of \(d-1\) controls the change in the auxiliary quotient. Another, at low positions, distinguishes the indices. The large constant means that the estimate can be weaker than the trivial bound in shorter intervals.
+
+
+[Zelkova](../zelkova/README.md) gives a different bound without any restriction on the step. Put \(r=e-2j-s,\ g=e+4-4h\). In \(2^w\) positions, impose \(r\le A\) and \(3r+g\le s+2A\). With \(K=w+A+4\) and \(T\) the largest divisor count below \(2^{w+2A+2}\),
+\[
+ 33^K P\le2^{52}(w+1)(A+1)T\,40^K.
+\]
+The central observation is that three positions with the same digit record give collinear points \((k,ik)\). Two distinct positions determine an integer whose divisors include all coefficients \(k\) in the record, and each such coefficient determines at most one position.
+
+[Amaranth](../amaranth/README.md) proves a power saving **for every starting point and every positive step**. Now put \(w=\lfloor\log_2N\rfloor\). With \(2A\le5(w+1)\) and the same restrictions \(r\le A,\ 3r+g\le s+2A\), there is an absolute constant \(C\) with
+\[
+ P^{864}\le C N^{847}.
+\]
+In particular, this works for all prime failures with \(3r\le5w+6\), and also for \(r\le2w\) if \(g+w\le s+4\). The divisor estimate used to prove this gives a very large constant. The result concerns the fraction of progression positions, with all \(N\) positions in the denominator.
+
+
+## Testing a single composite or prime exponent
+
+[Bellflower](../bellflower/README.md) gives a test with no fixed cutoff on the signed residue \(R\equiv2^{\lfloor e/2\rfloor}\pmod e\). If \(0<u=e-2j\le s\) and \(g=e+4-4h\), failure requires
+\[
+ 2^u<648R^2,\qquad 2^{u+g}<2^{23}R^4.
+\]
+For example, the composite exponent 565,597,843 has signed residue −343, excluding a failure at width 282,798,907. Lean now checks the residue and the implication for this example as well. At any lower width \(u>0\), even \(j\) rules out the exact square form \(q=1+2T^2\) for the quotient \(q=(2^u(2^j-d)^2+1)/d\).
+
+[Calendula](../calendula/README.md) retains the sign of \(R\). For \(e\le2j+s\) and \(-993\le R\le2195\), the height inequality holds if \(e<2^{39}\), \(g<27\) or \(e\ge2j+29\). For \(29+2k\le e-2j\le s\) the allowed interval grows to \([-993\cdot2^k,2195\cdot2^k]\). The worked example covers all widths \(j\ge282{,}798{,}907\).
+
+## Checking the work
+
+Use Lean 4.33.1 and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. [Kerria](../kerria/README.md) explains how to rebuild seven modules missing from the local Mathlib cache. Each stage has a guide, Lean sources, axiom reports, independent arithmetic checks and a replay script. The work since Basil was checked twice by stage, using prebuilt portable dependencies and prebuilt original project dependencies. The cumulative archive also provides a script for rebuilding the portable chain. A full project rebuild was not run.

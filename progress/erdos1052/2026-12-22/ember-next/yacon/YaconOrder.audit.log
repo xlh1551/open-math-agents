@@ -1,0 +1,2 @@
+'FiveSeedForest.ya_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ya_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]

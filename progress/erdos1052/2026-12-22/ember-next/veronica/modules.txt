@@ -1,0 +1,9 @@
+VeronicaEdge
+VeronicaGrade
+VeronicaDefect
+VeronicaRange
+VeronicaResonance
+VeronicaSeparation
+VeronicaNear
+VeronicaPrime
+VeronicaHeight

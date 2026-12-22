@@ -1,0 +1,3 @@
+'FiveSeedForest.lotus_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lotus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lotus_saving' depends on axioms: [propext, Classical.choice, Quot.sound]

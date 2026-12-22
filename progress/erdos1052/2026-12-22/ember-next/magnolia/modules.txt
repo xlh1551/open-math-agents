@@ -1,0 +1,12 @@
+MagnoliaLocal
+MagnoliaResidue
+MagnoliaPrime
+MagnoliaCRT
+MagnoliaBox
+MagnoliaGap
+MagnoliaDensity
+MagnoliaWide
+MagnoliaBand
+MagnoliaScale
+MagnoliaGrowth
+MagnoliaLog

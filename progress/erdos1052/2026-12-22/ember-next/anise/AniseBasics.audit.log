@@ -1,0 +1,4 @@
+'FiveSeedForest.anise_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_sigma_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_free_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_square_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

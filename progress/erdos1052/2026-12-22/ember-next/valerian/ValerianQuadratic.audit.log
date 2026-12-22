@@ -1,0 +1,2 @@
+'FiveSeedForest.valerian_quad' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.valerian_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

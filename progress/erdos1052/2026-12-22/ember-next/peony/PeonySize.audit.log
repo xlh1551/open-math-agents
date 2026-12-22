@@ -1,0 +1,3 @@
+'FiveSeedForest.peony_distinct' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.peony_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.peony_size' depends on axioms: [propext, Classical.choice, Quot.sound]

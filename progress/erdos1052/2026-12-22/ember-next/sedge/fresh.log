@@ -1,0 +1,26 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+03:46:25 SedgeBox
+03:46:31 SedgeScale
+03:46:37 SedgeStep
+03:46:43 SedgeRadius
+03:46:48 SedgeRecurrence
+03:46:53 SedgeLift
+03:46:57 SedgeLinear
+03:47:01 SedgeQuadratic
+03:47:06 SedgeCost
+03:47:11 SedgeApply
+03:47:15 SedgeWindow
+03:47:19 SedgeSmall
+03:47:24 SedgeLarge
+03:47:29 SedgeCompare
+03:47:33 SedgeWeight
+03:47:37 SedgeSign
+03:47:42 SedgeIdentity
+03:47:46 SedgeNumeric
+03:47:51 SedgeIndex
+03:47:55 SedgeShift
+03:48:00 SedgeData
+03:48:05 SedgeRange
+03:48:09 SedgeHeight
+23 modules and 48 theorem reports checked
+All reports checked

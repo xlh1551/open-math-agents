@@ -1,0 +1,28 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+01:09:34 GardeniaOuter
+01:09:42 GardeniaRegion
+01:09:53 GardeniaStep
+01:09:57 GardeniaRun
+01:10:03 GardeniaWidth
+01:10:12 GardeniaInitial
+01:10:17 GardeniaLower
+01:10:22 GardeniaIvy
+01:10:28 GardeniaDivisor
+01:10:32 GardeniaUpper
+01:10:38 GardeniaForest
+01:10:42 GardeniaRelative
+01:10:48 GardeniaFailure
+01:10:52 GardeniaCandidate
+01:10:57 GardeniaTable
+01:11:02 GardeniaSieve
+01:11:06 GardeniaParent
+01:11:10 GardeniaLabels
+01:11:14 GardeniaPhase
+01:11:18 GardeniaHigh
+01:11:24 GardeniaEdge
+01:11:29 GardeniaEquality
+01:11:33 GardeniaTight
+01:11:37 GardeniaData
+01:11:41 GardeniaRange
+25 modules and 41 theorem reports checked
+All reports checked

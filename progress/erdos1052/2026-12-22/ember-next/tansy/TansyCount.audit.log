@@ -1,0 +1,3 @@
+'FiveSeedForest.tansy_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tansy_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tansy_four' depends on axioms: [propext, Classical.choice, Quot.sound]

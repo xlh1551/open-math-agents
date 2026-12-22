@@ -1,0 +1,3 @@
+'FiveSeedForest.starwort_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.starwort_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.starwort_divide' depends on axioms: [propext, Classical.choice, Quot.sound]

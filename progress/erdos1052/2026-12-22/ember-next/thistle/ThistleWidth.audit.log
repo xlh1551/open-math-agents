@@ -1,0 +1,2 @@
+'FiveSeedForest.thistle_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thistle_width' depends on axioms: [propext, Classical.choice, Quot.sound]

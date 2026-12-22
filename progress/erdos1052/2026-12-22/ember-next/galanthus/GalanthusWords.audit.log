@@ -1,0 +1,3 @@
+'FiveSeedForest.gal_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]

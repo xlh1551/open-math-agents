@@ -1,0 +1,2 @@
+'FiveSeedForest.sweetpea_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sweetpea_width' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+LupineTable
+LupineScale
+LupineParity
+LupineCompare
+LupineJump
+LupineResult

@@ -1,0 +1,3 @@
+'FiveSeedForest.rue_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rue_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rue_height' depends on axioms: [propext, Classical.choice, Quot.sound]

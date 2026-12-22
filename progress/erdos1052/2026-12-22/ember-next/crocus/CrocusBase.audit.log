@@ -1,0 +1,3 @@
+'FiveSeedForest.crocus_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crocus_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crocus_small' depends on axioms: [propext, Classical.choice, Quot.sound]

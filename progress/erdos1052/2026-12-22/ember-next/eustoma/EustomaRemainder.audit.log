@@ -1,0 +1,2 @@
+'FiveSeedForest.eust_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eust_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

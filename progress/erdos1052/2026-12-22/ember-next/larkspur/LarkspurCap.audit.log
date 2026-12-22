@@ -1,0 +1,2 @@
+'FiveSeedForest.larkspur_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.larkspur_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

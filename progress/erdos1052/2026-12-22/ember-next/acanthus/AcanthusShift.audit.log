@@ -1,0 +1,3 @@
+'FiveSeedForest.ac_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ac_cong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ac_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

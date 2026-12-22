@@ -1,0 +1,2 @@
+'FiveSeedForest.poppy_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.poppy_total' depends on axioms: [propext, Classical.choice, Quot.sound]

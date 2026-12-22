@@ -1,0 +1,3 @@
+'FiveSeedForest.zephyr_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zephyr_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zephyr_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

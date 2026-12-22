@@ -1,0 +1,3 @@
+'FiveSeedForest.elder_even' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.elder_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elder_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

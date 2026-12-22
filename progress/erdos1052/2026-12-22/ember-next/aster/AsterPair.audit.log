@@ -1,0 +1,2 @@
+'FiveSeedForest.aster_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aster_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+XanthiumCoefficient
+XanthiumApply
+XanthiumSize
+XanthiumRecord
+XanthiumArithmetic
+XanthiumAbove
+XanthiumMultiplier
+XanthiumPolynomial

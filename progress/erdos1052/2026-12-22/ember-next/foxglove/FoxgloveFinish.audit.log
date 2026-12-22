@@ -1,0 +1,4 @@
+'FiveSeedForest.fox_table' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.fox_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fox_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fox_height_all' depends on axioms: [propext, Classical.choice, Quot.sound]

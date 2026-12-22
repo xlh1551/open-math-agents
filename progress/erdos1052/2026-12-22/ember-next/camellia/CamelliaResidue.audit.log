@@ -1,0 +1,2 @@
+'FiveSeedForest.camellia_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.camellia_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

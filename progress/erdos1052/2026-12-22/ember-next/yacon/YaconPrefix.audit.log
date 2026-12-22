@@ -1,0 +1,3 @@
+'FiveSeedForest.ya_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ya_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ya_block' depends on axioms: [propext, Classical.choice, Quot.sound]

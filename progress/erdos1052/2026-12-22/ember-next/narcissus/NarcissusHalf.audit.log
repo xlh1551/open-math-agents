@@ -1,0 +1,4 @@
+'FiveSeedForest.narcissus_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.narcissus_choose' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.narcissus_square' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.narcissus_offset' depends on axioms: [propext, Classical.choice, Quot.sound]

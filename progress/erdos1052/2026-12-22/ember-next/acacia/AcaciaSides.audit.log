@@ -1,0 +1,4 @@
+'FiveSeedForest.acacia_offset' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.acacia_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_up_fourth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.acacia_down_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]

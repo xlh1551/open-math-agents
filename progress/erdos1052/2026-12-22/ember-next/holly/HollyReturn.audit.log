@@ -1,0 +1,3 @@
+'FiveSeedForest.holly_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.holly_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.holly_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]

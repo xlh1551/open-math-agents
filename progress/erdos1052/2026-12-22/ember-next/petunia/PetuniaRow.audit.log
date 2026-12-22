@@ -1,0 +1,2 @@
+'FiveSeedForest.pet_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pet_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

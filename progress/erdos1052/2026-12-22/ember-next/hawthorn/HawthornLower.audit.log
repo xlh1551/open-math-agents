@@ -1,0 +1,2 @@
+'FiveSeedForest.haw_lower_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.haw_lower_data' depends on axioms: [propext, Classical.choice, Quot.sound]

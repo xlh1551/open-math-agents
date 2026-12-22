@@ -1,0 +1,2 @@
+'FiveSeedForest.lup_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lup_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

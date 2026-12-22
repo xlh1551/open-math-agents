@@ -1,0 +1,3 @@
+'FiveSeedForest.pl_reduce' depends on axioms: [propext]
+'FiveSeedForest.pl_hit' depends on axioms: [propext]
+'FiveSeedForest.pl_test' depends on axioms: [propext, Classical.choice, Quot.sound]

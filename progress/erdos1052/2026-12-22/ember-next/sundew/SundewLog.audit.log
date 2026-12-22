@@ -1,0 +1,3 @@
+'FiveSeedForest.sundew_linear' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sundew_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sundew_product' depends on axioms: [propext, Classical.choice, Quot.sound]

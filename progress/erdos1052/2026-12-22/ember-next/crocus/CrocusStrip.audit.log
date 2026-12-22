@@ -1,0 +1,2 @@
+'FiveSeedForest.crocus_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crocus_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

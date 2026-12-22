@@ -1,0 +1,2 @@
+'FiveSeedForest.xenon_reduce' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xenon_table' depends on axioms: [propext, Quot.sound]

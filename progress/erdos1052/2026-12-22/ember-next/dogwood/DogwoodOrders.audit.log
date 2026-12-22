@@ -1,0 +1,3 @@
+'FiveSeedForest.dog_match' depends on axioms: [propext]
+'FiveSeedForest.dog_equation' depends on axioms: [propext]
+'FiveSeedForest.dog_le' depends on axioms: [propext, Classical.choice, Quot.sound]

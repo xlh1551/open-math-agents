@@ -1,0 +1,3 @@
+'FiveSeedForest.cassia_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cassia_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cassia_height' depends on axioms: [propext, Classical.choice, Quot.sound]

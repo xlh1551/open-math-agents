@@ -1,0 +1,2 @@
+'FiveSeedForest.zephyr_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zephyr_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

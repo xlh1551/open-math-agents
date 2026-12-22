@@ -1,0 +1,8 @@
+SaffronShift
+SaffronPath
+SaffronAvoid
+SaffronRemainder
+SaffronPeriod
+SaffronSweep
+SaffronSigned
+SaffronObstruction

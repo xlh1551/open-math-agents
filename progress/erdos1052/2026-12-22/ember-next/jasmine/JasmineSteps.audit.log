@@ -1,0 +1,5 @@
+'FiveSeedForest.jasmine_pair' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.jasmine_two' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.jasmine_reject_height' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.jasmine_reject_leaf' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.jasmine_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

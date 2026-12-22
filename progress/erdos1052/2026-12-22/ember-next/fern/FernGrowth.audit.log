@@ -1,0 +1,3 @@
+'FiveSeedForest.fern_block' depends on axioms: [propext]
+'FiveSeedForest.fern_ratio' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.fern_power' depends on axioms: [propext, Quot.sound]

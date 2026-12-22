@@ -1,0 +1,3 @@
+'FiveSeedForest.nettle_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.hibiscus_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hibiscus_all_forests' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+RoseState
+RoseSize
+RoseNorm
+RoseArithmetic
+RoseInitial
+RoseCaps
+RoseCases
+RoseSides
+RoseGeometric
+RoseAll
+RoseSharp

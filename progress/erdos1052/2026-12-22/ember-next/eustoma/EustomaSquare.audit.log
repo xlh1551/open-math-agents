@@ -1,0 +1,4 @@
+'FiveSeedForest.eust_mod' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.eust_square' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.eust_below' depends on axioms: [propext]
+'FiveSeedForest.eust_low_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

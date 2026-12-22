@@ -1,0 +1,3 @@
+'FiveSeedForest.hibiscus_all' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.hibiscus_row' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.hibiscus_finite' depends on axioms: [propext, Quot.sound]

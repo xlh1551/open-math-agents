@@ -1,0 +1,4 @@
+'FiveSeedForest.gorse_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gorse_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gorse_wagstaff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gorse_wagstaff_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.lilac_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lilac_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lilac_exit' depends on axioms: [propext, Classical.choice, Quot.sound]

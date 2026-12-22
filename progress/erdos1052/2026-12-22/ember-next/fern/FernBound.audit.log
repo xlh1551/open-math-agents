@@ -1,0 +1,3 @@
+'FiveSeedForest.fern_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fern_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fern_state' depends on axioms: [propext, Classical.choice, Quot.sound]

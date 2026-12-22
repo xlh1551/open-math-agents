@@ -1,0 +1,2 @@
+'FiveSeedForest.sorrel_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sorrel_density' depends on axioms: [propext, Classical.choice, Quot.sound]

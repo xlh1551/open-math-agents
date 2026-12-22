@@ -1,0 +1,3 @@
+'FiveSeedForest.poppy_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.poppy_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.poppy_words' depends on axioms: [propext, Classical.choice, Quot.sound]

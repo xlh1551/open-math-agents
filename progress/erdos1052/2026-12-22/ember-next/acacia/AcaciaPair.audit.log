@@ -1,0 +1,3 @@
+'FiveSeedForest.acacia_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_positive' depends on axioms: [propext, Quot.sound]

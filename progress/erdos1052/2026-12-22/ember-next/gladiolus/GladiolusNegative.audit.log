@@ -1,0 +1,2 @@
+'FiveSeedForest.glad_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glad_isolate' depends on axioms: [propext, Classical.choice, Quot.sound]

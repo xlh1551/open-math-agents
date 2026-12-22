@@ -1,0 +1,5 @@
+'FiveSeedForest.un_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.un_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.un_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.un_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.un_room' depends on axioms: [propext, Classical.choice, Quot.sound]

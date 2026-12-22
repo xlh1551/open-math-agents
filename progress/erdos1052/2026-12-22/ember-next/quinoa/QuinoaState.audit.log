@@ -1,0 +1,2 @@
+'FiveSeedForest.quinoa_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quinoa_repeat' depends on axioms: [propext, Quot.sound]

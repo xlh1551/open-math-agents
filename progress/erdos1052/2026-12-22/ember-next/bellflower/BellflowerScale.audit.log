@@ -1,0 +1,3 @@
+'FiveSeedForest.bell_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bell_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bell_error' depends on axioms: [propext, Classical.choice, Quot.sound]

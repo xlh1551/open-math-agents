@@ -1,0 +1,2 @@
+'FiveSeedForest.endive_reduce' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.endive_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

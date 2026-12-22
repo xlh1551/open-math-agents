@@ -1,0 +1,2 @@
+'FiveSeedForest.zephyr_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zephyr_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]

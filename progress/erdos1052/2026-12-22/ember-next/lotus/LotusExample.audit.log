@@ -1,0 +1,4 @@
+'FiveSeedForest.lotus_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lotus_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lotus_test' does not depend on any axioms
+'FiveSeedForest.lotus_cert' depends on axioms: [propext, Classical.choice, Quot.sound]

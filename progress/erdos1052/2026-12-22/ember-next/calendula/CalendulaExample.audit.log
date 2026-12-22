@@ -1,0 +1,2 @@
+'FiveSeedForest.calendula_example_residue' depends on axioms: [propext]
+'FiveSeedForest.calendula_example' depends on axioms: [propext, Classical.choice, Quot.sound]

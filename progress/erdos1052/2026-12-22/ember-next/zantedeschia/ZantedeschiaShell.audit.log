@@ -1,0 +1,3 @@
+'FiveSeedForest.zt_cut' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zt_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zt_shell' depends on axioms: [propext, Classical.choice, Quot.sound]

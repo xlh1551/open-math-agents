@@ -1,0 +1,29 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FernBound verified
+FernRun verified
+FernEnd verified
+FernTerminal verified
+FernInterval verified
+FernFloor verified
+FernLower verified
+FernResidue verified
+FernUpper verified
+FernSingle verified
+FernPair verified
+FernCases verified
+FernForest verified
+FernLift verified
+FernRoom verified
+FernHit verified
+FernGrowth verified
+FernCount verified
+FernDigits verified
+FernFinite verified
+FernExclude verified
+FernGap verified
+FernSharp verified
+FernIvy verified
+FernDecode verified
+00:53:56 FernEdge
+26 modules and 56 theorem reports checked
+All reports checked

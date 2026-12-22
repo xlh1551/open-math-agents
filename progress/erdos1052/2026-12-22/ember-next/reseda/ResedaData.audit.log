@@ -1,0 +1,3 @@
+'FiveSeedForest.rd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rd_sweet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rd_data' depends on axioms: [propext, Classical.choice, Quot.sound]

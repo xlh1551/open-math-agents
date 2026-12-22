@@ -1,0 +1,2 @@
+'FiveSeedForest.veronica_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.veronica_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

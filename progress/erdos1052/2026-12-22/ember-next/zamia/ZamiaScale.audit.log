@@ -1,0 +1,4 @@
+'FiveSeedForest.zamia_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_propagate' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zamia_small' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.ulex_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulex_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulex_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

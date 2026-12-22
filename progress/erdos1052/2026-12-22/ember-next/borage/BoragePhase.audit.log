@@ -1,0 +1,5 @@
+'FiveSeedForest.borage_low' depends on axioms: [propext]
+'FiveSeedForest.borage_zero' depends on axioms: [propext]
+'FiveSeedForest.borage_difference' depends on axioms: [propext]
+'FiveSeedForest.borage_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.borage_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

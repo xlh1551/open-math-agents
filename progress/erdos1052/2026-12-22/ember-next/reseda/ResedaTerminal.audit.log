@@ -1,0 +1,2 @@
+'FiveSeedForest.rd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rd_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

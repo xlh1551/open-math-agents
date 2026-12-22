@@ -1,0 +1,20 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+15:02:07 FoxgloveShape
+15:02:13 FoxgloveDivide
+15:02:19 FoxgloveProduct
+15:02:26 FoxgloveCuts
+15:02:31 FoxgloveQuotient
+15:02:38 FoxgloveCarry
+15:02:45 FoxgloveOrder
+15:02:52 FoxgloveShort
+15:02:58 FoxgloveLong
+15:03:04 FoxgloveExact
+15:03:13 FoxgloveBand
+15:03:20 FoxgloveGrowth
+15:03:26 FoxgloveOffset
+15:03:33 FoxgloveWindow
+15:03:41 FoxgloveHeight
+15:03:49 FoxgloveTable
+15:04:17 FoxgloveFinish
+17 modules and 48 theorem reports checked
+All reports checked

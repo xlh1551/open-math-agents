@@ -1,0 +1,7 @@
+SpireaIsolate
+SpireaModulo
+SpireaCubic
+SpireaExclude
+SpireaUnit
+SpireaSigned
+SpireaLower

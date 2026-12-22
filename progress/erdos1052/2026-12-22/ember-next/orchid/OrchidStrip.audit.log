@@ -1,0 +1,1 @@
+'FiveSeedForest.orchid_strip' depends on axioms: [propext, Quot.sound]

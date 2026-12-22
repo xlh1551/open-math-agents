@@ -1,0 +1,3 @@
+'FiveSeedForest.aster_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aster_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aster_step' depends on axioms: [propext, Classical.choice, Quot.sound]

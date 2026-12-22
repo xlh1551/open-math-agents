@@ -1,0 +1,2 @@
+'FiveSeedForest.linden_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.linden_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

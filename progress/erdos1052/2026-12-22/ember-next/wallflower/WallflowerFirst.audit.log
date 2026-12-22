@@ -1,0 +1,8 @@
+'FiveSeedForest.wall_check_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wall_check_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wall_check_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wall_check_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wall_check_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wall_check_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wall_check_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wall_check_24' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.anise_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anise_prime_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

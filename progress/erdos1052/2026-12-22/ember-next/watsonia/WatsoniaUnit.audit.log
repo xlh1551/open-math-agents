@@ -1,0 +1,5 @@
+'FiveSeedForest.wt_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wt_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wt_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wt_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

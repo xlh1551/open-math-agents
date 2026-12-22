@@ -1,0 +1,2 @@
+'FiveSeedForest.rue_complement' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.rue_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

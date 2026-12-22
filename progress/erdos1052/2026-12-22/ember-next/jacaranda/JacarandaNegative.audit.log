@@ -1,0 +1,3 @@
+'FiveSeedForest.jacaranda_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_rational' depends on axioms: [propext, Classical.choice, Quot.sound]

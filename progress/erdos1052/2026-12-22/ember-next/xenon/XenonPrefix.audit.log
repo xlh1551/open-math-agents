@@ -1,0 +1,2 @@
+'FiveSeedForest.xenon_quotient' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xenon_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

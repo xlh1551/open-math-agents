@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+IndigoCheck verified
+IndigoWord verified
+IndigoTrial verified
+IndigoCRT verified
+IndigoEquation verified
+IndigoBounds verified
+IndigoRows verified
+IndigoBand verified
+IndigoWidth verified
+IndigoAbove verified
+06:42:15 IndigoPrime
+11 modules and 20 theorem reports checked
+All reports checked

@@ -1,0 +1,3 @@
+'FiveSeedForest.bell_large' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.bell_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bell_fourth' depends on axioms: [propext, Quot.sound]

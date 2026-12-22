@@ -1,0 +1,4 @@
+'FiveSeedForest.ivy_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_close' depends on axioms: [propext, Classical.choice, Quot.sound]

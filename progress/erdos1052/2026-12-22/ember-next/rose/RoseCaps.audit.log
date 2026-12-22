@@ -1,0 +1,5 @@
+'FiveSeedForest.rose_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rose_close' depends on axioms: [propext]
+'FiveSeedForest.rose_low_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rose_up_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rose_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

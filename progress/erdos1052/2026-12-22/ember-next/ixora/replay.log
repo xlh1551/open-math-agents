@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+IxoraCheck verified
+IxoraWord verified
+IxoraSplit verified
+IxoraLow verified
+IxoraLift verified
+IxoraHigh verified
+IxoraWidth verified
+IxoraEven verified
+IxoraIndex verified
+IxoraExclude verified
+10:21:28 IxoraGain
+10:21:33 IxoraOffset
+12 modules and 21 theorem reports checked
+All reports checked

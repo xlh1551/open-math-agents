@@ -1,0 +1,2 @@
+'FiveSeedForest.winter_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.winter_clip' depends on axioms: [propext, Classical.choice, Quot.sound]

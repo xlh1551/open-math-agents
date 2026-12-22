@@ -1,0 +1,5 @@
+'FiveSeedForest.laurel_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_ratio' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,8 @@
+'FiveSeedForest.kale_s2' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_absolute' depends on axioms: [propext]
+'FiveSeedForest.kale_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kale_signed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kale_signed_mul' depends on axioms: [propext]
+'FiveSeedForest.kale_signed_add' depends on axioms: [propext]
+'FiveSeedForest.kale_first_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kale_tail_error' depends on axioms: [propext, Classical.choice, Quot.sound]

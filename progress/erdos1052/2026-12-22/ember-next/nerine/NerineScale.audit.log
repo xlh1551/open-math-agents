@@ -1,0 +1,2 @@
+'FiveSeedForest.nerine_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nerine_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

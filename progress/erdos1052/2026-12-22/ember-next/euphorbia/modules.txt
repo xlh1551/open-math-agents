@@ -1,0 +1,8 @@
+EuphorbiaMultiple
+EuphorbiaRun
+EuphorbiaOdd
+EuphorbiaEven
+EuphorbiaCut
+EuphorbiaConflict
+EuphorbiaRigid
+EuphorbiaSquare

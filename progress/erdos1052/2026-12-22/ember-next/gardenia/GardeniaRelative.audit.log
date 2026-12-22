@@ -1,0 +1,2 @@
+'FiveSeedForest.gardenia_power' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.gardenia_relative' depends on axioms: [propext, Classical.choice, Quot.sound]

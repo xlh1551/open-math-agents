@@ -1,0 +1,9 @@
+HeatherSize
+HeatherMultiplier
+HeatherRecord
+HeatherGain
+HeatherRational
+HeatherTable
+HeatherFinite
+HeatherSweep
+HeatherChoice

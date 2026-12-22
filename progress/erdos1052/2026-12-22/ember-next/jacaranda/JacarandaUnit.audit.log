@@ -1,0 +1,5 @@
+'FiveSeedForest.jacaranda_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_height' depends on axioms: [propext, Classical.choice, Quot.sound]

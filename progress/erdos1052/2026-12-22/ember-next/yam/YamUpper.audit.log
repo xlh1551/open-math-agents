@@ -1,0 +1,2 @@
+'FiveSeedForest.yam_upper_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yam_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

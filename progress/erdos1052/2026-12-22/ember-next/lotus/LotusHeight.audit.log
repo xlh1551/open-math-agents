@@ -1,0 +1,3 @@
+'FiveSeedForest.lotus_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lotus_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lotus_double' depends on axioms: [propext, Classical.choice, Quot.sound]

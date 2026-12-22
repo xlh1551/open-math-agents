@@ -1,0 +1,4 @@
+'FiveSeedForest.acacia_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

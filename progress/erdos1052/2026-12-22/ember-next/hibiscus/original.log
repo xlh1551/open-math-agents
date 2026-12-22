@@ -1,0 +1,35 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+01:26:47 HibiscusCubic
+01:26:53 HibiscusCube
+01:26:58 HibiscusDistinct
+01:27:02 HibiscusMod
+01:27:06 HibiscusScale
+01:27:10 HibiscusBand
+01:27:15 HibiscusLimit
+01:27:19 HibiscusGrid
+01:27:23 HibiscusStart
+01:27:30 HibiscusRanges
+01:27:48 HibiscusFinite
+01:27:53 HibiscusHeight
+01:28:01 HibiscusFifth
+01:28:06 HibiscusEven
+01:28:12 HibiscusLarge
+01:28:18 HibiscusArithmetic
+01:28:24 HibiscusDelta
+01:28:29 HibiscusPair
+01:28:33 HibiscusMulti
+01:28:38 HibiscusForest
+01:28:42 HibiscusTiny
+01:28:46 HibiscusExtra
+01:28:53 HibiscusStrict
+01:28:58 HibiscusSlow
+01:29:03 HibiscusEarly
+01:29:07 HibiscusClose
+01:29:13 HibiscusOnce
+01:29:18 HibiscusLower
+01:29:24 HibiscusAll
+01:29:28 HibiscusResidue
+01:29:33 HibiscusEquality
+01:29:36 HibiscusCandidate
+32 modules and 53 theorem reports checked
+All reports checked

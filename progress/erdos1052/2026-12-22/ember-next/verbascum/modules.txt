@@ -1,0 +1,7 @@
+VerbascumHalf
+VerbascumEdge
+VerbascumZero
+VerbascumWide
+VerbascumCombine
+VerbascumSides
+VerbascumBounds

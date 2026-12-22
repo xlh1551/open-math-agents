@@ -1,0 +1,2 @@
+'FiveSeedForest.dog_ginger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dog_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

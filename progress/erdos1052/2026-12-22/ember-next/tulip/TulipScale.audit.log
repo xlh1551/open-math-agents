@@ -1,0 +1,1 @@
+'FiveSeedForest.tulip_scale' depends on axioms: [propext, Quot.sound]

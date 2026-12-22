@@ -1,0 +1,4 @@
+'FiveSeedForest.qa_log' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.qa_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qa_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qa_six' depends on axioms: [propext]

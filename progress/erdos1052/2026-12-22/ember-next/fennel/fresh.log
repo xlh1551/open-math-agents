@@ -1,0 +1,16 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+06:13:55 FennelCheck
+06:14:18 FennelTable
+06:14:23 FennelHigh
+06:14:29 FennelBand
+06:14:34 FennelLow
+06:14:39 FennelWords
+06:14:45 FennelLarge
+06:15:02 FennelCut
+06:15:06 FennelQuotient
+06:15:12 FennelRun
+06:15:17 FennelData
+06:15:24 FennelExclude
+06:15:31 FennelSquare
+13 modules and 42 theorem reports checked
+All reports checked

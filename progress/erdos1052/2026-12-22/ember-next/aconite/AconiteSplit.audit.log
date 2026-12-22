@@ -1,0 +1,3 @@
+'FiveSeedForest.aconite_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aconite_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aconite_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

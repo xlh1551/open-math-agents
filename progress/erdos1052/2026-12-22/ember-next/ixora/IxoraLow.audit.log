@@ -1,0 +1,2 @@
+'FiveSeedForest.ixora_linear' depends on axioms: [propext]
+'FiveSeedForest.ixora_low' depends on axioms: [propext, Classical.choice, Quot.sound]

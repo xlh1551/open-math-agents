@@ -1,0 +1,3 @@
+'FiveSeedForest.yarrow_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yarrow_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yarrow_split' depends on axioms: [propext, Classical.choice, Quot.sound]

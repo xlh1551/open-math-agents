@@ -1,0 +1,4 @@
+'FiveSeedForest.vervain_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vervain_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vervain_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vervain_root' depends on axioms: [propext, Classical.choice, Quot.sound]

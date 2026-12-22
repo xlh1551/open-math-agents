@@ -1,0 +1,28 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+02:26:07 LantanaRun
+02:26:17 LantanaGap
+02:26:25 LantanaParent
+02:26:34 LantanaSquare
+02:26:42 LantanaError
+02:26:49 LantanaHigh
+02:26:55 LantanaLow
+02:27:03 LantanaUnique
+02:27:12 LantanaBand
+02:27:19 LantanaShift
+02:27:28 LantanaPower
+02:27:37 LantanaCutoff
+02:27:46 LantanaPositive
+02:27:54 LantanaMinus
+02:28:02 LantanaNegative
+02:28:09 LantanaExclude
+02:28:16 LantanaFive
+02:28:24 LantanaShape
+02:28:32 LantanaPhase
+02:28:45 LantanaRoom
+02:28:54 LantanaBalance
+02:29:01 LantanaFrame
+02:29:09 LantanaBoth
+02:29:22 LantanaData
+02:29:32 LantanaRange
+25 modules and 43 theorem reports checked
+All reports checked

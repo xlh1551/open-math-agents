@@ -1,0 +1,2 @@
+'FiveSeedForest.sedge_small' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sedge_scaled' depends on axioms: [propext, Quot.sound]

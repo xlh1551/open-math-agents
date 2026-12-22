@@ -1,0 +1,3 @@
+'FiveSeedForest.mu_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mu_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mu_sweet' depends on axioms: [propext, Classical.choice, Quot.sound]

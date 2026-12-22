@@ -1,0 +1,2 @@
+'FiveSeedForest.quill_product' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.quill_deficit' depends on axioms: [propext, Quot.sound]

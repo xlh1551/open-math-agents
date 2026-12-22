@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+work=$(mktemp -d "${TMPDIR:-/tmp}/aspen-lantana.XXXXXXXX")
+echo "Fresh build in $work"
+for folder in aspen-portable beech holly ivy linden sorrel acacia laurel magnolia nettle oleander peony rose sage thyme ulex violet wattle xyris yarrow zinnia aralia bay camellia dahlia edelweiss fern gardenia hibiscus iris jade kalmia lantana; do
+  (cd "../$folder" && sha256sum -c --status SHA256SUMS)
+  if [[ $folder == camellia && ${CAMELLIA_FULL_UPSTREAM:-0} != 1 ]]; then
+    mkdir "$work/upstream"
+    tar -xJf ../camellia/portable-base.tar.xz -C "$work/upstream"
+    (cd "$work/upstream" && sha256sum -c --status SOURCES && bash build.sh)
+    export LEAN_PATH="$work/upstream:$LEAN_PATH"
+  fi
+  (cd "../$folder" && bash replay.sh "$work/$folder")
+  export LEAN_PATH="$work/$folder:$LEAN_PATH"
+done

@@ -1,0 +1,5 @@
+'FiveSeedForest.lilac_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lilac_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lilac_top' does not depend on any axioms
+'FiveSeedForest.lilac_forbid' does not depend on any axioms
+'FiveSeedForest.lilac_pair' does not depend on any axioms

@@ -1,0 +1,4 @@
+'FiveSeedForest.violet_read_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.violet_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.violet_set_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.violet_set_small' depends on axioms: [propext, Classical.choice, Quot.sound]

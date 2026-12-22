@@ -1,0 +1,2 @@
+'FiveSeedForest.edel_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

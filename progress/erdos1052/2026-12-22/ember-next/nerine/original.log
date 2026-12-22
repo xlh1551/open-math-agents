@@ -1,0 +1,24 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+02:50:37 NerineBase
+02:50:47 NerineShape
+02:50:59 NerinePartner
+02:51:07 NerineDistance
+02:51:18 NerinePeriod
+02:51:27 NerineSingle
+02:51:38 NerineScale
+02:51:49 NerineMax
+02:51:58 NerinePrefix
+02:52:07 NerineQuotient
+02:52:17 NerineHigh
+02:52:27 NerineRead
+02:52:35 NerineMiddle
+02:52:46 NerineWide
+02:52:57 NerineGain
+02:53:05 NerineExtra
+02:53:15 NerineForest
+02:53:37 NerineMixed
+02:53:48 NerineSmall
+02:53:59 NerineData
+02:54:09 NerineFailure
+21 modules and 39 theorem reports checked
+All reports checked

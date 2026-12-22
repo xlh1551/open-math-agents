@@ -1,0 +1,4 @@
+'FiveSeedForest.beech_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_block' depends on axioms: [propext, Classical.choice, Quot.sound]

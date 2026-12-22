@@ -1,0 +1,2 @@
+'FiveSeedForest.lb_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lb_abs' depends on axioms: [propext]

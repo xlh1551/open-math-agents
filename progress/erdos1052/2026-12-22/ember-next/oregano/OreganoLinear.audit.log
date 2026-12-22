@@ -1,0 +1,3 @@
+'FiveSeedForest.oregano_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.oregano_quadratic_cost' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.oregano_constant' depends on axioms: [propext, Quot.sound]

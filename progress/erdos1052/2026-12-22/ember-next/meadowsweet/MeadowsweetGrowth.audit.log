@@ -1,0 +1,3 @@
+'FiveSeedForest.meadow_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.meadow_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.meadow_bits' depends on axioms: [propext, Classical.choice, Quot.sound]

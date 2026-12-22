@@ -1,0 +1,3 @@
+'FiveSeedForest.crocus_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crocus_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crocus_det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.kna_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kna_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]

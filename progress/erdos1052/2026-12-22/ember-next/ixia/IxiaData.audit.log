@@ -1,0 +1,3 @@
+'FiveSeedForest.ixia_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixia_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixia_dmod' depends on axioms: [propext, Classical.choice, Quot.sound]

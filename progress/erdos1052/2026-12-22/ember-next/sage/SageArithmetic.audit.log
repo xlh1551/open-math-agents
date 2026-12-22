@@ -1,0 +1,3 @@
+'FiveSeedForest.sage_qscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sage_qcap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sage_delta' depends on axioms: [propext, Classical.choice, Quot.sound]

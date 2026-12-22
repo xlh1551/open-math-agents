@@ -1,0 +1,2 @@
+'FiveSeedForest.hb_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hb_near' depends on axioms: [propext, Classical.choice, Quot.sound]

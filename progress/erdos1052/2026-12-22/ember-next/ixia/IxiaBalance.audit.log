@@ -1,0 +1,2 @@
+'FiveSeedForest.ixia_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixia_equal_small' depends on axioms: [propext, Classical.choice, Quot.sound]

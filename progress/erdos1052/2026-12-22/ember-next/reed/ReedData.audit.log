@@ -1,0 +1,2 @@
+'FiveSeedForest.reed_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.reed_height' depends on axioms: [propext, Classical.choice, Quot.sound]

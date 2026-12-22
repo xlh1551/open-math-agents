@@ -1,0 +1,3 @@
+'FiveSeedForest.imp_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.imp_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.imp_minus' depends on axioms: [propext, Classical.choice, Quot.sound]

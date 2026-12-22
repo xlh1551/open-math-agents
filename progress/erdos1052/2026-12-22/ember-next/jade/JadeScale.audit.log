@@ -1,0 +1,3 @@
+'FiveSeedForest.jade_scale' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.jade_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jade_small_mod' depends on axioms: [propext, Classical.choice, Quot.sound]

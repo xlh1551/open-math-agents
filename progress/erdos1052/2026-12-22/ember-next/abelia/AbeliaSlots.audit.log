@@ -1,0 +1,3 @@
+'FiveSeedForest.ab_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ab_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ab_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

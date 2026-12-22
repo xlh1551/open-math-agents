@@ -1,0 +1,3 @@
+'FiveSeedForest.xanthium_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xanthium_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xanthium_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]

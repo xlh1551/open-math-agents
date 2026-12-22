@@ -1,0 +1,12 @@
+UmberChoose
+UmberPrime
+UmberRough
+UmberSplit
+UmberDivisors
+UmberMultiples
+UmberCover
+UmberCount
+UmberGrowth
+UmberCut
+UmberPairs
+UmberGlobal

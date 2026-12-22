@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+05:45:35 DillCheck
+05:45:40 DillRows
+05:46:00 DillLast
+05:46:10 DillTail
+05:46:15 DillTrial
+05:46:19 DillWord
+05:46:24 DillOdd
+05:46:29 DillTable
+05:46:34 DillData
+05:46:40 DillEndpoint
+10 modules and 28 theorem reports checked
+All reports checked

@@ -1,0 +1,19 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ElderResidue verified
+ElderData verified
+ElderSize verified
+ElderTable verified
+ElderFinite verified
+ElderEven verified
+ElderBlocks verified
+ElderUnique verified
+ElderShape verified
+ElderHit verified
+ElderPlus verified
+ElderLift verified
+ElderMinus verified
+ElderRange verified
+ElderGrowth verified
+09:51:55 ElderResult
+16 modules and 44 theorem reports checked
+All reports checked

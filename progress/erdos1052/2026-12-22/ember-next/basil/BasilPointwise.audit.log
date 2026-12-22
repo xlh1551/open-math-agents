@@ -1,0 +1,2 @@
+'FiveSeedForest.basil_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.basil_height' depends on axioms: [propext, Classical.choice, Quot.sound]

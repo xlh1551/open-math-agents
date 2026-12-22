@@ -1,0 +1,2 @@
+'FiveSeedForest.pansy_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pansy_last' depends on axioms: [propext, Quot.sound]

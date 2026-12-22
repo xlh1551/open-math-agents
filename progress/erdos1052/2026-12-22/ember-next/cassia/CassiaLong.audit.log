@@ -1,0 +1,3 @@
+'FiveSeedForest.cassia_start_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cassia_middle_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cassia_long' depends on axioms: [propext, Classical.choice, Quot.sound]

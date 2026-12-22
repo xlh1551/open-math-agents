@@ -1,0 +1,19 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+03:12:31 PoppyBlocks
+03:12:39 PoppyStrip
+03:12:45 PoppyWords
+03:12:58 PoppyWord
+03:13:06 PoppyGap
+03:13:14 PoppySquare
+03:13:21 PoppyRecord
+03:13:28 PoppyCompare
+03:13:36 PoppyUnique
+03:13:42 PoppyBuild
+03:14:00 PoppyData
+03:14:10 PoppyCount
+03:14:19 PoppyPairs
+03:14:27 PoppyPower
+03:14:33 PoppyDensity
+03:14:40 PoppyGlobal
+16 modules and 37 theorem reports checked
+All reports checked

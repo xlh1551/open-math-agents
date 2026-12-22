@@ -1,0 +1,3 @@
+'FiveSeedForest.zelk_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zelk_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zelk_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

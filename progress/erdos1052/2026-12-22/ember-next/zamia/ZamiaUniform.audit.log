@@ -1,0 +1,3 @@
+'FiveSeedForest.zamia_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_banach' depends on axioms: [propext, Classical.choice, Quot.sound]

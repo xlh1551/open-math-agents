@@ -1,0 +1,12 @@
+SnowdropRate
+SnowdropShape
+SnowdropWindows
+SnowdropRatio
+SnowdropRecord
+SnowdropBound
+SnowdropSigned
+SnowdropOffset
+SnowdropWidth
+SnowdropThreshold
+SnowdropPrime
+SnowdropHeight

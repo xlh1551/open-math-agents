@@ -1,0 +1,3 @@
+'FiveSeedForest.sedge_four' depends on axioms: [propext]
+'FiveSeedForest.sedge_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sedge_root_four' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.daffodil_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.daffodil_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.daffodil_complement' depends on axioms: [propext, Quot.sound]

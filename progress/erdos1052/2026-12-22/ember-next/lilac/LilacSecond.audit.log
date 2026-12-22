@@ -1,0 +1,2 @@
+'FiveSeedForest.lilac_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lilac_second' depends on axioms: [propext, Classical.choice, Quot.sound]

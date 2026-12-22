@@ -1,0 +1,3 @@
+'FiveSeedForest.kale_normalize' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kale_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

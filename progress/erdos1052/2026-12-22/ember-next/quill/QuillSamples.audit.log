@@ -1,0 +1,3 @@
+'FiveSeedForest.quill_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_words' depends on axioms: [propext, Classical.choice, Quot.sound]

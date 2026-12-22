@@ -1,0 +1,3 @@
+'FiveSeedForest.pet_index' depends on axioms: [propext]
+'FiveSeedForest.pet_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pet_middle' depends on axioms: [propext, Classical.choice, Quot.sound]

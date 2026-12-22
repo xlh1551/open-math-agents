@@ -1,0 +1,3 @@
+'FiveSeedForest.aster_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.aster_cutoff' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.aster_rough' depends on axioms: [propext, Classical.choice, Quot.sound]

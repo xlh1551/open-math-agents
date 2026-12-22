@@ -1,0 +1,3 @@
+'FiveSeedForest.eust_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eust_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eust_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

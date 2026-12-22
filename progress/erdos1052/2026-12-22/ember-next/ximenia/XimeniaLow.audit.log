@@ -1,0 +1,2 @@
+'FiveSeedForest.xm_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xm_low' depends on axioms: [propext, Classical.choice, Quot.sound]

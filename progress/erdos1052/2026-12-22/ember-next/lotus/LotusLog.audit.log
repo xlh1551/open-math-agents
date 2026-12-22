@@ -1,0 +1,3 @@
+'FiveSeedForest.lotus_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lotus_primorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lotus_nogap' depends on axioms: [propext, Classical.choice, Quot.sound]

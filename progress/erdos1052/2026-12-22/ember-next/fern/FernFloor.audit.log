@@ -1,0 +1,3 @@
+'FiveSeedForest.fern_low_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fern_eight' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.fern_lower_disc' depends on axioms: [propext, Classical.choice, Quot.sound]

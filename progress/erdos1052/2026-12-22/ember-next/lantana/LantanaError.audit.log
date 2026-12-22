@@ -1,0 +1,2 @@
+'FiveSeedForest.lantana_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lantana_transfer' depends on axioms: [propext]

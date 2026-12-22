@@ -1,0 +1,2 @@
+'FiveSeedForest.marigold_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.marigold_main' depends on axioms: [propext]

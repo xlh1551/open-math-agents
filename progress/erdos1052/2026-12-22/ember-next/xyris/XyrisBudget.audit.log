@@ -1,0 +1,2 @@
+'FiveSeedForest.xyris_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xyris_width' depends on axioms: [propext, Classical.choice, Quot.sound]

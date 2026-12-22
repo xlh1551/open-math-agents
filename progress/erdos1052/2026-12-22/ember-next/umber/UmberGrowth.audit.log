@@ -1,0 +1,2 @@
+'FiveSeedForest.umber_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.umber_cutoff' depends on axioms: [propext, Quot.sound]

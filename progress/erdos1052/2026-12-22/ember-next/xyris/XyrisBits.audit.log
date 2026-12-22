@@ -1,0 +1,6 @@
+'FiveSeedForest.xyris_zero' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xyris_even' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xyris_odd' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xyris_pow' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xyris_succ' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xyris_add' depends on axioms: [propext, Quot.sound]

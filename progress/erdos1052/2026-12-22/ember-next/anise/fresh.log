@@ -1,0 +1,24 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+AniseBasics verified
+AniseDyadic verified
+AniseSquare verified
+AniseDecompose verified
+AniseFirst verified
+AniseDivisors verified
+AnisePair verified
+AniseProduct verified
+AniseSecond verified
+AniseBound verified
+05:11:07 AniseOrder
+05:11:12 AniseMultiples
+05:11:16 AniseAverage
+05:11:21 AniseGaps
+05:11:26 AniseCutoff
+05:11:31 AniseCount
+05:11:37 AniseChoose
+05:11:42 AnisePrimes
+05:11:49 AniseZero
+05:11:54 AniseOriginal
+05:11:59 AniseThreshold
+21 modules and 51 theorem reports checked
+All reports checked

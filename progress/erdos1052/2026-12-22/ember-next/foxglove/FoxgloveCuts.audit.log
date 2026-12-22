@@ -1,0 +1,2 @@
+'FiveSeedForest.fox_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fox_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+GingerData
+GingerValue
+GingerLift
+GingerNear
+GingerPrime
+GingerResidue

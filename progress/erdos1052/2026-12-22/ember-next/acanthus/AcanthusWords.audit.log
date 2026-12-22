@@ -1,0 +1,4 @@
+'FiveSeedForest.ac_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ac_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ac_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ac_changes' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+/dev/shm/reed-index.ltJyjM0Q
+'FiveSeedForest.seven_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.seven_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.seven_composite' depends on axioms: [propext, Classical.choice, Quot.sound]

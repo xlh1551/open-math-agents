@@ -1,0 +1,2 @@
+'FiveSeedForest.ixora_table' depends on axioms: [propext]
+'FiveSeedForest.ixora_check' depends on axioms: [propext, Classical.choice, Quot.sound]

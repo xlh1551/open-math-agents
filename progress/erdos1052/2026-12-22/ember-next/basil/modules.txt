@@ -1,0 +1,10 @@
+BasilPower
+BasilFermat
+BasilFirst
+BasilNext
+BasilMiddle
+BasilLater
+BasilLast
+BasilTable
+BasilSieve
+BasilPointwise

@@ -1,0 +1,5 @@
+'FiveSeedForest.pl_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pl_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pl_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pl_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pl_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

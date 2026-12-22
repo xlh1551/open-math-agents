@@ -1,0 +1,2 @@
+'FiveSeedForest.salvia_table' depends on axioms: [propext]
+'FiveSeedForest.salvia_word' depends on axioms: [propext, Quot.sound]

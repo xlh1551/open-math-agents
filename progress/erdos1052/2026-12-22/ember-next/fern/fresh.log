@@ -1,0 +1,29 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+00:54:11 FernBound
+00:54:18 FernRun
+00:54:22 FernEnd
+00:54:27 FernTerminal
+00:54:31 FernInterval
+00:54:36 FernFloor
+00:54:42 FernLower
+00:54:48 FernResidue
+00:54:52 FernUpper
+00:54:58 FernSingle
+00:55:01 FernPair
+00:55:06 FernCases
+00:55:12 FernForest
+00:55:17 FernLift
+00:55:21 FernRoom
+00:55:25 FernHit
+00:55:29 FernGrowth
+00:55:33 FernCount
+00:55:38 FernDigits
+00:55:47 FernFinite
+00:55:53 FernExclude
+00:56:01 FernGap
+00:56:06 FernSharp
+00:56:14 FernIvy
+00:56:19 FernDecode
+00:56:25 FernEdge
+26 modules and 56 theorem reports checked
+All reports checked

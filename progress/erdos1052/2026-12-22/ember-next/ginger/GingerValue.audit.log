@@ -1,0 +1,3 @@
+'FiveSeedForest.ginger_value' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ginger_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ginger_height_code' depends on axioms: [propext, Classical.choice, Quot.sound]

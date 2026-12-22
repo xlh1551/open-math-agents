@@ -1,0 +1,3 @@
+'FiveSeedForest.kunzea_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kunzea_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kunzea_word' depends on axioms: [propext, Classical.choice, Quot.sound]

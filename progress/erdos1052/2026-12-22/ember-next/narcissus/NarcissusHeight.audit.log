@@ -1,0 +1,2 @@
+'FiveSeedForest.narcissus_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.narcissus_height' depends on axioms: [propext, Classical.choice, Quot.sound]

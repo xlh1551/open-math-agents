@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+BasilPower verified
+BasilFermat verified
+BasilFirst verified
+BasilNext verified
+BasilMiddle verified
+BasilLater verified
+BasilLast verified
+05:17:38 BasilTable
+05:17:44 BasilSieve
+05:17:50 BasilPointwise
+10 modules and 24 theorem reports checked
+All reports checked

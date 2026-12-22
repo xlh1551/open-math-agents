@@ -1,0 +1,3 @@
+'FiveSeedForest.nolana_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nolana_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nolana_triple' depends on axioms: [propext, Classical.choice, Quot.sound]

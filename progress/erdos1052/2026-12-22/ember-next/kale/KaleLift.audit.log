@@ -1,0 +1,3 @@
+'FiveSeedForest.kale_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kale_actual' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kale_odd' depends on axioms: [propext, Quot.sound]

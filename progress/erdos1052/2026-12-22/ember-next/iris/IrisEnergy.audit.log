@@ -1,0 +1,3 @@
+'FiveSeedForest.iris_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.iris_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.iris_start' depends on axioms: [propext, Classical.choice, Quot.sound]

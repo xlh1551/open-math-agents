@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+KerriaFactor verified
+KerriaGap verified
+KerriaProduct verified
+KerriaUniform verified
+KerriaFamily verified
+KerriaQuadratic verified
+KerriaCRT verified
+KerriaCodes verified
+07:07:39 KerriaCount
+07:07:43 KerriaUnbounded
+10 modules and 25 theorem reports checked
+All reports checked

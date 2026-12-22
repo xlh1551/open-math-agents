@@ -1,0 +1,2 @@
+'FiveSeedForest.tansy_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tansy_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

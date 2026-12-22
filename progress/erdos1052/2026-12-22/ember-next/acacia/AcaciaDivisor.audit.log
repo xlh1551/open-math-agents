@@ -1,0 +1,3 @@
+'FiveSeedForest.acacia_from_aspen' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.acacia_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

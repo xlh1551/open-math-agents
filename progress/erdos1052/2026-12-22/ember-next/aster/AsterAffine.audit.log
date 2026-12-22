@@ -1,0 +1,2 @@
+'FiveSeedForest.aster_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aster_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

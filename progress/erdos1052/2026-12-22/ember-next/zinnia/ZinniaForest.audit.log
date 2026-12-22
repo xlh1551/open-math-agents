@@ -1,0 +1,3 @@
+'FiveSeedForest.zinnia_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.yucca_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yucca_legal' depends on axioms: [propext, Classical.choice, Quot.sound]

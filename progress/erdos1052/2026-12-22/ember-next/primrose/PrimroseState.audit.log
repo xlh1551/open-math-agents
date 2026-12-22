@@ -1,0 +1,2 @@
+'FiveSeedForest.primrose_coprime' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.primrose_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

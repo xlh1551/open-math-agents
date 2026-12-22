@@ -1,0 +1,3 @@
+'FiveSeedForest.imp_eight_lower' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.imp_eight_upper' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.imp_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]

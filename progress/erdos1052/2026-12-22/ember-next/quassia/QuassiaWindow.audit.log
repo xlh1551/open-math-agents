@@ -1,0 +1,3 @@
+'FiveSeedForest.qa_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qa_floor' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.qa_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

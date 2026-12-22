@@ -1,0 +1,2 @@
+'FiveSeedForest.jacaranda_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_wagstaff' depends on axioms: [propext, Classical.choice, Quot.sound]

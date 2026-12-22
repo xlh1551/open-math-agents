@@ -1,0 +1,2 @@
+'FiveSeedForest.quercus_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quercus_quill' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.yp_ident' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.yp_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yp_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

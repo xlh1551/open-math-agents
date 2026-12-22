@@ -1,0 +1,2 @@
+'FiveSeedForest.redbud_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.redbud_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

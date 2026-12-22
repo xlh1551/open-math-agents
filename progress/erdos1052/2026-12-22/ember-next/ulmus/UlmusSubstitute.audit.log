@@ -1,0 +1,2 @@
+'FiveSeedForest.ulmus_substitute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulmus_horner' depends on axioms: [propext, Classical.choice, Quot.sound]

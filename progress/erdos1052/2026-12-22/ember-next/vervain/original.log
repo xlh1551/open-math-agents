@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+04:15:58 VervainSide
+04:16:09 VervainDivisor
+04:16:19 VervainTransfer
+04:16:29 VervainGap
+04:16:40 VervainFactor
+04:16:50 VervainDensity
+04:17:01 VervainGrowth
+04:17:10 VervainCut
+04:17:19 VervainPower
+04:17:29 VervainUniform
+04:17:37 VervainHeight
+04:17:47 VervainUnique
+04:17:57 VervainPairs
+04:18:06 VervainLog
+04:18:15 VervainCount
+15 modules and 39 theorem reports checked
+All reports checked

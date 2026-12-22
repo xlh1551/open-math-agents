@@ -1,0 +1,4 @@
+'FiveSeedForest.yellow_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_early_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_late_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_sum' depends on axioms: [propext, Quot.sound]

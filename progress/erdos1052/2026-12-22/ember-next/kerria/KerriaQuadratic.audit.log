@@ -1,0 +1,3 @@
+'FiveSeedForest.kerria_mp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+CrocusIdentity
+CrocusSize
+CrocusNonzero
+CrocusCancel
+CrocusCut
+CrocusBound
+CrocusBase
+CrocusNormalize
+CrocusEstimate
+CrocusStrip
+CrocusSigned
+CrocusSide
+CrocusFailure
+CrocusPeriod
+CrocusRemainder
+CrocusResult

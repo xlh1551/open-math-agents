@@ -1,0 +1,3 @@
+'FiveSeedForest.calendula_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.calendula_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.calendula_height' depends on axioms: [propext, Classical.choice, Quot.sound]

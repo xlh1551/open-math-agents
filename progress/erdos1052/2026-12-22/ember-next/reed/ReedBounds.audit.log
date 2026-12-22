@@ -1,0 +1,3 @@
+'FiveSeedForest.reed_small' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.reed_strict' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.reed_limit' depends on axioms: [propext]

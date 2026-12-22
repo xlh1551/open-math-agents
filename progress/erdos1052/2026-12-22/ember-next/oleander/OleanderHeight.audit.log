@@ -1,0 +1,3 @@
+'FiveSeedForest.oleander_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.oleander_height_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.oleander_height' depends on axioms: [propext, Classical.choice, Quot.sound]

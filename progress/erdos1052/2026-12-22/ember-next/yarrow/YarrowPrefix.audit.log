@@ -1,0 +1,3 @@
+'FiveSeedForest.yarrow_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yarrow_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yarrow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

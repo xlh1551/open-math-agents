@@ -1,0 +1,4 @@
+'FiveSeedForest.ac_bit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ac_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ac_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ac_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

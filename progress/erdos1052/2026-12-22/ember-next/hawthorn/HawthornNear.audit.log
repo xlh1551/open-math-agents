@@ -1,0 +1,2 @@
+'FiveSeedForest.haw_low_square' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.haw_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

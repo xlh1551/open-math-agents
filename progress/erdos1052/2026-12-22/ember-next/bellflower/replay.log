@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+BellflowerScale verified
+BellflowerRoots verified
+BellflowerCompare verified
+BellflowerPrefix verified
+BellflowerSquare verified
+BellflowerMiddle verified
+BellflowerResidue verified
+BellflowerEstimate verified
+BellflowerBound verified
+14:14:58 BellflowerHeight
+10 modules and 23 theorem reports checked
+All reports checked

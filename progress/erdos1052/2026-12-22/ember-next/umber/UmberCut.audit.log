@@ -1,0 +1,3 @@
+'FiveSeedForest.umber_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.umber_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.umber_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

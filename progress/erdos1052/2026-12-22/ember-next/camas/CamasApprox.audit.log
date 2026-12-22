@@ -1,0 +1,2 @@
+'FiveSeedForest.cm_residue' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cm_small' depends on axioms: [propext, Classical.choice, Quot.sound]

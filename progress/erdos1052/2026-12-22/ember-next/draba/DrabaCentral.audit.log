@@ -1,0 +1,3 @@
+'FiveSeedForest.dr_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dr_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dr_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

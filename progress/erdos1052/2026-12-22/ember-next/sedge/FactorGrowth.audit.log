@@ -1,0 +1,4 @@
+'FiveSeedForest.factor_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.factor_growth_five' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.factor_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.factor_second' depends on axioms: [propext, Classical.choice, Quot.sound]

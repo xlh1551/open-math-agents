@@ -1,0 +1,2 @@
+'FiveSeedForest.larkspur_major' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.larkspur_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

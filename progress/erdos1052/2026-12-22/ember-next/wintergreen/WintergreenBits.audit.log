@@ -1,0 +1,4 @@
+'FiveSeedForest.winter_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.winter_225' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.winter_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.winter_power' depends on axioms: [propext, Classical.choice, Quot.sound]

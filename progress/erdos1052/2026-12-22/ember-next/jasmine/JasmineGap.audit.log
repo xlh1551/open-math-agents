@@ -1,0 +1,3 @@
+'FiveSeedForest.jasmine_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jasmine_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jasmine_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

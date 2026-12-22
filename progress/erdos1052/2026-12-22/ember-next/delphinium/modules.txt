@@ -1,0 +1,11 @@
+DelphiniumPrefix
+DelphiniumRead
+DelphiniumData
+DelphiniumOdd
+DelphiniumCompare
+DelphiniumTwo
+DelphiniumRun
+DelphiniumBits
+DelphiniumReduction
+DelphiniumRoot
+DelphiniumTop

@@ -1,0 +1,17 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+06:01:01 EndiveCheck
+06:01:13 EndiveTable
+06:01:24 EndiveLiftCheck
+06:01:42 EndiveLift
+06:02:00 EndiveSuffix
+06:02:46 EndiveHigh
+06:02:56 EndiveBand
+06:03:05 EndiveLow
+06:03:14 EndiveCases
+06:03:24 EndiveData
+06:03:36 EndiveWidth
+06:03:45 EndiveSixteen
+06:04:18 EndiveGain
+06:04:28 EndiveSquare
+14 modules and 25 theorem reports checked
+All reports checked

@@ -1,0 +1,3 @@
+'FiveSeedForest.myrtle_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.myrtle_g' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.myrtle_product' depends on axioms: [propext, Classical.choice, Quot.sound]

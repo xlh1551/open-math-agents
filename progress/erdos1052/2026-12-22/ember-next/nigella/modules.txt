@@ -1,0 +1,4 @@
+NigellaPowers
+NigellaSlack
+NigellaRatio
+NigellaData

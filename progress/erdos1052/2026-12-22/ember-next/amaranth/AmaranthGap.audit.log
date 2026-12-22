@@ -1,0 +1,3 @@
+'FiveSeedForest.amaranth_gap_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amaranth_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amaranth_gap_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

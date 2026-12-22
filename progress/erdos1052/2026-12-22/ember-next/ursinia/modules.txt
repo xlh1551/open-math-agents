@@ -1,0 +1,10 @@
+UrsiniaGap
+UrsiniaNibble
+UrsiniaSeven
+UrsiniaPrefix
+UrsiniaRun
+UrsiniaSize
+UrsiniaBand
+UrsiniaDeficit
+UrsiniaPosition
+UrsiniaWidth

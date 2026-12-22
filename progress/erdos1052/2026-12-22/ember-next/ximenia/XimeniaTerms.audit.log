@@ -1,0 +1,2 @@
+'FiveSeedForest.xm_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xm_count' depends on axioms: [propext, Classical.choice, Quot.sound]

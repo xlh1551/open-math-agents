@@ -1,0 +1,4 @@
+'FiveSeedForest.edel_unfold' depends on axioms: [propext]
+'FiveSeedForest.edel_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_path' depends on axioms: [propext, Classical.choice, Quot.sound]

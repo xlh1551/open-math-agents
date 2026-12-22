@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+EdelTable verified
+EdelPath verified
+EdelWords verified
+EdelCover verified
+EdelCount verified
+EdelRead verified
+EdelExtra verified
+EdelEstimate verified
+EdelCard verified
+EdelBand verified
+EdelSides verified
+EdelFailure verified
+EdelForest verified
+EdelCandidate verified
+EdelUnion verified
+EdelPrefix verified
+EdelCumulative verified
+00:40:00 EdelGlobal
+00:40:05 EdelData
+19 modules and 54 theorem reports checked
+All reports checked

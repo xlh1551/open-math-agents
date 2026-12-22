@@ -1,0 +1,4 @@
+'FiveSeedForest.thyme_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thyme_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thyme_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thyme_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]

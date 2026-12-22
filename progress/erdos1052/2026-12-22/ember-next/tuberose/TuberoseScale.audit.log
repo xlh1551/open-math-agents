@@ -1,0 +1,2 @@
+'FiveSeedForest.tuberose_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tuberose_room' depends on axioms: [propext, Classical.choice, Quot.sound]

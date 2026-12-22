@@ -1,0 +1,2 @@
+'FiveSeedForest.crocus_y_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crocus_split' depends on axioms: [propext, Classical.choice, Quot.sound]

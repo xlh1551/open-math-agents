@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+00:40:19 EdelTable
+00:40:24 EdelPath
+00:40:28 EdelWords
+00:40:32 EdelCover
+00:40:36 EdelCount
+00:40:40 EdelRead
+00:40:47 EdelExtra
+00:40:51 EdelEstimate
+00:40:55 EdelCard
+00:40:59 EdelBand
+00:41:04 EdelSides
+00:41:08 EdelFailure
+00:41:11 EdelForest
+00:41:15 EdelCandidate
+00:41:19 EdelUnion
+00:41:23 EdelPrefix
+00:41:28 EdelCumulative
+00:41:32 EdelGlobal
+00:41:35 EdelData
+19 modules and 54 theorem reports checked
+All reports checked

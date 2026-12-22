@@ -1,0 +1,2 @@
+'FiveSeedForest.fern_pair_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fern_pair_test' depends on axioms: [propext, Quot.sound]

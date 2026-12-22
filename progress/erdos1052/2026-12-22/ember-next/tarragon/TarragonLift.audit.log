@@ -1,0 +1,2 @@
+'FiveSeedForest.tarragon_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tarragon_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

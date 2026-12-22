@@ -1,0 +1,3 @@
+'FiveSeedForest.rue_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rue_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.heather_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.heather_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.heather_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.quercus_scale' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.quercus_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quercus_charge' depends on axioms: [propext, Classical.choice, Quot.sound]

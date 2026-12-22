@@ -1,0 +1,4 @@
+'FiveSeedForest.aspen_size' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.aspen_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aspen_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aspen_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

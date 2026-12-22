@@ -1,0 +1,2 @@
+'FiveSeedForest.jacaranda_prime_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

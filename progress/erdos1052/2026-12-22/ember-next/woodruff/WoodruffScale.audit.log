@@ -1,0 +1,2 @@
+'FiveSeedForest.woodruff_scale' depends on axioms: [propext]
+'FiveSeedForest.woodruff_size' depends on axioms: [propext, Quot.sound]

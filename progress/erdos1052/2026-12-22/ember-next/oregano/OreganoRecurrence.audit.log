@@ -1,0 +1,2 @@
+'FiveSeedForest.oregano_powers' depends on axioms: [propext]
+'FiveSeedForest.oregano_recur' depends on axioms: [propext, Classical.choice, Quot.sound]

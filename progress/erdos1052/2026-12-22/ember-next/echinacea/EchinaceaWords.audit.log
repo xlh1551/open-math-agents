@@ -1,0 +1,3 @@
+'FiveSeedForest.eh_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eh_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eh_changes' depends on axioms: [propext, Classical.choice, Quot.sound]

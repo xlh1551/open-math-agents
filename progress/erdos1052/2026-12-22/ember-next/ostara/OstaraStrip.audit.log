@@ -1,0 +1,3 @@
+'FiveSeedForest.ostara_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ostara_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ostara_wide' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.rh_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rh_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rh_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

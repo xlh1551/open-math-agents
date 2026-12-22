@@ -1,0 +1,4 @@
+'FiveSeedForest.magnolia_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]

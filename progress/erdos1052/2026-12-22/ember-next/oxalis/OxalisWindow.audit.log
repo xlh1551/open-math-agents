@@ -1,0 +1,3 @@
+'FiveSeedForest.oxal_table' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.oxal_window' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.oxal_node' depends on axioms: [propext, Classical.choice, Quot.sound]

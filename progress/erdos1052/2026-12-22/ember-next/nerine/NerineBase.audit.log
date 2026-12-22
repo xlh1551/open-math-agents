@@ -1,0 +1,3 @@
+'FiveSeedForest.nerine_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nerine_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nerine_far' depends on axioms: [propext, Classical.choice, Quot.sound]

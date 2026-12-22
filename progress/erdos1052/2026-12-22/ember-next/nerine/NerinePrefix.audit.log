@@ -1,0 +1,4 @@
+'FiveSeedForest.nerine_fifteen' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.nerine_prefix' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.nerine_cycle' depends on axioms: [propext]
+'FiveSeedForest.nerine_cofactor' depends on axioms: [propext, Quot.sound]

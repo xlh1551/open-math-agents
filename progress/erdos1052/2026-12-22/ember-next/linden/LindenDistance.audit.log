@@ -1,0 +1,3 @@
+'FiveSeedForest.linden_scale_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.linden_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.linden_log_distance' depends on axioms: [propext, Classical.choice, Quot.sound]

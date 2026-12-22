@@ -1,0 +1,2 @@
+'FiveSeedForest.glad_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glad_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

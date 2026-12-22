@@ -1,0 +1,3 @@
+'FiveSeedForest.vervain_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vervain_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vervain_log_global' depends on axioms: [propext, Classical.choice, Quot.sound]

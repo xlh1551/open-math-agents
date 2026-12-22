@@ -1,0 +1,10 @@
+DillCheck
+DillRows
+DillLast
+DillTail
+DillTrial
+DillWord
+DillOdd
+DillTable
+DillData
+DillEndpoint

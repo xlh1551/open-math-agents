@@ -1,0 +1,2 @@
+'FiveSeedForest.osmanthus_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.osmanthus_order' depends on axioms: [propext, Classical.choice, Quot.sound]

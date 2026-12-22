@@ -1,0 +1,5 @@
+'FiveSeedForest.laurel_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_lower' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.laurel_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.laurel_error' depends on axioms: [propext, Quot.sound]

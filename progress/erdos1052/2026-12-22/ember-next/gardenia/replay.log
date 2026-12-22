@@ -1,0 +1,28 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+GardeniaOuter verified
+GardeniaRegion verified
+GardeniaStep verified
+GardeniaRun verified
+GardeniaWidth verified
+GardeniaInitial verified
+GardeniaLower verified
+GardeniaIvy verified
+GardeniaDivisor verified
+GardeniaUpper verified
+GardeniaForest verified
+GardeniaRelative verified
+GardeniaFailure verified
+GardeniaCandidate verified
+GardeniaTable verified
+GardeniaSieve verified
+GardeniaParent verified
+GardeniaLabels verified
+GardeniaPhase verified
+GardeniaHigh verified
+GardeniaEdge verified
+GardeniaEquality verified
+GardeniaTight verified
+01:07:13 GardeniaData
+01:07:18 GardeniaRange
+25 modules and 41 theorem reports checked
+All reports checked

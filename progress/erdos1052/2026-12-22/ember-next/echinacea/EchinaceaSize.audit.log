@@ -1,0 +1,3 @@
+'FiveSeedForest.eh_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eh_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eh_many' depends on axioms: [propext, Classical.choice, Quot.sound]

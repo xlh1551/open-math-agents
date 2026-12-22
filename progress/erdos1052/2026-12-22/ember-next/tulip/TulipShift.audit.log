@@ -1,0 +1,2 @@
+'FiveSeedForest.tulip_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tulip_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

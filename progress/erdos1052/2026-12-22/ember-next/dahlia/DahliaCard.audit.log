@@ -1,0 +1,3 @@
+'FiveSeedForest.dahlia_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dahlia_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dahlia_card' depends on axioms: [propext, Classical.choice, Quot.sound]

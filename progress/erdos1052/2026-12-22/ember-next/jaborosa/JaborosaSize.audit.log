@@ -1,0 +1,2 @@
+'FiveSeedForest.jb_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jb_size' depends on axioms: [propext, Classical.choice, Quot.sound]

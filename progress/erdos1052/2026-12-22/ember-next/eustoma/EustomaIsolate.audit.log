@@ -1,0 +1,3 @@
+'FiveSeedForest.eust_isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eust_clash' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.eust_low' depends on axioms: [propext, Classical.choice, Quot.sound]

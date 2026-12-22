@@ -1,0 +1,2 @@
+'FiveSeedForest.helio_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.helio_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

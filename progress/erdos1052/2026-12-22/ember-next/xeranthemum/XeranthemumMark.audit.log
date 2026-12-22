@@ -1,0 +1,3 @@
+'FiveSeedForest.xer_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xer_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xer_right' depends on axioms: [propext, Classical.choice, Quot.sound]

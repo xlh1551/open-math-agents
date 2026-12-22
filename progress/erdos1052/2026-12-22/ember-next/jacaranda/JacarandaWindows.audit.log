@@ -1,0 +1,3 @@
+'FiveSeedForest.jacaranda_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

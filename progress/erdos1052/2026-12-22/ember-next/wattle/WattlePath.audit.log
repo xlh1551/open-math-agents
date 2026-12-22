@@ -1,0 +1,4 @@
+'FiveSeedForest.wattle_state' depends on axioms: [propext]
+'FiveSeedForest.wattle_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wattle_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wattle_path' depends on axioms: [propext, Classical.choice, Quot.sound]

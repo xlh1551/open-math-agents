@@ -1,0 +1,3 @@
+'FiveSeedForest.dill_room' depends on axioms: [propext]
+'FiveSeedForest.dill_mod' depends on axioms: [propext]
+'FiveSeedForest.dill_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

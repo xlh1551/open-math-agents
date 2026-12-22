@@ -1,0 +1,4 @@
+'FiveSeedForest.thistle_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thistle_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thistle_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thistle_forbid' depends on axioms: [propext, Classical.choice, Quot.sound]

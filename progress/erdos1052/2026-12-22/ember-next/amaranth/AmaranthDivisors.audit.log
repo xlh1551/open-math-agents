@@ -1,0 +1,2 @@
+'FiveSeedForest.amaranth_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amaranth_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.ivy_phase' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ivy_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_small' depends on axioms: [propext, Classical.choice, Quot.sound]

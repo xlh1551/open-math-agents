@@ -1,0 +1,6 @@
+'FiveSeedForest.zamia_omit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zamia_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]

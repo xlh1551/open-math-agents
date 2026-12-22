@@ -1,0 +1,4 @@
+'FiveSeedForest.magnolia_wide_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_wide_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_wide_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_wide_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

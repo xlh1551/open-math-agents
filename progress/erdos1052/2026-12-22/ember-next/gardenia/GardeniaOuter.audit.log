@@ -1,0 +1,4 @@
+'FiveSeedForest.gardenia_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gardenia_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gardenia_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gardenia_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]

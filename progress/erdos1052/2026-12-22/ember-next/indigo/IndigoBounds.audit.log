@@ -1,0 +1,2 @@
+'FiveSeedForest.indigo_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.indigo_size' depends on axioms: [propext, Quot.sound]

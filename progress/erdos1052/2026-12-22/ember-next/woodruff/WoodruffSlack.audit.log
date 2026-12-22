@@ -1,0 +1,2 @@
+'FiveSeedForest.woodruff_large' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.woodruff_slack' depends on axioms: [propext, Quot.sound]

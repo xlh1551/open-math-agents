@@ -1,0 +1,2 @@
+'FiveSeedForest.kerria_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_split' depends on axioms: [propext, Classical.choice, Quot.sound]

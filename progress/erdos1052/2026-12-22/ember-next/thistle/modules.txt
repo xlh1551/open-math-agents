@@ -1,0 +1,10 @@
+ThistleTail
+ThistleSquare
+ThistleDigit
+ThistleBelow
+ThistleUnit
+ThistleRange
+ThistlePrefix
+ThistleInverse
+ThistleLimit
+ThistleWidth

@@ -1,0 +1,4 @@
+'FiveSeedForest.kerria_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+SennaCross
+SennaInterval
+SennaHalf
+SennaSquare
+SennaShape
+SennaExpansion
+SennaScale

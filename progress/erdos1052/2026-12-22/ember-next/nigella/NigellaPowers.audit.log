@@ -1,0 +1,4 @@
+'FiveSeedForest.ng_binom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ng_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ng_fraction' depends on axioms: [propext]
+'FiveSeedForest.ng_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.orchid_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.orchid_prime_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

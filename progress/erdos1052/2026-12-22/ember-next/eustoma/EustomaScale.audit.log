@@ -1,0 +1,3 @@
+'FiveSeedForest.eust_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eust_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eust_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

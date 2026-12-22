@@ -1,0 +1,5 @@
+'FiveSeedForest.quill_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_no_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_projection' depends on axioms: [propext, Classical.choice, Quot.sound]

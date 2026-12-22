@@ -1,0 +1,3 @@
+'FiveSeedForest.cassia_index_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cassia_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cassia_next' depends on axioms: [propext, Classical.choice, Quot.sound]

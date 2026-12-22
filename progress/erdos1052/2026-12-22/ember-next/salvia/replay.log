@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+SalviaBins verified
+SalviaExchange verified
+SalviaProgression verified
+SalviaDistinct verified
+SalviaWords verified
+SalviaBorrow verified
+SalviaAvoid verified
+16:54:24 SalviaDifference
+16:54:31 SalviaDigits
+16:54:39 SalviaSweep
+16:54:47 SalviaLimit
+11 modules and 15 theorem reports checked
+All reports checked

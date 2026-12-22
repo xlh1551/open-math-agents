@@ -1,0 +1,3 @@
+'FiveSeedForest.quinoa_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quinoa_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quinoa_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+JaborosaSize
+JaborosaIsolate
+JaborosaBound
+JaborosaWindow

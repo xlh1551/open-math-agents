@@ -1,0 +1,2 @@
+'FiveSeedForest.cassia_check' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cassia_span' depends on axioms: [propext, Quot.sound]

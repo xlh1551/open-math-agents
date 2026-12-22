@@ -1,0 +1,25 @@
+'FiveSeedForest.quill_next' does not depend on any axioms
+'FiveSeedForest.quill_rows_0' does not depend on any axioms
+'FiveSeedForest.quill_rows_1' does not depend on any axioms
+'FiveSeedForest.quill_rows_2' does not depend on any axioms
+'FiveSeedForest.quill_rows_3' does not depend on any axioms
+'FiveSeedForest.quill_rows_4' does not depend on any axioms
+'FiveSeedForest.quill_rows_5' does not depend on any axioms
+'FiveSeedForest.quill_rows_6' does not depend on any axioms
+'FiveSeedForest.quill_rows_7' does not depend on any axioms
+'FiveSeedForest.quill_rows_8' does not depend on any axioms
+'FiveSeedForest.quill_rows_9' does not depend on any axioms
+'FiveSeedForest.quill_rows_10' does not depend on any axioms
+'FiveSeedForest.quill_rows_11' does not depend on any axioms
+'FiveSeedForest.quill_rows_12' does not depend on any axioms
+'FiveSeedForest.quill_rows_13' does not depend on any axioms
+'FiveSeedForest.quill_rows_14' does not depend on any axioms
+'FiveSeedForest.quill_rows_15' does not depend on any axioms
+'FiveSeedForest.quill_rows_16' does not depend on any axioms
+'FiveSeedForest.quill_rows_17' does not depend on any axioms
+'FiveSeedForest.quill_rows' does not depend on any axioms
+'FiveSeedForest.quill_total_weight' does not depend on any axioms
+'FiveSeedForest.quill_chunk' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.quill_check' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.quill_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.iris_easy' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.iris_general' depends on axioms: [propext, Classical.choice, Quot.sound]

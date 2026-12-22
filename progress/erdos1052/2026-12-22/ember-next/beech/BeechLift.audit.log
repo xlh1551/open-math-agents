@@ -1,0 +1,3 @@
+'FiveSeedForest.beech_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.beech_first' depends on axioms: [propext, Classical.choice, Quot.sound]

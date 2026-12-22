@@ -1,0 +1,2 @@
+'FiveSeedForest.sweetpea_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sweetpea_low' depends on axioms: [propext, Classical.choice, Quot.sound]

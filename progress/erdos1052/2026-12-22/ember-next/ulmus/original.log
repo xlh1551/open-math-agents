@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+08:24:27 UlmusHorner
+08:24:40 UlmusProduct
+08:24:48 UlmusSeries
+08:24:57 UlmusEquation
+08:25:04 UlmusSolution
+08:25:12 UlmusHomogeneous
+08:25:19 UlmusSubstitute
+08:25:27 UlmusExpand
+08:25:34 UlmusDiagonal
+08:25:43 UlmusInterval
+08:25:50 UlmusEstimate
+08:25:58 UlmusCarry
+08:26:06 UlmusWindow
+08:26:14 UlmusBound
+08:26:22 UlmusQuadratic
+15 modules and 30 theorem reports checked
+All reports checked

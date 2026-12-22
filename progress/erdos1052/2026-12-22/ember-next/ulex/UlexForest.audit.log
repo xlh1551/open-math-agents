@@ -1,0 +1,2 @@
+'FiveSeedForest.ulex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulex_height' depends on axioms: [propext, Classical.choice, Quot.sound]

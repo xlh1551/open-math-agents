@@ -1,0 +1,1 @@
+'FiveSeedForest.wisteria_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]

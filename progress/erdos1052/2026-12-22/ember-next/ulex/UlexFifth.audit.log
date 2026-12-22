@@ -1,0 +1,2 @@
+'FiveSeedForest.ulex_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulex_path' depends on axioms: [propext, Classical.choice, Quot.sound]

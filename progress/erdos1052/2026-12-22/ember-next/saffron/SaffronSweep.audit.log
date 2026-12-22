@@ -1,0 +1,2 @@
+'FiveSeedForest.saffron_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.saffron_collision' depends on axioms: [propext, Classical.choice, Quot.sound]

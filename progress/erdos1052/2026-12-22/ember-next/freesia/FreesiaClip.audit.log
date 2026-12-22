@@ -1,0 +1,2 @@
+'FiveSeedForest.freesia_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.freesia_limit' depends on axioms: [propext]

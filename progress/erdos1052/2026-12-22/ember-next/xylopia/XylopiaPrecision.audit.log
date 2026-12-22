@@ -1,0 +1,3 @@
+'FiveSeedForest.xy_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xy_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xy_precision' depends on axioms: [propext, Classical.choice, Quot.sound]

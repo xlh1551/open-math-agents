@@ -1,0 +1,4 @@
+'FiveSeedForest.magnolia_wide_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_wide_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.magnolia_four' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.magnolia_factor' depends on axioms: [propext, Quot.sound]

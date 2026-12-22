@@ -1,0 +1,3 @@
+'FiveSeedForest.berberis_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.berberis_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.berberis_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

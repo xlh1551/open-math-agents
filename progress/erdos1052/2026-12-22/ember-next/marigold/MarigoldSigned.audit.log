@@ -1,0 +1,3 @@
+'FiveSeedForest.marigold_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.marigold_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.marigold_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.spirea_eight' depends on axioms: [propext]
+'FiveSeedForest.spirea_signed' depends on axioms: [propext, Classical.choice, Quot.sound]

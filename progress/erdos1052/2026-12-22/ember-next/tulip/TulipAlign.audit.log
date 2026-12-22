@@ -1,0 +1,2 @@
+'FiveSeedForest.tulip_align' depends on axioms: [propext]
+'FiveSeedForest.tulip_first' depends on axioms: [propext, Quot.sound]

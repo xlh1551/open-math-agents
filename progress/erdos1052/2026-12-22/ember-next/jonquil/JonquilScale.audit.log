@@ -1,0 +1,2 @@
+'FiveSeedForest.jon_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jon_close' depends on axioms: [propext, Classical.choice, Quot.sound]

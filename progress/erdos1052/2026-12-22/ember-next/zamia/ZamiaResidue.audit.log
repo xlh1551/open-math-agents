@@ -1,0 +1,3 @@
+'FiveSeedForest.zamia_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_six_step' depends on axioms: [propext, Classical.choice, Quot.sound]

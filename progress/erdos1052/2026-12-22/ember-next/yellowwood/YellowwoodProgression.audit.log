@@ -1,0 +1,3 @@
+'FiveSeedForest.yellow_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

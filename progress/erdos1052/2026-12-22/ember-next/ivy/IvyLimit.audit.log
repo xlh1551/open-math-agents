@@ -1,0 +1,2 @@
+'FiveSeedForest.ivy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ivy_large' depends on axioms: [propext, Quot.sound]

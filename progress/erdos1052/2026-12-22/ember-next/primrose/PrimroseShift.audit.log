@@ -1,0 +1,3 @@
+'FiveSeedForest.primrose_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.primrose_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.primrose_bits' depends on axioms: [propext, Quot.sound]

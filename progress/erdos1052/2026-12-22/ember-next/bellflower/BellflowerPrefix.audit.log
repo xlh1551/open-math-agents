@@ -1,0 +1,3 @@
+'FiveSeedForest.bell_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bell_even' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.bell_mod' depends on axioms: [propext, Quot.sound]

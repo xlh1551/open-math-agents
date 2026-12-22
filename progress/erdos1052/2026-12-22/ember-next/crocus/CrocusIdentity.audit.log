@@ -1,0 +1,3 @@
+'FiveSeedForest.crocus_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crocus_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crocus_order' depends on axioms: [propext, Classical.choice, Quot.sound]

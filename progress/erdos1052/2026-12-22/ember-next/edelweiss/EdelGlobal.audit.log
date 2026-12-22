@@ -1,0 +1,2 @@
+'FiveSeedForest.edel_global_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edel_global_wide' depends on axioms: [propext, Classical.choice, Quot.sound]

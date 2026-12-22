@@ -1,0 +1,3 @@
+'FiveSeedForest.delphinium_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.delphinium_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.delphinium_minus' depends on axioms: [propext]

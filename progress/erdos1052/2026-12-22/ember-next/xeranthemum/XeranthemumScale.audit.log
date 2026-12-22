@@ -1,0 +1,3 @@
+'FiveSeedForest.xer_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xer_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xer_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

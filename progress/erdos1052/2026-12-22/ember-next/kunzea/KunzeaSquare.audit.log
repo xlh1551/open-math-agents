@@ -1,0 +1,2 @@
+'FiveSeedForest.kunzea_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kunzea_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

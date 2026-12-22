@@ -1,0 +1,2 @@
+'FiveSeedForest.bell_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bell_equal' depends on axioms: [propext, Classical.choice, Quot.sound]

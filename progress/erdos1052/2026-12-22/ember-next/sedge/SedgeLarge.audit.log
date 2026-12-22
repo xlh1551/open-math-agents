@@ -1,0 +1,2 @@
+'FiveSeedForest.sedge_separate' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sedge_compare' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.fg_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fg_block' depends on axioms: [propext, Classical.choice, Quot.sound]

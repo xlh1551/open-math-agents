@@ -1,0 +1,3 @@
+'FiveSeedForest.xenon_four' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xenon_crt' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xenon_period' depends on axioms: [propext]

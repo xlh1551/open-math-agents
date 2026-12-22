@@ -1,0 +1,3 @@
+'FiveSeedForest.quercus_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quercus_promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quercus_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

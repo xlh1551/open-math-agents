@@ -1,0 +1,55 @@
+import FennelTable
+
+open Finset
+open scoped Nat BigOperators Classical
+namespace FiveSeedForest
+
+set_option maxHeartbeats 3000000
+set_option maxRecDepth 16000
+set_option exponentiation.threshold 600000
+
+variable {A B C D E F G H L M N R T U V X Y a b c d e f g h i j k l m n p q r s t u v w x y z : ℕ}
+
+theorem fennel_high (band : LantanaBand d j a D k q) (shape : j=a+h) (oh : h%2=1)
+    (size : 16≤a) (pref : p=D/2^(a-16)) :
+    65536≤p ∧ p<131072 ∧ fennelHigh p=true := by
+  have sum := band.sum
+  rw [shape,add_comm a h,pow_add] at sum
+  have base := endive_floor band.pos sum (by positivity)
+  have low := band.low
+  have high := band.high
+  have first : D/2^a=1 := by
+    have up := (Nat.div_lt_iff_lt_mul (by positivity : 0<2^a)).mpr high
+    have dn := (Nat.le_div_iff_mul_le (by positivity : 0<2^a)).mpr
+      (by simpa using low : 1*2^a≤D)
+    omega
+  rw [first] at base
+  have rem := nerine_cycle h
+  have digit := nerine_prefix band.legal a
+  have phase : h%4=1 := by
+    rcases (show h%4=1 ∨ h%4=3 by omega) with z|z
+    · exact z
+    rw [z] at rem;omega
+  rw [show 2^a=65536*2^(a-16) by
+    rw [show (65536:ℕ)=2^16 by decide,←pow_add];congr 1;omega] at low high
+  have bp : 0<2^(a-16) := by positivity
+  refine ⟨by rw [pref];exact (Nat.le_div_iff_mul_le bp).mpr low,
+    by rw [pref];exact (Nat.div_lt_iff_lt_mul bp).mpr (by omega),?_⟩
+  rw [fennelHigh,List.all_eq_true]
+  intro i ii
+  have hi := List.mem_range.mp ii
+  have div : p/2^(16-i)=D/2^(a-i) := by
+    rw [pref,Nat.div_div_eq_div_mul,←pow_add,show a-16+(16-i)=a-i by omega]
+  have r := band.sum
+  rw [show j=h+i+(a-i) by omega,pow_add] at r
+  have fl := endive_floor band.pos r (by positivity)
+  have cycle : 2^(h+i) ≡ 2^(i+1) [MOD 15] := by
+    unfold Nat.ModEq
+    rw [nerine_cycle (h+i),nerine_cycle (i+1),show (h+i)%4=(i+1)%4 by omega]
+  rw [←fl,←div] at cycle
+  rw [endive_diff cycle]
+  exact endive_digit band.legal (a-i)
+
+#print axioms fennel_high
+
+end FiveSeedForest

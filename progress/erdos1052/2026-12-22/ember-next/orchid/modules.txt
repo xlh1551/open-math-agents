@@ -1,0 +1,14 @@
+OrchidStrip
+OrchidSamples
+OrchidWord
+OrchidScale
+OrchidCode
+OrchidCongruence
+OrchidFrame
+OrchidWitness
+OrchidCount
+OrchidPower
+OrchidDensity
+OrchidZero
+OrchidPrimes
+OrchidRelative

@@ -1,0 +1,3 @@
+'FiveSeedForest.dt_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dt_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dt_both' depends on axioms: [propext, Classical.choice, Quot.sound]

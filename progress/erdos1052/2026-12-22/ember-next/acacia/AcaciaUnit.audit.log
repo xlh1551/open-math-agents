@@ -1,0 +1,3 @@
+'FiveSeedForest.acacia_square_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_control' depends on axioms: [propext, Classical.choice, Quot.sound]

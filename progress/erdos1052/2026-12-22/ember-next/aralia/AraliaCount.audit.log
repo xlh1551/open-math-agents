@@ -1,0 +1,2 @@
+'FiveSeedForest.aralia_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aralia_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]

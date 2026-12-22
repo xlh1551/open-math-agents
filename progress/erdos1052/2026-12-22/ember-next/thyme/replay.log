@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ThymeReverse verified
+ThymeModular verified
+ThymeSize verified
+ThymeUnits verified
+ThymeEnds verified
+ThymeOuter verified
+ThymeRegion verified
+ThymeWidth verified
+23:33:48 ThymeMain
+23:33:53 ThymeSides
+23:33:57 ThymeBound
+11 modules and 27 theorem reports checked
+All reports checked

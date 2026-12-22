@@ -1,0 +1,3 @@
+'FiveSeedForest.yarrow_product' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.yarrow_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yarrow_back' depends on axioms: [propext, Classical.choice, Quot.sound]

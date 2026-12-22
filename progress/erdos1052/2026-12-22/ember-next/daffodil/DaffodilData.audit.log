@@ -1,0 +1,2 @@
+'FiveSeedForest.daffodil_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.daffodil_ones' depends on axioms: [propext, Classical.choice, Quot.sound]

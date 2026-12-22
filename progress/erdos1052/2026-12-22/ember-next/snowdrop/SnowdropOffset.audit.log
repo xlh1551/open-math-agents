@@ -1,0 +1,2 @@
+'FiveSeedForest.snowdrop_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.snowdrop_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

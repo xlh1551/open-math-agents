@@ -1,0 +1,1 @@
+'FiveSeedForest.lotus_pow' depends on axioms: [propext, Quot.sound]

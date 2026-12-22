@@ -1,0 +1,3 @@
+'FiveSeedForest.joyweed_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.joyweed_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.joyweed_small' depends on axioms: [propext, Classical.choice, Quot.sound]

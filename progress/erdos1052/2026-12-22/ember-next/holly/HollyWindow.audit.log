@@ -1,0 +1,3 @@
+'FiveSeedForest.holly_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.holly_expose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.holly_size' depends on axioms: [propext]

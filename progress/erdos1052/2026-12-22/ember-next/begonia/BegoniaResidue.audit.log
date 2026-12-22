@@ -1,0 +1,4 @@
+'FiveSeedForest.bg_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bg_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bg_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bg_integer' depends on axioms: [propext, Classical.choice, Quot.sound]

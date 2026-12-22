@@ -1,0 +1,3 @@
+'FiveSeedForest.nettle_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_value_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_value_large' depends on axioms: [propext, Classical.choice, Quot.sound]

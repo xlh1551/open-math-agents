@@ -1,0 +1,2 @@
+'FiveSeedForest.lantana_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lantana_equations' depends on axioms: [propext, Classical.choice, Quot.sound]

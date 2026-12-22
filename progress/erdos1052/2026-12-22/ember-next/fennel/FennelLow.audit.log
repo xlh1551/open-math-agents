@@ -1,0 +1,2 @@
+'FiveSeedForest.fennel_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fennel_low' depends on axioms: [propext, Classical.choice, Quot.sound]

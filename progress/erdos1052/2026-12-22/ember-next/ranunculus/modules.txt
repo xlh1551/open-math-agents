@@ -1,0 +1,7 @@
+RanunculusThreshold
+RanunculusPrime
+RanunculusHeight
+RanunculusRadius
+RanunculusSigned
+RanunculusOffset
+RanunculusWidth

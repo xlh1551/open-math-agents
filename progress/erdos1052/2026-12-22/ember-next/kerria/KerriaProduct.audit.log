@@ -1,0 +1,5 @@
+'FiveSeedForest.kerria_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kerria_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

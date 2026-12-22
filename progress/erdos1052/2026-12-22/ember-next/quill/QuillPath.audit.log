@@ -1,0 +1,4 @@
+'FiveSeedForest.quill_unfold' depends on axioms: [propext]
+'FiveSeedForest.quill_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.quill_path' depends on axioms: [propext, Classical.choice, Quot.sound]

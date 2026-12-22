@@ -1,0 +1,5 @@
+'FiveSeedForest.zamia_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zamia_density' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.zinnia_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_rewrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_parity' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.indigo_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.indigo_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.indigo_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

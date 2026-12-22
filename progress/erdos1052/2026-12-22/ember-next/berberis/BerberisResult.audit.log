@@ -1,0 +1,2 @@
+'FiveSeedForest.berberis_moving_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.berberis_moving_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

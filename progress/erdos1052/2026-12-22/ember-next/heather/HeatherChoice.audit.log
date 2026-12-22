@@ -1,0 +1,3 @@
+'FiveSeedForest.heather_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.heather_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.heather_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]

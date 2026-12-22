@@ -1,0 +1,4 @@
+'FiveSeedForest.zinnia_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_diff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zinnia_same_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

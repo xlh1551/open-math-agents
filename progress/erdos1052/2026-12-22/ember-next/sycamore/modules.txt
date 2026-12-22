@@ -1,0 +1,7 @@
+SycamoreFifteen
+SycamoreStep
+SycamoreCubic
+SycamoreSize
+SycamoreMismatch
+SycamorePositive
+SycamoreWidth

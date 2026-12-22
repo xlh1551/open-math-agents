@@ -1,0 +1,3 @@
+'FiveSeedForest.gorse_transfer' depends on axioms: [propext]
+'FiveSeedForest.gorse_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gorse_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

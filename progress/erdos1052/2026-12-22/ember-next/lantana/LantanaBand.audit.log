@@ -1,0 +1,2 @@
+'FiveSeedForest.lantana_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lantana_middle' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.calendula_window' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.calendula_sign' depends on axioms: [propext, Quot.sound]

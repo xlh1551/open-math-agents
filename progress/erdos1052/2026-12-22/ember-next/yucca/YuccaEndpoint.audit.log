@@ -1,0 +1,2 @@
+'FiveSeedForest.yucca_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yucca_early' depends on axioms: [propext, Classical.choice, Quot.sound]

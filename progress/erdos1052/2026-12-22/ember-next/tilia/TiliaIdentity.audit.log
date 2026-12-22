@@ -1,0 +1,3 @@
+'FiveSeedForest.tilia_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tilia_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tilia_exception' depends on axioms: [propext, Classical.choice, Quot.sound]

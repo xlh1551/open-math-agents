@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+GladiolusPhase verified
+GladiolusPosition verified
+GladiolusLength verified
+GladiolusIdentity verified
+15:12:42 GladiolusNegative
+15:12:49 GladiolusSmall
+15:12:55 GladiolusOrders
+15:13:01 GladiolusBound
+8 modules and 17 theorem reports checked
+All reports checked

@@ -1,0 +1,2 @@
+'FiveSeedForest.lantana_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lantana_plus' depends on axioms: [propext, Classical.choice, Quot.sound]

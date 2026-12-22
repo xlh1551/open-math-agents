@@ -1,0 +1,2 @@
+'FiveSeedForest.larkspur_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.larkspur_expand' depends on axioms: [propext, Classical.choice, Quot.sound]

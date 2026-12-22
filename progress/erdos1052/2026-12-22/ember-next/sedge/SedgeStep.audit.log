@@ -1,0 +1,2 @@
+'FiveSeedForest.sedge_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sedge_power' depends on axioms: [propext, Classical.choice, Quot.sound]

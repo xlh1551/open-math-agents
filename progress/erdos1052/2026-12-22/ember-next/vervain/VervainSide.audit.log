@@ -1,0 +1,3 @@
+'FiveSeedForest.vervain_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vervain_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vervain_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

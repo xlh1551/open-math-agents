@@ -1,0 +1,5 @@
+'FiveSeedForest.nettle_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nettle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

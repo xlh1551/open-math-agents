@@ -1,0 +1,3 @@
+'FiveSeedForest.oleander_minus_root' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.oleander_minus' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.oleander_digit' depends on axioms: [propext, Quot.sound]

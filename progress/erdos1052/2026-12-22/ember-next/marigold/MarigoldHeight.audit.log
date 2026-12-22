@@ -1,0 +1,2 @@
+'FiveSeedForest.marigold_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.marigold_height' depends on axioms: [propext, Classical.choice, Quot.sound]

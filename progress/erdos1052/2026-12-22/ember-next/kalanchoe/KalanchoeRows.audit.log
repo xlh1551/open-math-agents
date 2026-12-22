@@ -1,0 +1,4 @@
+'FiveSeedForest.ka_row' depends on axioms: [propext]
+'FiveSeedForest.ka_w' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ka_cycle' depends on axioms: [propext]
+'FiveSeedForest.ka_unit' depends on axioms: [propext, Quot.sound]

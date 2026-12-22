@@ -1,0 +1,7 @@
+'FiveSeedForest.gal_nat' depends on axioms: [propext]
+'FiveSeedForest.gal_unit' depends on axioms: [propext]
+'FiveSeedForest.gal_pow' depends on axioms: [propext]
+'FiveSeedForest.gal_zero' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.gal_down' depends on axioms: [propext]
+'FiveSeedForest.gal_not_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

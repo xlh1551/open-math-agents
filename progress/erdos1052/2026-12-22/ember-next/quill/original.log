@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+03:30:12 QuillTable
+03:30:38 QuillPath
+03:30:46 QuillWords
+03:30:52 QuillCover
+03:30:59 QuillCount
+03:31:06 QuillRead
+03:31:12 QuillStrip
+03:31:19 QuillBlocks
+03:31:27 QuillSamples
+03:31:35 QuillWord
+03:31:49 QuillBuild
+03:32:12 QuillData
+03:32:23 QuillAssign
+03:32:29 QuillPower
+03:32:36 QuillDensity
+03:32:42 QuillGlobal
+03:32:49 QuillProduct
+03:32:56 QuillObstruction
+03:33:03 QuillPointwise
+19 modules and 69 theorem reports checked
+All reports checked

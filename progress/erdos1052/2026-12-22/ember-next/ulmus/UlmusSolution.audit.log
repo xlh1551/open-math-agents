@@ -1,0 +1,2 @@
+'FiveSeedForest.ulmus_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulmus_solution' depends on axioms: [propext, Classical.choice, Quot.sound]

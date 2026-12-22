@@ -1,0 +1,2 @@
+'FiveSeedForest.wattle_band_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wattle_large' depends on axioms: [propext, Classical.choice, Quot.sound]

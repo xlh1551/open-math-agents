@@ -1,0 +1,5 @@
+'FiveSeedForest.gal_reduce' depends on axioms: [propext]
+'FiveSeedForest.gal_divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gal_ends' depends on axioms: [propext, Classical.choice, Quot.sound]

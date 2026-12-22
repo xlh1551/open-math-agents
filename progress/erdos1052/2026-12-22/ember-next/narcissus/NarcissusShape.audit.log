@@ -1,0 +1,4 @@
+'FiveSeedForest.narcissus_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.narcissus_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.narcissus_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.narcissus_center' depends on axioms: [propext, Classical.choice, Quot.sound]

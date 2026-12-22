@@ -1,0 +1,3 @@
+'FiveSeedForest.ulmus_star_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulmus_star_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulmus_product' depends on axioms: [propext, Classical.choice, Quot.sound]

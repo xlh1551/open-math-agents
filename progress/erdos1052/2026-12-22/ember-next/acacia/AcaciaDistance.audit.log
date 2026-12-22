@@ -1,0 +1,3 @@
+'FiveSeedForest.acacia_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acacia_all' depends on axioms: [propext, Classical.choice, Quot.sound]

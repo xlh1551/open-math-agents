@@ -1,0 +1,7 @@
+'FiveSeedForest.wattle_ivy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wattle_unfold' depends on axioms: [propext]
+'FiveSeedForest.wattle_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wattle_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wattle_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wattle_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wattle_strip' depends on axioms: [propext, Quot.sound]

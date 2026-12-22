@@ -1,0 +1,3 @@
+'FiveSeedForest.narcissus_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.narcissus_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.narcissus_kerria' depends on axioms: [propext, Classical.choice, Quot.sound]

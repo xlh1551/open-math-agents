@@ -1,0 +1,2 @@
+'FiveSeedForest.hyssop_equation' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.hyssop_mod' depends on axioms: [propext, Classical.choice, Quot.sound]

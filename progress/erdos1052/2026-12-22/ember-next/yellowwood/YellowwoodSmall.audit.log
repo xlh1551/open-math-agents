@@ -1,0 +1,2 @@
+'FiveSeedForest.yellow_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yellow_small' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.oxal_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.oxal_half' depends on axioms: [propext, Classical.choice, Quot.sound]

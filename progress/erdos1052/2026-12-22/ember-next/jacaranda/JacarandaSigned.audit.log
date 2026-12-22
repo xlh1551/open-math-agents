@@ -1,0 +1,3 @@
+'FiveSeedForest.jacaranda_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jacaranda_half' depends on axioms: [propext, Classical.choice, Quot.sound]

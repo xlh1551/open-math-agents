@@ -1,0 +1,3 @@
+'FiveSeedForest.holly_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.holly_equal' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.holly_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]

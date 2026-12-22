@@ -1,0 +1,2 @@
+'FiveSeedForest.jasmine_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jasmine_height' depends on axioms: [propext, Classical.choice, Quot.sound]

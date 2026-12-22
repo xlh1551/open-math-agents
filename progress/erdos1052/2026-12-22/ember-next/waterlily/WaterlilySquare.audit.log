@@ -1,0 +1,4 @@
+'FiveSeedForest.waterlily_sweet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.waterlily_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.waterlily_lower_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.waterlily_upper_square' depends on axioms: [propext, Classical.choice, Quot.sound]

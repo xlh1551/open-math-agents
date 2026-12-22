@@ -1,0 +1,16 @@
+ElderResidue
+ElderData
+ElderSize
+ElderTable
+ElderFinite
+ElderEven
+ElderBlocks
+ElderUnique
+ElderShape
+ElderHit
+ElderPlus
+ElderLift
+ElderMinus
+ElderRange
+ElderGrowth
+ElderResult

@@ -1,0 +1,3 @@
+'FiveSeedForest.sedge_powers' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sedge_divisible' depends on axioms: [propext]
+'FiveSeedForest.sedge_recur' depends on axioms: [propext, Classical.choice, Quot.sound]

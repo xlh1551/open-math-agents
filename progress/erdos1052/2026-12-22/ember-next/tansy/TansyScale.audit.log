@@ -1,0 +1,6 @@
+'FiveSeedForest.tansy_floor' does not depend on any axioms
+'FiveSeedForest.tansy_ratio' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tansy_lift_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tansy_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tansy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tansy_rate' depends on axioms: [propext, Quot.sound]

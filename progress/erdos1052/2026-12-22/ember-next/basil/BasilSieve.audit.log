@@ -1,0 +1,3 @@
+'FiveSeedForest.basil_cases' depends on axioms: [propext]
+'FiveSeedForest.basil_index' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.basil_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]

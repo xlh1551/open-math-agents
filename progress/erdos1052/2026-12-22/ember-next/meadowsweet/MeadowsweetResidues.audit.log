@@ -1,0 +1,2 @@
+'FiveSeedForest.meadow_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.meadow_sample' depends on axioms: [propext, Classical.choice, Quot.sound]

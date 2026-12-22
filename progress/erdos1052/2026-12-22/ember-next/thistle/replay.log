@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ThistleTail verified
+ThistleSquare verified
+ThistleDigit verified
+ThistleBelow verified
+ThistleUnit verified
+ThistleRange verified
+ThistlePrefix verified
+ThistleInverse verified
+ThistleLimit verified
+12:39:29 ThistleWidth
+10 modules and 16 theorem reports checked
+All reports checked

@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+03:36:56 ReedGrowth
+03:37:06 ReedSquare
+03:37:19 ReedSplit
+03:37:32 ReedReduce
+03:37:46 ReedSize
+03:37:54 ReedBounds
+03:38:04 ReedSeven
+03:38:16 ReedData
+8 modules and 19 theorem reports checked
+All reports checked
