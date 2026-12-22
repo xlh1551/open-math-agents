@@ -1,0 +1,6 @@
+'FiveSeedForest.hp_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hp_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hp_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hp_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hp_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hp_integer' depends on axioms: [propext, Classical.choice, Quot.sound]

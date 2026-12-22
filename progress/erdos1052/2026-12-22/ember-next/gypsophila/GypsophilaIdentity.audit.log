@@ -1,0 +1,6 @@
+'FiveSeedForest.gy_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gy_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gy_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gy_linear' depends on axioms: [propext]
+'FiveSeedForest.gy_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

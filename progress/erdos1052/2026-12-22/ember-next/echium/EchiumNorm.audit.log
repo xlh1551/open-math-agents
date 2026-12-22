@@ -1,0 +1,6 @@
+'FiveSeedForest.ecm_product' depends on axioms: [propext]
+'FiveSeedForest.ecm_square' depends on axioms: [propext]
+'FiveSeedForest.ecm_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecm_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecm_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecm_integer' depends on axioms: [propext, Classical.choice, Quot.sound]

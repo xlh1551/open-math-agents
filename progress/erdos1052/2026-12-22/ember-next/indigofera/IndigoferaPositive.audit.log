@@ -1,0 +1,6 @@
+'FiveSeedForest.igf_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.igf_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.igf_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.igf_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.igf_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.igf_digits' depends on axioms: [propext, Classical.choice, Quot.sound]

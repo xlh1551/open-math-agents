@@ -1,0 +1,5 @@
+'FiveSeedForest.fr_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fr_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fr_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fr_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fr_value' depends on axioms: [propext, Classical.choice, Quot.sound]
