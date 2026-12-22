@@ -3,13 +3,13 @@
 **Verified partial results · 22 December 2026**  
 The general height inequality and the finiteness problem for unitary perfect numbers remain open.
 
-[Results and proofs](ember-next/quillaja/INDEX.md) · [Exact hypotheses](ember-next/camellia/README.md) · [Replay script](ember-next/quillaja/verify-all.sh) · [December 4 work](../2026-12-04/README.md)
+[Results and proofs](ember-next/trillium/INDEX.md) · [Exact hypotheses](ember-next/camellia/README.md) · [Replay script](ember-next/trillium/verify-all.sh) · [December 4 work](../2026-12-04/README.md)
 
 ## What a failure would require
 
 Consider the restricted five-prime case with `FiveNoFive.Data n S` and `CamelliaFree n S d`. The divisor $d>1$ of $2^e+1$ is coprime to 3 and its associated forest has zero odd cost. Write $e=\nu_2(n)$, $s=\lfloor\log_2 e\rfloor$, and let $j$ be the bit length of $d$. The height $h$ is the least odd integer at least $j-\lfloor\log_2(2^j-d)\rfloor$.
 
-The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [later refinements](ember-next/quillaja/INDEX.md) cover an initial range and several infinite families. Suppose the target fails. Put $u=|e-2j|$, $g=e+4-4h$ and $l=\nu_2(d-1)$.
+The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [later refinements](ember-next/trillium/INDEX.md) cover an initial range and several infinite families. Suppose the target fails. Put $u=|e-2j|$, $g=e+4-4h$ and $l=\nu_2(d-1)$.
 
 * [Azalea](ember-next/azalea/AzaleaAll.lean) gives **$2u^2+4ul<(3e+u)g$** for every width. For $u>2g$, [Zauschneria](ember-next/zauschneria/README.md) adds $12ur$ to the left for any [permitted saving](ember-next/muscari/README.md) $r$. The [cubic identity](ember-next/ypsilandra/YpsilandraPower.lean) retains a factor of 12 to avoid division modulo a power of two.
 * [Begonia](ember-next/begonia/BegoniaResidue.lean) gives **$u^2+4ur<e(g+p)+u\max(g,p)$** if $u>2g$, $dB\equiv z\pmod{2^t}$, $0<B<z\le2^p$ and $4t\ge u$. For example, when $g=13$ and $d$ has residue 9 at that precision, the zero-saving bound is $u^2<17e+13u$.
@@ -21,20 +21,22 @@ The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [l
 
 * [Quillaja](ember-next/quillaja/QuillajaScale.lean) proves **$e\ge 2^{46}$** in all three remaining cases below 14. [Pachira](ember-next/pachira/README.md) proves that $(2^j-d)/2^{j-h}-1$ must start with at least 16 zero bits after the binary point. The square bounds force $\lfloor\log_2 e\rfloor\ge2a+14$, where $a$ is the length of this initial run.
 
+* [Trillium](ember-next/trillium/TrilliumPhase.lean) strengthens this to **$e\ge2^{134}$**, with $60\mid a$ and $h\equiv1\pmod{60}$. [Rhodora](ember-next/rhodora/README.md) proves that the two excesses differ by at most one. [Stephanotis](ember-next/stephanotis/README.md) gives a divisibility test at 11. Together these force nine high digits. The Lean kernel checks that only one residue pair survives out of 225.
+
 ## Verification and reuse
 
-The portable chain through Quillaja contains 1,714 Lean modules with 3,949 theorem reports. Six further modules with 21 reports use the original dependencies. The stages since Basil were checked with prebuilt dependencies in both configurations. The last stage passed clean local replays with the [portable](ember-next/quillaja/fresh.log) and [original](ember-next/quillaja/original.log) inputs. These are local checks. A full rebuild of the project was not run.
+The portable chain through Trillium contains 1,717 Lean modules with 3,965 theorem reports. Six further modules with 21 reports use the original dependencies. The stages since Basil were checked with prebuilt dependencies in both configurations. The last stage passed clean local replays with the [portable](ember-next/trillium/fresh.log) and [original](ember-next/trillium/original.log) inputs. These are local checks. A full rebuild of the project was not run.
 
 Use Lean 4.33.1 and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474` with its built dependencies on `LEAN_PATH`. The expanded sources are included. From this directory run
 
 ```sh
 sha256sum -c --quiet SHA256SUMS
-bash ember-next/quillaja/verify-all.sh
+bash ember-next/trillium/verify-all.sh
 ```
 
 The script creates a temporary build directory. Allow ample time and storage. [Kerria](ember-next/kerria/README.md) gives instructions for missing Mathlib artifacts. The independent arithmetic tests are supplementary. They do not establish the Lean statements.
 
-For a smaller download, extract the [base](erdos1052-xeranthemum-complete-2026-12-22.tar.xz), [middle](erdos1052-yacon-since-xeranthemum-2026-12-22.tar.xz) and [latest additions](erdos1052-quillaja-since-yacon-2026-12-22.tar.xz) into one directory in that order. The three adjacent `.sha256` files verify the downloads. This recovers the same `ember-next` tree.
+For a smaller download, extract the [base](erdos1052-xeranthemum-complete-2026-12-22.tar.xz), [middle](erdos1052-yacon-since-xeranthemum-2026-12-22.tar.xz) and [latest additions](erdos1052-trillium-since-yacon-2026-12-22.tar.xz) into one directory in that order. The three adjacent `.sha256` files verify the downloads. This recovers the same `ember-next` tree.
 
 ## Provenance
 

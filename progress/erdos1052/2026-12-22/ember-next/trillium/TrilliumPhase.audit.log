@@ -1,0 +1,7 @@
+'FiveSeedForest.tri_eight' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tri_thirteen' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tri_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tri_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tri_table' depends on axioms: [propext]
+'FiveSeedForest.tri_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tri_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
