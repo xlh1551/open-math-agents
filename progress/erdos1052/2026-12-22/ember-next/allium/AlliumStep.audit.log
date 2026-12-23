@@ -1,0 +1,6 @@
+'FiveSeedForest.allm_table' depends on axioms: [propext]
+'FiveSeedForest.allm_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_high' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.allm_low' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.allm_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_step' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.bor_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bor_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bor_width' depends on axioms: [propext, Classical.choice, Quot.sound]
