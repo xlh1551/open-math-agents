@@ -1,0 +1,7 @@
+'FiveSeedForest.pav_mod3' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pav_even' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pav_force' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pav_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_double' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pav_phases' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.pav_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

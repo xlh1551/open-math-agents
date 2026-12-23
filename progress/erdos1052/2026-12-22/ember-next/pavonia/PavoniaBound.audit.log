@@ -1,0 +1,8 @@
+'FiveSeedForest.pav_phase_check' depends on axioms: [propext]
+'FiveSeedForest.pav_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_check' does not depend on any axioms
+'FiveSeedForest.pav_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_width' depends on axioms: [propext, Classical.choice, Quot.sound]

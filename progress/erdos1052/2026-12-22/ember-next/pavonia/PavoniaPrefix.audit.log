@@ -1,0 +1,6 @@
+'FiveSeedForest.pav_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pav_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
