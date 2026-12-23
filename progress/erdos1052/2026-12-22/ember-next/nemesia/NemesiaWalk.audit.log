@@ -1,0 +1,2 @@
+'FiveSeedForest.nem_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nem_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
