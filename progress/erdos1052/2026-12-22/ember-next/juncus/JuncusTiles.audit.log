@@ -1,0 +1,5 @@
+'FiveSeedForest.jnc_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnc_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnc_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnc_boundaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnc_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.jnc_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnc_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnc_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnc_tile' depends on axioms: [propext, Classical.choice, Quot.sound]

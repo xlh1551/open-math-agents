@@ -1,0 +1,3 @@
+'FiveSeedForest.jnc_walk' depends on axioms: [propext]
+'FiveSeedForest.jnc_suffix' depends on axioms: [propext]
+'FiveSeedForest.jnc_node' depends on axioms: [propext, Classical.choice, Quot.sound]
