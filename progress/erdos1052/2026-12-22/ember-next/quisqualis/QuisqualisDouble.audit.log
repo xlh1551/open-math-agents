@@ -1,0 +1,2 @@
+'FiveSeedForest.qis_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_double' depends on axioms: [propext, Classical.choice, Quot.sound]

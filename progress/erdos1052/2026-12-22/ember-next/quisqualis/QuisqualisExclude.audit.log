@@ -1,0 +1,4 @@
+'FiveSeedForest.qis_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_cut19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_cut29' depends on axioms: [propext, Classical.choice, Quot.sound]

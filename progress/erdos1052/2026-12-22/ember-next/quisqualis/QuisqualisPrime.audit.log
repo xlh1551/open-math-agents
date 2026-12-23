@@ -1,0 +1,4 @@
+'FiveSeedForest.qis_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

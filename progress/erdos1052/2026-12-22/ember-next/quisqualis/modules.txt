@@ -1,0 +1,10 @@
+QuisqualisDouble
+QuisqualisResidue
+QuisqualisEndpoint
+QuisqualisFactor
+QuisqualisSearch
+QuisqualisPrime
+QuisqualisWalk
+QuisqualisDepth
+QuisqualisExclude
+QuisqualisBound

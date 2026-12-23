@@ -1,0 +1,4 @@
+'FiveSeedForest.qis_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_room' depends on axioms: [propext, Classical.choice, Quot.sound]

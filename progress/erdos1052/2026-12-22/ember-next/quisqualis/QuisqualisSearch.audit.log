@@ -1,0 +1,3 @@
+'FiveSeedForest.qis_check' does not depend on any axioms
+'FiveSeedForest.qis_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qis_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
