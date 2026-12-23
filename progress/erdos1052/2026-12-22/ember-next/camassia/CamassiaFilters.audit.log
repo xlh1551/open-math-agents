@@ -1,0 +1,4 @@
+'FiveSeedForest.cms_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cms_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cms_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cms_node' depends on axioms: [propext, Classical.choice, Quot.sound]

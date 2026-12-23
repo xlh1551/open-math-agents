@@ -1,0 +1,3 @@
+'FiveSeedForest.cms_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cms_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cms_centres' depends on axioms: [propext, Classical.choice, Quot.sound]
