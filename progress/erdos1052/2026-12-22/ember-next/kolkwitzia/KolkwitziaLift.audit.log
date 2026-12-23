@@ -1,0 +1,6 @@
+'FiveSeedForest.kol_cycle' depends on axioms: [propext]
+'FiveSeedForest.kol_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kol_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kol_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kol_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kol_inherit' depends on axioms: [propext, Classical.choice, Quot.sound]

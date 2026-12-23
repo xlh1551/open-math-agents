@@ -1,0 +1,7 @@
+'FiveSeedForest.lav_three' depends on axioms: [propext]
+'FiveSeedForest.lav_seven' depends on axioms: [propext]
+'FiveSeedForest.lav_eight' depends on axioms: [propext]
+'FiveSeedForest.lav_eleven' depends on axioms: [propext]
+'FiveSeedForest.lav_twelve' depends on axioms: [propext]
+'FiveSeedForest.lav_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lav_width' depends on axioms: [propext, Classical.choice, Quot.sound]

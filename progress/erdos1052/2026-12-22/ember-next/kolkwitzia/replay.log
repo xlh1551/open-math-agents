@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+KolkwitziaWords verified
+KolkwitziaRuns verified
+KolkwitziaLift verified
+KolkwitziaShrink verified
+KolkwitziaDescent verified
+02:04:20 KolkwitziaStart
+02:04:44 KolkwitziaInterval
+7 modules and 25 theorem reports checked
+All reports checked

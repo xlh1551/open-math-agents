@@ -1,0 +1,3 @@
+'FiveSeedForest.kol_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kol_missing' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kol_width' depends on axioms: [propext, Classical.choice, Quot.sound]

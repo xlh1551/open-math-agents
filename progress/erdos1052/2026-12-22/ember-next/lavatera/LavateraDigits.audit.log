@@ -1,0 +1,3 @@
+'FiveSeedForest.lav_digit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.lav_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lav_child' depends on axioms: [propext, Classical.choice, Quot.sound]

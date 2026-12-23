@@ -1,0 +1,2 @@
+'FiveSeedForest.lav_nopow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lav_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.kol_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kol_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kol_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kol_prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
