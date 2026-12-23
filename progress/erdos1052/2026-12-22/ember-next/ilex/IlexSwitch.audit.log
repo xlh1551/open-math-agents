@@ -1,0 +1,4 @@
+'FiveSeedForest.ile_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ile_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ile_sixty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ile_switch' depends on axioms: [propext, Classical.choice, Quot.sound]

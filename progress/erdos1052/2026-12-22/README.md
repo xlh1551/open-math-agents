@@ -3,15 +3,15 @@
 **Verified partial results · 22–23 December 2026**  
 The general height inequality and the finiteness problem for unitary perfect numbers remain open.
 
-[Results and proofs](ember-next/hebe/INDEX.md) · [Exact hypotheses](ember-next/camellia/README.md) · [Replay script](ember-next/hebe/verify-all.sh) · [December 4 work](../2026-12-04/README.md)
+[Results and proofs](ember-next/ilex/INDEX.md) · [Exact hypotheses](ember-next/camellia/README.md) · [Replay script](ember-next/ilex/verify-all.sh) · [December 4 work](../2026-12-04/README.md)
 
-**On the upper side, every gap below 24 requires $\lfloor\log_2 e\rfloor\ge136099842278414$ and $h\equiv 1\pmod{68049921139200}$.** The lower bound increases by half the gap. See the [five cases and proof](ember-next/hebe/README.md).
+**On the upper side, every gap below 24 requires $s\ge 2J+14+\delta/2$ and $h\equiv1\pmod J$.** Here $J=132910002225\cdot 2^{130}$, $s=\lfloor\log_2 e\rfloor$ and $\delta=2e-4h-2j$. See the [five cases and proof](ember-next/ilex/README.md).
 
 ## What a failure would require
 
 Consider the restricted five-prime case with `FiveNoFive.Data n S` and `CamelliaFree n S d`. The divisor $d>1$ of $2^e+1$ is coprime to 3 and its associated forest has zero odd cost. Write $e=\nu_2(n)$, $s=\lfloor\log_2 e\rfloor$, and let $j$ be the bit length of $d$. The height $h$ is the least odd integer at least $j-\lfloor\log_2(2^j-d)\rfloor$.
 
-The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [later refinements](ember-next/hebe/INDEX.md) cover an initial range and several infinite families. Suppose the target fails. Put $u=|e-2j|$, $g=e+4-4h$ and $l=\nu_2(d-1)$.
+The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [later refinements](ember-next/ilex/INDEX.md) cover an initial range and several infinite families. Suppose the target fails. Put $u=|e-2j|$, $g=e+4-4h$ and $l=\nu_2(d-1)$.
 
 * [Azalea](ember-next/azalea/AzaleaAll.lean) gives **$2u^2+4ul<(3e+u)g$** for every width. For $u>2g$, [Zauschneria](ember-next/zauschneria/README.md) adds $12ur$ to the left for any [permitted saving](ember-next/muscari/README.md) $r$. The [cubic identity](ember-next/ypsilandra/YpsilandraPower.lean) retains a factor of 12 to avoid division modulo a power of two.
 * [Begonia](ember-next/begonia/BegoniaResidue.lean) gives **$u^2+4ur<e(g+p)+u\max(g,p)$** if $u>2g$, $dB\equiv z\pmod{2^t}$, $0<B<z\le2^p$ and $4t\ge u$. For example, when $g=13$ and $d$ has residue 9 at that precision, the zero-saving bound is $u^2<17e+13u$.
@@ -43,20 +43,22 @@ The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [l
 
 * [Hebe](ember-next/hebe/HebeLift.lean) forces a 535-bit high prefix and verifies 1,949 modular witnesses. With $s=\lfloor\log_2 e\rfloor$ and $\delta=2e-4h-2j$, the resulting bound is $s\ge136099842278414+\delta/2$.
 
+* [Ilex](ember-next/ilex/README.md) proves that the first run of ones in the low prefix ends before half the available depth. At least 527 zeros follow. The 27 prime tests force a multiple of $2^{130}$ to divide both the departure depth and $h-1$.
+
 ## Verification and reuse
 
-The portable chain through Hebe contains 1,735 Lean modules with 4,111 theorem reports. Six further modules with 21 reports use the original dependencies. The stages since Basil were checked with prebuilt dependencies in both configurations. The last stage passed clean local replays with the [portable](ember-next/hebe/fresh.log) and [original](ember-next/hebe/original.log) inputs. These are local checks. A full rebuild of the project was not run.
+The portable chain through Ilex contains 1,742 Lean modules with 4,135 theorem reports. Six further modules with 21 reports use the original dependencies. The stages since Basil were checked with prebuilt dependencies in both configurations. The last stage passed clean local replays with the [portable](ember-next/ilex/fresh.log) and [original](ember-next/ilex/original.log) inputs. These are local checks. A full rebuild of the project was not run.
 
 Use Lean 4.33.1 and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474` with its built dependencies on `LEAN_PATH`. The expanded sources are included. From this directory run
 
 ```sh
 sha256sum -c --quiet SHA256SUMS
-bash ember-next/hebe/verify-all.sh
+bash ember-next/ilex/verify-all.sh
 ```
 
 The script creates a temporary build directory. Allow ample time and storage. [Kerria](ember-next/kerria/README.md) gives instructions for missing Mathlib artifacts. The independent arithmetic tests are supplementary. They do not establish the Lean statements.
 
-For a smaller download, extract the [base](erdos1052-xeranthemum-complete-2026-12-22.tar.xz), [middle](erdos1052-yacon-since-xeranthemum-2026-12-22.tar.xz) and [latest additions](erdos1052-hebe-since-yacon-2026-12-22.tar.xz) into one directory in that order. The three adjacent `.sha256` files verify the downloads. This recovers the same `ember-next` tree.
+For a smaller download, extract the [base](erdos1052-xeranthemum-complete-2026-12-22.tar.xz), [middle](erdos1052-yacon-since-xeranthemum-2026-12-22.tar.xz) and [latest additions](erdos1052-ilex-since-yacon-2026-12-22.tar.xz) into one directory in that order. The three adjacent `.sha256` files verify the downloads. This recovers the same `ember-next` tree.
 
 ## Provenance
 

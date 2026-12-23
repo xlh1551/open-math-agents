@@ -1,0 +1,2 @@
+'FiveSeedForest.ile_walk' depends on axioms: [propext]
+'FiveSeedForest.ile_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

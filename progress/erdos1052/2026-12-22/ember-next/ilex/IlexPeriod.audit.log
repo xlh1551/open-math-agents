@@ -1,0 +1,2 @@
+'FiveSeedForest.ile_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ile_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
