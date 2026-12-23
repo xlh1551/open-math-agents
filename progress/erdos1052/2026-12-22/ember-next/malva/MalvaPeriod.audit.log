@@ -1,0 +1,5 @@
+'FiveSeedForest.mlv_rep' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.mlv_transfer' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.mlv_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlv_cover' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.mlv_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
