@@ -3,15 +3,15 @@
 **Verified partial results · 22–23 December 2026**  
 The general height inequality and the finiteness problem for unitary perfect numbers remain open.
 
-[Results and proofs](ember-next/nemesia/INDEX.md) · [Exact hypotheses](ember-next/camellia/README.md) · [Replay script](ember-next/nemesia/verify-all.sh) · [December 4 work](../2026-12-04/README.md)
+[Results and proofs](ember-next/olearia/INDEX.md) · [Exact hypotheses](ember-next/camellia/README.md) · [Replay script](ember-next/olearia/verify-all.sh) · [December 4 work](../2026-12-04/README.md)
 
-**Every upper-side failure has $\delta=2e-4h-2j\ge30$ and $(2^j-d)/2^{j-h}\ge1+2^{-k}$, where $k=4\lfloor(\delta+16)/8\rfloor+1$.** [Nemesia](ember-next/nemesia/NemesiaGap.lean) proves the gap bound. [Malva](ember-next/malva/MalvaBound.lean) proves the second inequality in the same restricted five-prime case. Gap 30 remains open.
+**Every upper-side failure has $\delta=2e-4h-2j\ge44$ and $(2^j-d)/2^{j-h}\ge1+2^{-k}$, where $k=4\lfloor(\delta+16)/8\rfloor+1$.** [Olearia](ember-next/olearia/OleariaGap.lean) proves the gap bound. [Malva](ember-next/malva/MalvaBound.lean) proves the second inequality in the same restricted five-prime case. Gap 44 remains open.
 
 ## What a failure would require
 
 Consider the restricted five-prime case with `FiveNoFive.Data n S` and `CamelliaFree n S d`. The divisor $d>1$ of $2^e+1$ is coprime to 3 and its associated forest has zero odd cost. Write $e=\nu_2(n)$, $s=\lfloor\log_2 e\rfloor$, and let $j$ be the bit length of $d$. The height $h$ is the least odd integer at least $j-\lfloor\log_2(2^j-d)\rfloor$.
 
-The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [later refinements](ember-next/nemesia/INDEX.md) cover an initial range and several infinite families. Suppose the target fails. Put $u=|e-2j|$, $g=e+4-4h$ and $l=\nu_2(d-1)$.
+The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [later refinements](ember-next/olearia/INDEX.md) cover an initial range and several infinite families. Suppose the target fails. Put $u=|e-2j|$, $g=e+4-4h$ and $l=\nu_2(d-1)$.
 
 * [Azalea](ember-next/azalea/AzaleaAll.lean) gives **$2u^2+4ul<(3e+u)g$** for every width. For $u>2g$, [Zauschneria](ember-next/zauschneria/README.md) adds $12ur$ to the left for any [permitted saving](ember-next/muscari/README.md) $r$. The [cubic identity](ember-next/ypsilandra/YpsilandraPower.lean) retains a factor of 12 to avoid division modulo a power of two.
 * [Begonia](ember-next/begonia/BegoniaResidue.lean) gives **$u^2+4ur<e(g+p)+u\max(g,p)$** if $u>2g$, $dB\equiv z\pmod{2^t}$, $0<B<z\le2^p$ and $4t\ge u$. For example, when $g=13$ and $d$ has residue 9 at that precision, the zero-saving bound is $u^2<17e+13u$.
@@ -54,20 +54,22 @@ The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [l
 
 * [Nemesia](ember-next/nemesia/README.md) excludes upper gaps 24, 26 and 28. The prefix search reaches five possible lower quotients. All five fail the suffix test through 82 bits.
 
+* [Olearia](ember-next/olearia/README.md) excludes the seven even gaps from 30 to 42. Two adjacent lower prefixes suffice at each starting point. Of 35 possible quotients, 34 fail a paired suffix test and one forces a forbidden multiple of 13.
+
 ## Verification and reuse
 
-The portable chain through Nemesia contains 1,769 Lean modules with 4,313 theorem reports. Six further modules with 21 reports use the original dependencies. The stages since Basil were checked with prebuilt dependencies in both configurations. The last stage passed clean local replays with the [portable](ember-next/nemesia/fresh.log) and [original](ember-next/nemesia/original.log) inputs. These are local checks. A full rebuild of the project was not run.
+The portable chain through Olearia contains 1,772 Lean modules with 4,369 theorem reports. Six further modules with 21 reports use the original dependencies. The stages since Basil were checked with prebuilt dependencies in both configurations. The last stage passed clean local replays with the [portable](ember-next/olearia/fresh.log) and [original](ember-next/olearia/original.log) inputs. These are local checks. A full rebuild of the project was not run.
 
 Use Lean 4.33.1 and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474` with its built dependencies on `LEAN_PATH`. The expanded sources are included. From this directory run
 
 ```sh
 sha256sum -c --quiet SHA256SUMS
-bash ember-next/nemesia/verify-all.sh
+bash ember-next/olearia/verify-all.sh
 ```
 
 The script creates a temporary build directory. Allow ample time and storage. [Kerria](ember-next/kerria/README.md) gives instructions for missing Mathlib artifacts. The independent arithmetic tests are supplementary. They do not establish the Lean statements.
 
-For a smaller download, extract the [base](erdos1052-xeranthemum-complete-2026-12-22.tar.xz), [middle](erdos1052-yacon-since-xeranthemum-2026-12-22.tar.xz) and [latest additions](erdos1052-nemesia-since-yacon-2026-12-22.tar.xz) into one directory in that order. The three adjacent `.sha256` files verify the downloads. This recovers the same `ember-next` tree.
+For a smaller download, extract the [base](erdos1052-xeranthemum-complete-2026-12-22.tar.xz), [middle](erdos1052-yacon-since-xeranthemum-2026-12-22.tar.xz) and [latest additions](erdos1052-olearia-since-yacon-2026-12-22.tar.xz) into one directory in that order. The three adjacent `.sha256` files verify the downloads. This recovers the same `ember-next` tree.
 
 ## Provenance
 
