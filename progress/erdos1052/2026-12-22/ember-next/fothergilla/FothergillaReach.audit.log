@@ -1,0 +1,6 @@
+'FiveSeedForest.fot_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fot_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fot_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fot_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fot_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fot_second' depends on axioms: [propext, Classical.choice, Quot.sound]
