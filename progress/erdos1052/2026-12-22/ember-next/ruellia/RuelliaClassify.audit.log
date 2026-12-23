@@ -1,0 +1,4 @@
+'FiveSeedForest.rll_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_res' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_classify' depends on axioms: [propext, Classical.choice, Quot.sound]

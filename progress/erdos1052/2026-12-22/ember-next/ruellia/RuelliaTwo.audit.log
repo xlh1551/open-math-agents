@@ -1,0 +1,4 @@
+'FiveSeedForest.rll_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_short' depends on axioms: [propext, Classical.choice, Quot.sound]

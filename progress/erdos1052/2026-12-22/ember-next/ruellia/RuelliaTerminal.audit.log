@@ -1,0 +1,3 @@
+'FiveSeedForest.rll_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]

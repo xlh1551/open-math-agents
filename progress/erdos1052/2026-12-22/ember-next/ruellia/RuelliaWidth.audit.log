@@ -1,0 +1,3 @@
+'FiveSeedForest.rll_nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rll_width' depends on axioms: [propext, Classical.choice, Quot.sound]
