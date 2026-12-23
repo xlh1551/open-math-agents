@@ -1,0 +1,7 @@
+'FiveSeedForest.yus_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yus_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yus_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yus_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yus_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yus_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yus_width' depends on axioms: [propext, Classical.choice, Quot.sound]
