@@ -3,15 +3,15 @@
 **Verified partial results · 22–23 December 2026**  
 The general height inequality and the finiteness problem for unitary perfect numbers remain open.
 
-[Results and proofs](ember-next/fothergilla/INDEX.md) · [Exact hypotheses](ember-next/camellia/README.md) · [Replay script](ember-next/fothergilla/verify-all.sh) · [December 4 work](../2026-12-04/README.md)
+[Results and proofs](ember-next/gaultheria/INDEX.md) · [Exact hypotheses](ember-next/camellia/README.md) · [Replay script](ember-next/gaultheria/verify-all.sh) · [December 4 work](../2026-12-04/README.md)
 
-**On the upper side, only gap 16 can remain below 24 when $e<2^{2534}$.** This requires $e\equiv3\pmod4$ and $N=961$. See the [new bounds](ember-next/doronicum/README.md) and the [five possibilities for unrestricted exponents](ember-next/boronia/README.md).
+**On the upper side, every gap below 24 requires $e\ge2^{2534}$ and $h\equiv 1\pmod{1260}$.** The bounds for gaps 16 and 18 are $2^{2542}$ and $2^{2543}$ respectively. See the [full gap table and proof](ember-next/gaultheria/README.md).
 
 ## What a failure would require
 
 Consider the restricted five-prime case with `FiveNoFive.Data n S` and `CamelliaFree n S d`. The divisor $d>1$ of $2^e+1$ is coprime to 3 and its associated forest has zero odd cost. Write $e=\nu_2(n)$, $s=\lfloor\log_2 e\rfloor$, and let $j$ be the bit length of $d$. The height $h$ is the least odd integer at least $j-\lfloor\log_2(2^j-d)\rfloor$.
 
-The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [later refinements](ember-next/fothergilla/INDEX.md) cover an initial range and several infinite families. Suppose the target fails. Put $u=|e-2j|$, $g=e+4-4h$ and $l=\nu_2(d-1)$.
+The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [later refinements](ember-next/gaultheria/INDEX.md) cover an initial range and several infinite families. Suppose the target fails. Put $u=|e-2j|$, $g=e+4-4h$ and $l=\nu_2(d-1)$.
 
 * [Azalea](ember-next/azalea/AzaleaAll.lean) gives **$2u^2+4ul<(3e+u)g$** for every width. For $u>2g$, [Zauschneria](ember-next/zauschneria/README.md) adds $12ur$ to the left for any [permitted saving](ember-next/muscari/README.md) $r$. The [cubic identity](ember-next/ypsilandra/YpsilandraPower.lean) retains a factor of 12 to avoid division modulo a power of two.
 * [Begonia](ember-next/begonia/BegoniaResidue.lean) gives **$u^2+4ur<e(g+p)+u\max(g,p)$** if $u>2g$, $dB\equiv z\pmod{2^t}$, $0<B<z\le2^p$ and $4t\ge u$. For example, when $g=13$ and $d$ has residue 9 at that precision, the zero-saving bound is $u^2<17e+13u$.
@@ -33,26 +33,28 @@ The target is $4h+s\le e+15$. [Jasmine](ember-next/jasmine/README.md) and the [l
 
 * [Camassia](ember-next/camassia/README.md) proves that upper gaps 16 and 18 must reach a specified binary prefix at depth 24, with one additional possibility at depth 56 only for gap 16.
 
-* [Doronicum](ember-next/doronicum/DoronicumRun.lean) forces $h\equiv1\pmod{1260}$ and $e\ge 2^{2543}$ at gap 18. At gap 16 the depth-24 case requires $e\ge2^{2542}$. The case with $N=961$ is still open.
+* [Doronicum](ember-next/doronicum/DoronicumRun.lean) forces $h\equiv1\pmod{1260}$ and $e\ge 2^{2543}$ at gap 18. At gap 16 the depth-24 case requires $e\ge2^{2542}$. The remaining case at that stage has $N=961$.
 
-* [Euonymus](ember-next/euonymus/README.md) proves that the $N=961$ prefix must change after a depth $b$ divisible by four. If it persisted, a square would equal 2 or 5 modulo 13. The paths after that change remain open.
+* [Euonymus](ember-next/euonymus/README.md) proves that the $N=961$ prefix must change after a depth $b$ divisible by four. If it persisted, a square would equal 2 or 5 modulo 13. Fothergilla and Gaultheria treat the paths after this change.
 
 * [Fothergilla](ember-next/fothergilla/README.md) proves that 49 initial ones and two possible pairs of residues follow the change in the $N=961$ case. With the stated length and residue conditions, a second kernel search forces 297 ones.
 
+* [Gaultheria](ember-next/gaultheria/GaultheriaGap.lean) excludes the $N=961$ branch. Two long binary prefixes force the divisor 29 of $e$, contradicting the index restriction. At gap 16 the resulting bound is $e\ge 2^{2542}$.
+
 ## Verification and reuse
 
-The portable chain through Fothergilla contains 1,733 Lean modules with 4,075 theorem reports. Six further modules with 21 reports use the original dependencies. The stages since Basil were checked with prebuilt dependencies in both configurations. The last stage passed clean local replays with the [portable](ember-next/fothergilla/fresh.log) and [original](ember-next/fothergilla/original.log) inputs. These are local checks. A full rebuild of the project was not run.
+The portable chain through Gaultheria contains 1,734 Lean modules with 4,086 theorem reports. Six further modules with 21 reports use the original dependencies. The stages since Basil were checked with prebuilt dependencies in both configurations. The last stage passed clean local replays with the [portable](ember-next/gaultheria/fresh.log) and [original](ember-next/gaultheria/original.log) inputs. These are local checks. A full rebuild of the project was not run.
 
 Use Lean 4.33.1 and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474` with its built dependencies on `LEAN_PATH`. The expanded sources are included. From this directory run
 
 ```sh
 sha256sum -c --quiet SHA256SUMS
-bash ember-next/fothergilla/verify-all.sh
+bash ember-next/gaultheria/verify-all.sh
 ```
 
 The script creates a temporary build directory. Allow ample time and storage. [Kerria](ember-next/kerria/README.md) gives instructions for missing Mathlib artifacts. The independent arithmetic tests are supplementary. They do not establish the Lean statements.
 
-For a smaller download, extract the [base](erdos1052-xeranthemum-complete-2026-12-22.tar.xz), [middle](erdos1052-yacon-since-xeranthemum-2026-12-22.tar.xz) and [latest additions](erdos1052-fothergilla-since-yacon-2026-12-22.tar.xz) into one directory in that order. The three adjacent `.sha256` files verify the downloads. This recovers the same `ember-next` tree.
+For a smaller download, extract the [base](erdos1052-xeranthemum-complete-2026-12-22.tar.xz), [middle](erdos1052-yacon-since-xeranthemum-2026-12-22.tar.xz) and [latest additions](erdos1052-gaultheria-since-yacon-2026-12-22.tar.xz) into one directory in that order. The three adjacent `.sha256` files verify the downloads. This recovers the same `ember-next` tree.
 
 ## Provenance
 
