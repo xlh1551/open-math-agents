@@ -1,0 +1,5 @@
+'FiveSeedForest.urt_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_table' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.urt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_block' depends on axioms: [propext, Classical.choice, Quot.sound]

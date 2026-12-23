@@ -1,0 +1,6 @@
+'FiveSeedForest.wei_small' depends on axioms: [propext]
+'FiveSeedForest.wei_large' depends on axioms: [propext]
+'FiveSeedForest.wei_reduce' depends on axioms: [propext]
+'FiveSeedForest.wei_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wei_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wei_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
