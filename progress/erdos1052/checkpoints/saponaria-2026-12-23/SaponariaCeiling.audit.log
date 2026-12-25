@@ -1,0 +1,2 @@
+'FiveSeedForest.spn_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.spn_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

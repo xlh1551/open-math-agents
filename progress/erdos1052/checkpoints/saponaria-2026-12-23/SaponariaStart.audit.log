@@ -1,0 +1,2 @@
+'FiveSeedForest.spn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.spn_start' depends on axioms: [propext, Classical.choice, Quot.sound]
