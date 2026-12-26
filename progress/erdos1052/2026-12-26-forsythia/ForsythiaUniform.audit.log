@@ -1,0 +1,4 @@
+'FiveSeedForest.frs_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.frs_weaken' depends on axioms: [propext]
+'FiveSeedForest.frs_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.frs_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

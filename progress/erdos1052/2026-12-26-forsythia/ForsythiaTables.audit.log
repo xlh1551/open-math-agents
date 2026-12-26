@@ -1,0 +1,3 @@
+'FiveSeedForest.frs_left' depends on axioms: [propext]
+'FiveSeedForest.frs_right' depends on axioms: [propext]
+'FiveSeedForest.frs_mixed' depends on axioms: [propext]

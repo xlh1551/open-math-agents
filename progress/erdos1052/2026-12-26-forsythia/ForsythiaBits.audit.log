@@ -1,0 +1,2 @@
+'FiveSeedForest.frs_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.frs_child' depends on axioms: [propext, Classical.choice, Quot.sound]

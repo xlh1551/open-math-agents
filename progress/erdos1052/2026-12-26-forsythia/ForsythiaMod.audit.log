@@ -1,0 +1,2 @@
+'FiveSeedForest.frs_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.frs_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
