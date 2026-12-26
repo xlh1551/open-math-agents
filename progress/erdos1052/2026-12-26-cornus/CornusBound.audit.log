@@ -1,0 +1,3 @@
+'FiveSeedForest.crn_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crn_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crn_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

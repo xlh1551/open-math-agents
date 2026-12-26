@@ -1,0 +1,4 @@
+Allowed d, Y modulo 7 [(3, 0)] and Y modulo 13 [4]
+Possible phase before the first nonzero bit [4]
+Surviving words for lengths 1 to 7 [1, 1, 1, 1, 1, 1, 0]
+3861 sample square intervals checked. Minimum log bound 5079.

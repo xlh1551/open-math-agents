@@ -1,0 +1,5 @@
+'FiveSeedForest.crn_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crn_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crn_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crn_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crn_child' depends on axioms: [propext, Classical.choice, Quot.sound]

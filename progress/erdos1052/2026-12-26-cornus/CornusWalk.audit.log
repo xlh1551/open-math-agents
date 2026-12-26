@@ -1,0 +1,5 @@
+'FiveSeedForest.crn_now' depends on axioms: [propext]
+'FiveSeedForest.crn_closed' depends on axioms: [propext]
+'FiveSeedForest.crn_blocked' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.crn_word' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.crn_ones' depends on axioms: [propext, Classical.choice, Quot.sound]

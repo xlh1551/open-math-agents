@@ -1,0 +1,8 @@
+Kernel checked CornusResidue (17 constants)
+Kernel checked CornusLine (45 constants)
+Kernel checked CornusMod (19 constants)
+Kernel checked CornusWalk (34 constants)
+Kernel checked CornusSquare (26 constants)
+Kernel checked CornusBound (26 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 167 constants including 160 theorem declarations
