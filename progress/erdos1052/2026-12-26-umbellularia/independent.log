@@ -1,0 +1,5 @@
+Periodic triples 1125 requiring extra checks [(46, 17, 19), (58, 17, 19), (58, 53, 7)]
+Ordinary triples and final rejection depths {(46, 17, 19): 52, (106, 17, 19): 112, (58, 17, 19): 64, (118, 17, 19): 124, (58, 53, 7): 64, (118, 53, 7): 124}
+Node visits {'basic': 8961, 'extended': 303, 'ordinary': 5730}
+Exponent and representative checks passed through t=4096
+The two congruences and fourth prefix digit exclude r=2 through 113

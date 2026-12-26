@@ -1,0 +1,6 @@
+'FiveSeedForest.umb_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.umb_rotate' depends on axioms: [propext]
+'FiveSeedForest.umb_front' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.umb_rhigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.umb_rlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.umb_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

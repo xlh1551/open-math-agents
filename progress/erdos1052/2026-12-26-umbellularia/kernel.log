@@ -1,0 +1,14 @@
+Kernel checked UmbellulariaFilters (7 constants)
+Kernel checked UmbellulariaShort (15 constants)
+Kernel checked UmbellulariaPath (15 constants)
+Kernel checked UmbellulariaResidues (20 constants)
+Kernel checked UmbellulariaPeriodic (33 constants)
+Kernel checked UmbellulariaTable (12 constants)
+Kernel checked UmbellulariaMiddle (6 constants)
+Kernel checked UmbellulariaLate (6 constants)
+Kernel checked UmbellulariaLast (8 constants)
+Kernel checked UmbellulariaExclusion (17 constants)
+Kernel checked UmbellulariaDeeper (26 constants)
+Kernel checked UmbellulariaBound (8 constants)
+Omitted 2 compiler-generated partial recursion helpers
+Kernel checked 173 constants including 155 theorem declarations

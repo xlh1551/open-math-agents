@@ -1,0 +1,3 @@
+'FiveSeedForest.umb_table' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.umb_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.umb_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
