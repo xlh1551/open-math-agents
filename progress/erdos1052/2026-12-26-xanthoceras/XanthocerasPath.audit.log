@@ -1,0 +1,5 @@
+'FiveSeedForest.xct_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xct_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xct_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xct_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xct_table' depends on axioms: [propext, Classical.choice, Quot.sound]

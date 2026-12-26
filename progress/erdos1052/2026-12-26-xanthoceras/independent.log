@@ -1,0 +1,10 @@
+Gap 44, t=25, 452 starts, last live depth 47, no endpoint.
+Quotients at depth t+10 [4596736, 9634816, 9641401, 12845056, 16516096]
+Gap 46, t=26, 736 starts, last live depth 84, no endpoint.
+Quotients at depth t+10 [19572080]
+N=4596736, all 11 residues excluded by depth 14.
+N=9634816, all 11 residues excluded by depth 35.
+N=9641401, all 11 residues excluded by depth 16.
+N=12845056, all 11 residues excluded by depth 58.
+N=16516096, all 11 residues excluded by depth 22.
+N=19572080, all 11 residues excluded by depth 9.
