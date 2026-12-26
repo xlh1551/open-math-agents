@@ -1,0 +1,12 @@
+Kernel checked EricaWalk (8 constants)
+Kernel checked EricaTables (6 constants)
+Kernel checked EricaStart (28 constants)
+Kernel checked EricaPath (17 constants)
+Kernel checked EricaLarge (6 constants)
+Kernel checked EricaExclude (21 constants)
+Kernel checked EricaPrune (8 constants)
+Kernel checked EricaParity (4 constants)
+Kernel checked EricaReach (19 constants)
+Kernel checked EricaBound (26 constants)
+Omitted 2 compiler-generated partial recursion helpers
+Kernel checked 143 constants including 125 theorem declarations

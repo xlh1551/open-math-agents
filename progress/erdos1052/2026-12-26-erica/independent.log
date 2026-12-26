@@ -1,0 +1,5 @@
+(3, 3) w 10 s 66 starts 20 leaves 4 excluded [(11, 2), (17, 2)] remaining 0
+(3, 3) w 14 s 130 starts 75 leaves 14 excluded [(11, 8), (17, 6)] remaining 0
+(0, 1) w 31 s 59 starts 16492 leaves 0 excluded [] remaining 0
+(0, 1) w 35 s 52 starts 59863 leaves 512 excluded [(7, 340), (11, 172)] remaining 0
+(3, 1) w 22 s 122 starts 657 leaves 9689 excluded [(7, 6567), (11, 2946), (13, 127), (17, 49)] remaining 0

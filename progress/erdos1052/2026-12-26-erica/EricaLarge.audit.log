@@ -1,0 +1,3 @@
+'FiveSeedForest.erc_left' depends on axioms: [propext]
+'FiveSeedForest.erc_right' depends on axioms: [propext]
+'FiveSeedForest.erc_thirty_five' depends on axioms: [propext]

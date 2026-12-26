@@ -1,0 +1,4 @@
+'FiveSeedForest.erc_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erc_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erc_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

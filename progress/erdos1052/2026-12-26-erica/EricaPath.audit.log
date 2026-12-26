@@ -1,0 +1,2 @@
+'FiveSeedForest.erc_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erc_path' depends on axioms: [propext, Classical.choice, Quot.sound]
