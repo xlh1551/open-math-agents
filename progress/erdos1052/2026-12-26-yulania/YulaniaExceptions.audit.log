@@ -1,0 +1,7 @@
+'FiveSeedForest.yul_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yul_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yul_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yul_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yul_clear_62980096' depends on axioms: [propext]
+'FiveSeedForest.yul_clear_67092481' depends on axioms: [propext]
+'FiveSeedForest.yul_exception' depends on axioms: [propext, Classical.choice, Quot.sound]

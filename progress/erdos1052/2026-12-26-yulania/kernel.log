@@ -1,0 +1,8 @@
+Kernel checked YulaniaSearch (17 constants)
+Kernel checked YulaniaRows (12 constants)
+Kernel checked YulaniaSuffix (104 constants)
+Kernel checked YulaniaExceptions (39 constants)
+Kernel checked YulaniaPath (51 constants)
+Kernel checked YulaniaBound (17 constants)
+Omitted 3 compiler-generated partial recursion helpers
+Kernel checked 240 constants including 219 theorem declarations

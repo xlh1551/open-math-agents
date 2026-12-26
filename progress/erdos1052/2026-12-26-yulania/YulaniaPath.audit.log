@@ -1,0 +1,5 @@
+'FiveSeedForest.yul_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yul_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yul_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yul_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yul_table' depends on axioms: [propext, Classical.choice, Quot.sound]
