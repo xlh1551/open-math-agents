@@ -1,0 +1,10 @@
+Kernel checked BetulaTable (24 constants)
+Kernel checked BetulaRun (45 constants)
+Kernel checked BetulaFilters (26 constants)
+Kernel checked BetulaBlocks (46 constants)
+Kernel checked BetulaPath (33 constants)
+Kernel checked BetulaZero (19 constants)
+Kernel checked BetulaCycle (29 constants)
+Kernel checked BetulaBound (16 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 238 constants including 221 theorem declarations

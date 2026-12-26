@@ -1,0 +1,4 @@
+'FiveSeedForest.btl_nineteen' depends on axioms: [propext]
+'FiveSeedForest.btl_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.btl_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.btl_survive' depends on axioms: [propext, Classical.choice, Quot.sound]

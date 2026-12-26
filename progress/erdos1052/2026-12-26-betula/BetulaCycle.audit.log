@@ -1,0 +1,3 @@
+'FiveSeedForest.btl_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.btl_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.btl_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

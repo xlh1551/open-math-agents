@@ -1,0 +1,4 @@
+'FiveSeedForest.btl_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.btl_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.btl_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.btl_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
