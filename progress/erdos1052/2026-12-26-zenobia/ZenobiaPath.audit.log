@@ -1,0 +1,4 @@
+'FiveSeedForest.znb_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.znb_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.znb_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.znb_table' depends on axioms: [propext, Classical.choice, Quot.sound]

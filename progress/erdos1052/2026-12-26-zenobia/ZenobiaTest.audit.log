@@ -1,0 +1,5 @@
+'FiveSeedForest.znb_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.znb_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.znb_node' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.znb_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.znb_end' depends on axioms: [propext, Classical.choice, Quot.sound]

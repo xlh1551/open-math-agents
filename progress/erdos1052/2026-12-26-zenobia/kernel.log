@@ -1,0 +1,6 @@
+Kernel checked ZenobiaTest (37 constants)
+Kernel checked ZenobiaSearch (26 constants)
+Kernel checked ZenobiaPath (47 constants)
+Kernel checked ZenobiaBound (12 constants)
+Omitted 3 compiler-generated partial recursion helpers
+Kernel checked 122 constants including 101 theorem declarations
