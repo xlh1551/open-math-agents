@@ -1,0 +1,6 @@
+'FiveSeedForest.dph_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

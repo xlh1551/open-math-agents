@@ -1,0 +1,6 @@
+'FiveSeedForest.dph_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_small' depends on axioms: [propext, Classical.choice, Quot.sound]

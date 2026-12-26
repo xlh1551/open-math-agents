@@ -1,0 +1,9 @@
+Kernel checked DaphnePrefix (34 constants)
+Kernel checked DaphneSquare (26 constants)
+Kernel checked DaphneRange (10 constants)
+Kernel checked DaphneTests (24 constants)
+Kernel checked DaphneLong (19 constants)
+Kernel checked DaphneShort (23 constants)
+Kernel checked DaphneBound (10 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 146 constants including 133 theorem declarations

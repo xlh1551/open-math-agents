@@ -1,0 +1,2 @@
+'FiveSeedForest.dph_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dph_long' depends on axioms: [propext, Classical.choice, Quot.sound]

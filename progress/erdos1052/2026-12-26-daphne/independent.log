@@ -1,0 +1,7 @@
+Paired states at 1 [(0, 0), (1, 0)]
+Paired states at 2 [(0, 0), (1, 0)]
+Paired states at 3 [(0, 0), (1, 0)]
+Paired states at 4 [(0, 0), (1, 0), (1, 1)]
+Possible digit sums modulo 15 [0, 1, 2, 3, 4, 6, 7, 8, 10, 14]
+First-one words through length seven [1, 1, 1, 1, 1, 1, 0]
+78730 admissible square interval samples checked
