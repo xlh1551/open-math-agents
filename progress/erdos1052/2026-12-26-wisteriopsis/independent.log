@@ -1,0 +1,5 @@
+High bits 29 low bits 60 legal high leaves 16493 compatible starts 8656 before the prime test 16
+Excluded all four excesses at t=62 for all 60 height residues
+High bits 37 low bits 62 legal high leaves 217286 compatible starts 114050 before the prime test 224
+All 224 suffixes fail for every extension modulo 7
+All rounding and coverage comparisons passed through t=10000

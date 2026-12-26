@@ -1,0 +1,7 @@
+'FiveSeedForest.wlw_cover' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.wlw_ban' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wlw_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wlw_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wlw_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wlw_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wlw_width' depends on axioms: [propext, Classical.choice, Quot.sound]

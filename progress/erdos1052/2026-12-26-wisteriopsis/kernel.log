@@ -1,0 +1,9 @@
+Kernel checked WisteriopsisSeven (3 constants)
+Kernel checked WisteriopsisWalk (10 constants)
+Kernel checked WisteriopsisRows (75 constants)
+Kernel checked WisteriopsisComplement (18 constants)
+Kernel checked WisteriopsisPath (16 constants)
+Kernel checked WisteriopsisTables (22 constants)
+Kernel checked WisteriopsisBound (35 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 179 constants including 167 theorem declarations
