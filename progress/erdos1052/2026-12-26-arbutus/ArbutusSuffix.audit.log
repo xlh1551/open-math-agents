@@ -1,0 +1,3 @@
+'FiveSeedForest.arb_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arb_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arb_possible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+Excluded 0xffffff000000 by [11]
+Excluded 0xfffffff0000000 by [11, 13]
+Excluded 0xf0f0f0f0f0f0f0f0 by [17]
+Excluded 0xff00ff00ff00ff00 by [11]
+Excluded 0xffff0000ffff0000 by [11, 13]
+Excluded 0x1e000ffffff000000 by [11]
+Excluded 0x1e0fffffff0000000 by [11]
+Excluded 0x1f00000fffff00000 by [13]
+Excluded 0x1f000fff000fff000 by [11]
+Excluded 0x1fe00ffffff000000 by [11]
+23 suffixes before avoidance, 13 after. Minimum trailing zeros 24.
+Powers of two cover every nonzero residue for (11, 13, 19)

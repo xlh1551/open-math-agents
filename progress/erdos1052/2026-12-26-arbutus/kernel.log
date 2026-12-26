@@ -1,0 +1,5 @@
+Kernel checked ArbutusSuffix (21 constants)
+Kernel checked ArbutusWalk (18 constants)
+Kernel checked ArbutusPrimes (8 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 47 constants including 40 theorem declarations
