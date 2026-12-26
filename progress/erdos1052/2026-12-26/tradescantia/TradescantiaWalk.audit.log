@@ -1,0 +1,3 @@
+'FiveSeedForest.trd_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trd_short' depends on axioms: [propext]
+'FiveSeedForest.trd_long' depends on axioms: [propext]

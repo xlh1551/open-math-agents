@@ -1,0 +1,2 @@
+'FiveSeedForest.trd_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trd_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

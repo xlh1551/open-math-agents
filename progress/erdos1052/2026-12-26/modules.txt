@@ -1,0 +1,13 @@
+SaponariaSquare
+SaponariaPair
+SaponariaDigit
+SaponariaShift
+SaponariaStart
+SaponariaLine
+SaponariaCeiling
+SaponariaThird
+SaponariaPersist
+SaponariaLate
+SaponariaResidue
+SaponariaEarlier
+SaponariaBound

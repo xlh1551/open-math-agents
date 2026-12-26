@@ -1,0 +1,4 @@
+Through 21 bits, 48 accepted pairs across levels, 3 at the last level. All force 11 trailing zeros.
+Through 117 bits, 972 accepted pairs across levels, 15 at the last level. All force 59 trailing zeros.
+small test exhausted 1800 starts and 43540 nodes. Last rejection at step 124.
+large test exhausted 1125 starts and 8491 nodes. Last rejection at step 51.
