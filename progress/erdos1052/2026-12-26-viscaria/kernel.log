@@ -1,0 +1,8 @@
+Kernel checked ViscariaSuffix (15 constants)
+Kernel checked ViscariaWalk (19 constants)
+Kernel checked ViscariaPrefix (29 constants)
+Kernel checked ViscariaExclusion (13 constants)
+Kernel checked ViscariaExtension (71 constants)
+Kernel checked ViscariaBound (30 constants)
+Omitted 2 compiler-generated partial recursion helpers
+Kernel checked 177 constants including 164 theorem declarations

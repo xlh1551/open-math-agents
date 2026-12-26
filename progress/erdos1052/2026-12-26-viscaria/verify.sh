@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Fresh builds on the December 26 sources, or replay with existing imports.
+set -euo pipefail
+export LEAN_NAT_MAX_SIZE=40000000000
+here=$(cd "$(dirname "$0")" && pwd)
+cd "$here"
+sha256sum -c --quiet SHA256SUMS
+python3 -B audit.py
+python3 -B check.py
+build=$(mktemp -d "${TMPDIR:-/tmp}/viscaria.XXXXXXXX")
+echo "Build directory $build"
+if [[ ${PREBUILT:-0} != 1 ]];then
+  base="$here/../2026-12-26"
+  test -f "$base/verify.sh"
+  TMPDIR="$build" bash "$base/verify.sh"
+  bases=("$build"/saponaria.????????)
+  [[ ${#bases[@]} == 1 && -d "${bases[0]}" ]]
+  pkg=${bases[0]}
+  if [[ ${CAMELLIA_FULL_UPSTREAM:-0} != 1 ]];then
+    export LEAN_PATH="$pkg/base:$LEAN_PATH"
+  fi
+  export LEAN_PATH="$pkg/tradescantia:$pkg/saponaria:$pkg/dependencies:$LEAN_PATH"
+  (cd "$here/../2026-12-26-umbellularia" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/umbellularia")
+  export LEAN_PATH="$build/umbellularia:$LEAN_PATH"
+fi
+bash replay.sh "$build/current"
+export LEAN_PATH="$build/current:$LEAN_PATH"
+mapfile -t modules < modules.txt
+lean -j1 -M5900 --run KernelReplay.lean "${modules[@]}"

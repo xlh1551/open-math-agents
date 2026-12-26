@@ -1,0 +1,2 @@
+'FiveSeedForest.vsc_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vsc_table' depends on axioms: [propext]

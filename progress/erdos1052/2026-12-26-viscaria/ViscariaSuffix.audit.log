@@ -1,0 +1,3 @@
+'FiveSeedForest.vsc_digit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.vsc_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vsc_node' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.vsc_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vsc_path' depends on axioms: [propext, Classical.choice, Quot.sound]

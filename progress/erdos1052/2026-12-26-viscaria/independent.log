@@ -1,0 +1,4 @@
+Bits 17 22 high leaves 345 with excess at least two 343 compatible starts 180 accepted low states 1069 last occupied level 21 survivors 0
+Bits 21 28 high leaves 1252 with excess at least two 1250 compatible starts 656 accepted low states 4057 last occupied level 27 survivors 0
+Bits 25 50 high leaves 4544 with excess at least two 4542 compatible starts 2384 accepted low states 15933 last occupied level 49 survivors 0
+All depth and rounding comparisons passed through t=4096
