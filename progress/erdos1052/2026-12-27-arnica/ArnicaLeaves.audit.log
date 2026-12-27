@@ -1,0 +1,6 @@
+'FiveSeedForest.arn_shifted_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_terminals_are_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_forest_weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_geo_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_odd_leaf_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'FiveSeedForest.arn_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_initial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]

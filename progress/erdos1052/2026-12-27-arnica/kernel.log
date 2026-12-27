@@ -1,0 +1,15 @@
+Kernel checked ArnicaLeaves (17 constants)
+Kernel checked ArnicaBalance (4 constants)
+Kernel checked ArnicaWeight (17 constants)
+Kernel checked ArnicaGap (16 constants)
+Kernel checked ArnicaQuotient (4 constants)
+Kernel checked ArnicaDisjoint (6 constants)
+Kernel checked ArnicaSeed (24 constants)
+Kernel checked ArnicaCost (6 constants)
+Kernel checked ArnicaShift (6 constants)
+Kernel checked ArnicaPower (10 constants)
+Kernel checked ArnicaDescent (13 constants)
+Kernel checked ArnicaResult (3 constants)
+Kernel checked ArnicaComplete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 130 constants including 118 theorem declarations

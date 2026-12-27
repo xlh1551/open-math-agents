@@ -1,0 +1,3 @@
+'FiveSeedForest.arn_shift_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_branch' depends on axioms: [propext, Classical.choice, Quot.sound]

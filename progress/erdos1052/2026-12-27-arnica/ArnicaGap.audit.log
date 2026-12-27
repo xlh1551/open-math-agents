@@ -1,0 +1,4 @@
+'FiveSeedForest.arn_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

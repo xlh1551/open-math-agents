@@ -1,0 +1,3 @@
+'FiveSeedForest.arn_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_cost_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_power' depends on axioms: [propext, Classical.choice, Quot.sound]

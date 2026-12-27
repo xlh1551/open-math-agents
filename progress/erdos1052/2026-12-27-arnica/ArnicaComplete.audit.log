@@ -1,0 +1,2 @@
+'FiveSeedForest.arn_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'FiveSeedForest.arn_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_cost_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_no_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arn_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
