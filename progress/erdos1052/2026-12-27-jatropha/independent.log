@@ -1,0 +1,14 @@
+p mod 8 1 positive k mod 8 2 negative 6
+p mod 8 3 positive k mod 8 6 negative 2
+p mod 8 5 positive k mod 8 2 negative 6
+p mod 8 7 positive k mod 8 6 negative 2
+q-1 >= 90 p, prefix length 7 values [254, 255] heights [1]
+q-1 >= 30 p, prefix length 5 values [62, 63] heights [1, 13]
+At u=25 and p mod 4 = 3, g mod 120 [1, 49] s mod 120 [13, 61]
+Remaining (u, g, h mod 60) [(23, 73, 13), (25, 73, 13), (27, 73, 13), (29, 73, 13)]
+u | m | prefixes | candidates | after squares | latest rejection
+23 | 48 | 30518 | 606 | 32 | 17
+25 | 49 | 37028 | 785 | 48 | 33
+27 | 50 | 44816 | 892 | 50 | 24
+29 | 51 | 54283 | 723 | 21 | 16
+Prefixes across all levels 309590 survivors 0

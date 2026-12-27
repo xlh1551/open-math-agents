@@ -1,0 +1,7 @@
+'FiveSeedForest.jtr_three_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_twenty_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_three_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_three_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_three_window' depends on axioms: [propext, Classical.choice, Quot.sound]

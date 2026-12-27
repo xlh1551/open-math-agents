@@ -1,0 +1,4 @@
+'FiveSeedForest.jtr_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_all' depends on axioms: [propext]
+'FiveSeedForest.jtr_tree' depends on axioms: [propext, Classical.choice, Quot.sound]

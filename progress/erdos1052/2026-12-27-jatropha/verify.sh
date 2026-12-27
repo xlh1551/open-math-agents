@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# Fresh builds on the December 26–27 sources, or replay with existing imports.
+set -euo pipefail
+export LEAN_NAT_MAX_SIZE=40000000000
+here=$(cd "$(dirname "$0")" && pwd)
+cd "$here"
+sha256sum -c --quiet SHA256SUMS
+python3 -B audit.py
+python3 -B check.py
+build=$(mktemp -d "${TMPDIR:-/tmp}/jatropha.XXXXXXXX")
+echo "Build directory $build"
+if [[ ${PREBUILT:-0} != 1 ]];then
+  base="$here/../2026-12-26"
+  test -f "$base/verify.sh"
+  TMPDIR="$build" bash "$base/verify.sh"
+  bases=("$build"/saponaria.????????)
+  [[ ${#bases[@]} == 1 && -d "${bases[0]}" ]]
+  pkg=${bases[0]}
+  if [[ ${CAMELLIA_FULL_UPSTREAM:-0} != 1 ]];then
+    export LEAN_PATH="$pkg/base:$LEAN_PATH"
+  fi
+  export LEAN_PATH="$pkg/tradescantia:$pkg/saponaria:$pkg/dependencies:$LEAN_PATH"
+  (cd "$here/../2026-12-26-umbellularia" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/umbellularia")
+  export LEAN_PATH="$build/umbellularia:$LEAN_PATH"
+  (cd "$here/../2026-12-26-viscaria" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/viscaria")
+  export LEAN_PATH="$build/viscaria:$LEAN_PATH"
+  (cd "$here/../2026-12-26-wisteriopsis" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/wisteriopsis")
+  export LEAN_PATH="$build/wisteriopsis:$LEAN_PATH"
+  (cd "$here/../2026-12-26-xanthoceras" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/xanthoceras")
+  export LEAN_PATH="$build/xanthoceras:$LEAN_PATH"
+  (cd "$here/../2026-12-26-yulania" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/yulania")
+  export LEAN_PATH="$build/yulania:$LEAN_PATH"
+  (cd "$here/../2026-12-26-zenobia" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/zenobia")
+  export LEAN_PATH="$build/zenobia:$LEAN_PATH"
+  (cd "$here/../2026-12-26-arbutus" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/arbutus")
+  export LEAN_PATH="$build/arbutus:$LEAN_PATH"
+  (cd "$here/../2026-12-26-betula" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/betula")
+  export LEAN_PATH="$build/betula:$LEAN_PATH"
+  (cd "$here/../2026-12-26-cornus" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/cornus")
+  export LEAN_PATH="$build/cornus:$LEAN_PATH"
+  (cd "$here/../2026-12-26-daphne" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/daphne")
+  export LEAN_PATH="$build/daphne:$LEAN_PATH"
+  (cd "$here/../2026-12-26-erica" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/erica")
+  export LEAN_PATH="$build/erica:$LEAN_PATH"
+  (cd "$here/../2026-12-26-forsythia" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/forsythia")
+  export LEAN_PATH="$build/forsythia:$LEAN_PATH"
+  (cd "$here/../2026-12-26-gleditsia" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/gleditsia")
+  export LEAN_PATH="$build/gleditsia:$LEAN_PATH"
+  (cd "$here/../2026-12-27-halesia" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/halesia")
+  export LEAN_PATH="$build/halesia:$LEAN_PATH"
+  (cd "$here/../2026-12-27-isatis" && sha256sum --quiet -c SHA256SUMS && bash replay.sh "$build/isatis")
+  export LEAN_PATH="$build/isatis:$LEAN_PATH"
+fi
+bash replay.sh "$build/current"
+export LEAN_PATH="$build/current:$LEAN_PATH"
+mapfile -t modules < modules.txt
+lean -j1 -M6600 --run KernelReplay.lean "${modules[@]}"

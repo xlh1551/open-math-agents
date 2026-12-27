@@ -1,0 +1,11 @@
+Kernel checked JatrophaTree (31 constants)
+Kernel checked JatrophaRowsA (354 constants)
+Kernel checked JatrophaRowsB (346 constants)
+Kernel checked JatrophaSign (48 constants)
+Kernel checked JatrophaPrefix (33 constants)
+Kernel checked JatrophaRange (39 constants)
+Kernel checked JatrophaCorner (6 constants)
+Kernel checked JatrophaExclude (6 constants)
+Kernel checked JatrophaBound (9 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 872 constants including 864 theorem declarations

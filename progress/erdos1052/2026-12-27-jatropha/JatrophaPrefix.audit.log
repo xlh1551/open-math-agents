@@ -1,0 +1,6 @@
+'FiveSeedForest.jtr_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_trim' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.jtr_height_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_saturated_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_saturated_one' depends on axioms: [propext, Classical.choice, Quot.sound]

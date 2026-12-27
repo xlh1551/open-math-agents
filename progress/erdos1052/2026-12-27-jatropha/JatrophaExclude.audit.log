@@ -1,0 +1,3 @@
+'FiveSeedForest.jtr_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jtr_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

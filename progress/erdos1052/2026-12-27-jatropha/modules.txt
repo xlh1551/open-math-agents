@@ -1,0 +1,9 @@
+JatrophaTree
+JatrophaRowsA
+JatrophaRowsB
+JatrophaSign
+JatrophaPrefix
+JatrophaRange
+JatrophaCorner
+JatrophaExclude
+JatrophaBound
