@@ -1,0 +1,15 @@
+Paid primes through shift 32768 for t=41 and t=53 34 37
+Omit 31 False assignments 81 free floor 208428315072661386794585360147298027/274877906944000000000000000000000000
+Omit 31 True assignments 27 free floor 82178326822910991275292468239/103079215104000000000000000000
+support 41 low False keys 34 base in billionths 885572210
+support 41 low True keys 24 base in billionths 890564858
+support 53 low False keys 37 base in billionths 884985935
+support 53 low True keys 29 base in billionths 889879054
+Sorted tables 60 exceptional entries 366
+Terminal products checked 348 default numerator 999938964
+41 low vectors 715 ratio below one 423 retained 0 flag cases 0 least margin in millionths -
+41 middle vectors 715 ratio below one 423 retained 0 flag cases 0 least margin in millionths -
+41 high vectors 715 ratio below one 423 retained 0 flag cases 0 least margin in millionths -
+53 low vectors 715 ratio below one 416 retained 18 flag cases 100 least margin in millionths 70
+53 middle vectors 715 ratio below one 416 retained 0 flag cases 0 least margin in millionths -
+53 high vectors 715 ratio below one 416 retained 3 flag cases 16 least margin in millionths 103

@@ -1,0 +1,3 @@
+'FiveSeedForest.cru_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cru_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cru_check' depends on axioms: [propext, Classical.choice, Quot.sound]
