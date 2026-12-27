@@ -1,0 +1,4 @@
+'FiveSeedForest.hyr_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hyr_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hyr_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hyr_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

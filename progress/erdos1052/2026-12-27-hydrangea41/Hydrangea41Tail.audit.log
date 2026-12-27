@@ -1,0 +1,4 @@
+'FiveSeedForest.hyr_tail_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hyr_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hyr_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hyr_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
