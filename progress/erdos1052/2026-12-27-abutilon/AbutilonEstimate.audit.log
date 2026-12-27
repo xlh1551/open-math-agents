@@ -1,0 +1,4 @@
+'FiveSeedForest.abt_ratio_square' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.abt_q_bound' depends on axioms: [propext]
+'FiveSeedForest.abt_z_bound' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.abt_estimate' depends on axioms: [propext, Quot.sound]

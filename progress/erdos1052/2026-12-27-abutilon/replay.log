@@ -1,0 +1,19 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+AbutilonNorm verified
+AbutilonDescent verified
+AbutilonWitness verified
+AbutilonRadius verified
+AbutilonForce verified
+AbutilonMagnitude verified
+AbutilonEven verified
+AbutilonPowers verified
+AbutilonEliminate verified
+AbutilonEstimate verified
+AbutilonDominance verified
+AbutilonPositive verified
+AbutilonRoom verified
+AbutilonHeight verified
+07:07:06 AbutilonLog
+07:07:10 AbutilonComplete
+16 modules and 42 theorem reports checked
+All reports checked

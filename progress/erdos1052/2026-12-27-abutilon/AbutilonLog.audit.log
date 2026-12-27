@@ -1,0 +1,2 @@
+'FiveSeedForest.abt_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.abt_five' depends on axioms: [propext, Classical.choice, Quot.sound]

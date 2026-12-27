@@ -1,0 +1,18 @@
+Kernel checked AbutilonNorm (7 constants)
+Kernel checked AbutilonDescent (16 constants)
+Kernel checked AbutilonWitness (10 constants)
+Kernel checked AbutilonRadius (7 constants)
+Kernel checked AbutilonForce (10 constants)
+Kernel checked AbutilonMagnitude (17 constants)
+Kernel checked AbutilonEven (6 constants)
+Kernel checked AbutilonPowers (13 constants)
+Kernel checked AbutilonEliminate (6 constants)
+Kernel checked AbutilonEstimate (27 constants)
+Kernel checked AbutilonDominance (5 constants)
+Kernel checked AbutilonPositive (10 constants)
+Kernel checked AbutilonRoom (5 constants)
+Kernel checked AbutilonHeight (5 constants)
+Kernel checked AbutilonLog (7 constants)
+Kernel checked AbutilonComplete (5 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 156 constants including 152 theorem declarations

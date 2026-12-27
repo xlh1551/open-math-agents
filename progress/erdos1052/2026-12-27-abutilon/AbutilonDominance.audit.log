@@ -1,0 +1,2 @@
+'FiveSeedForest.abt_seq_tight' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.abt_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]

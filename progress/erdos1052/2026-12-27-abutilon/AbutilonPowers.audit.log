@@ -1,0 +1,5 @@
+'FiveSeedForest.abt_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.abt_square' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.abt_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.abt_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.abt_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
