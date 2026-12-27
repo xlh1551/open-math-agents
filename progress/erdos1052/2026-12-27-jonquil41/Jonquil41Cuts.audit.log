@@ -1,0 +1,4 @@
+'FiveSeedForest.jct_pos' does not depend on any axioms
+'FiveSeedForest.jct_cmp' does not depend on any axioms
+'FiveSeedForest.jct_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jct_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
