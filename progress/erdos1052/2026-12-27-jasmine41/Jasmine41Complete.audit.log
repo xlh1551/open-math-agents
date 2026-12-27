@@ -1,0 +1,3 @@
+'FiveSeedForest.jbr_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jbr_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jbr_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'FiveSeedForest.jbr_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jbr_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jbr_blt' depends on axioms: [propext]
+'FiveSeedForest.jbr_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jbr_cmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jbr_rate41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jbr_rate79' depends on axioms: [propext, Classical.choice, Quot.sound]
