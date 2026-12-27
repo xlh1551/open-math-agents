@@ -1,0 +1,2 @@
+'FiveSeedForest.csp_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csp_live' depends on axioms: [propext, Classical.choice, Quot.sound]

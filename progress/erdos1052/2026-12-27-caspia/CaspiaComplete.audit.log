@@ -1,0 +1,2 @@
+'FiveSeedForest.csp_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csp_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

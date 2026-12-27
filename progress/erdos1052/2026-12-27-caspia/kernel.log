@@ -1,0 +1,10 @@
+Kernel checked CaspiaSieve (3 constants)
+Kernel checked CaspiaFactors (16 constants)
+Kernel checked CaspiaSmooth (15 constants)
+Kernel checked CaspiaOptions (12 constants)
+Kernel checked CaspiaChecks (4 constants)
+Kernel checked CaspiaStep (10 constants)
+Kernel checked CaspiaSound (12 constants)
+Kernel checked CaspiaComplete (3 constants)
+Omitted 3 compiler-generated partial recursion helpers
+Kernel checked 75 constants including 54 theorem declarations
