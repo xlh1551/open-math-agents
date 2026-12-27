@@ -1,0 +1,14 @@
+Kernel checked CitrusLists (18 constants)
+Kernel checked CitrusCoverage (7 constants)
+Kernel checked CitrusBase (5 constants)
+Kernel checked CitrusPaid (4 constants)
+Kernel checked CitrusPrices (41 constants)
+Kernel checked CitrusEntry (8 constants)
+Kernel checked CitrusProduct (8 constants)
+Kernel checked CitrusOverlap (4 constants)
+Kernel checked CitrusJoint (3 constants)
+Kernel checked CitrusVectors (11 constants)
+Kernel checked CitrusChecks (5 constants)
+Kernel checked CitrusComplete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 117 constants including 94 theorem declarations

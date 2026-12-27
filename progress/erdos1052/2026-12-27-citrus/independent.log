@@ -1,0 +1,12 @@
+support 41 small paid terminals 24 product in millionths rounded down 906542
+support 53 small paid terminals 27 product in millionths rounded down 906375
+label 11 first witness 43 bounds in millionths 997603 998423
+label 17 first witness 271 bounds in millionths 995767 997617
+label 19 first witness 151 bounds in millionths 997256 997489
+label 41 first witness 163 bounds in millionths 997596 999576
+label 53 first witness 211 bounds in millionths 997479 999339
+label 79 first witness 157 bounds in millionths 997941 998334
+support 41 exception False preliminary rejections 48 strict comparisons 78 closest (79, 79, 79, 79, 79) M 3077056399 m 32 gap in billionths rounded down 2243458
+support 41 exception True preliminary rejections 48 strict comparisons 78 closest (79, 79, 79, 79, 79) M 3077056399 m 32 gap in billionths rounded down 911266
+support 53 exception False preliminary rejections 53 strict comparisons 73 closest (17, 53, 79, 79, 79) M 444228139 m 29 gap in billionths rounded down 1553180
+support 53 exception True preliminary rejections 53 strict comparisons 73 closest (17, 53, 79, 79, 79) M 444228139 m 29 gap in billionths rounded down 216725

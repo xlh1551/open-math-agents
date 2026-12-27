@@ -1,0 +1,2 @@
+'FiveSeedForest.cle_mem' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cle_expand' depends on axioms: [propext, Classical.choice, Quot.sound]

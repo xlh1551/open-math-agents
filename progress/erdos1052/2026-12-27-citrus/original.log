@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+14:02:01 CitrusLists
+14:02:08 CitrusCoverage
+14:02:15 CitrusBase
+14:02:22 CitrusPaid
+14:02:29 CitrusPrices
+14:02:38 CitrusEntry
+14:02:45 CitrusProduct
+14:02:53 CitrusOverlap
+14:03:01 CitrusJoint
+14:03:10 CitrusVectors
+14:03:18 CitrusChecks
+14:03:26 CitrusComplete
+12 modules and 37 theorem reports checked
+All reports checked

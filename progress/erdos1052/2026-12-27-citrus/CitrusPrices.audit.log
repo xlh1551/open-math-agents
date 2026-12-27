@@ -1,0 +1,4 @@
+'FiveSeedForest.clk_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clk_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clk_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clk_check' depends on axioms: [propext, Classical.choice, Quot.sound]

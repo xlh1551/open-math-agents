@@ -1,0 +1,3 @@
+'FiveSeedForest.clk_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clk_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clk_group' depends on axioms: [propext, Classical.choice, Quot.sound]

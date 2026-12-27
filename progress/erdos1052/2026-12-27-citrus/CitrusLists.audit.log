@@ -1,0 +1,4 @@
+'FiveSeedForest.cit_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cit_default' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cit_base_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cit_list' depends on axioms: [propext, Classical.choice, Quot.sound]

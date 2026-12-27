@@ -1,0 +1,2 @@
+'FiveSeedForest.cit_test' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cit_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
