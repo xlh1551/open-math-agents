@@ -1,0 +1,5 @@
+'FiveSeedForest.agr_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_totient_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_factorial_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

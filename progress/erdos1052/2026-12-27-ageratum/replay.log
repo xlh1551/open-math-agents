@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+AgeratumPrimes verified
+AgeratumBridge verified
+AgeratumSmooth verified
+AgeratumTotient verified
+AgeratumCRT verified
+AgeratumGrowth verified
+AgeratumAverage verified
+AgeratumOffsets verified
+AgeratumGap verified
+AgeratumBlocks verified
+08:00:04 AgeratumConsecutive
+11 modules and 34 theorem reports checked
+All reports checked

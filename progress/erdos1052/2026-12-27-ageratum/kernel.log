@@ -1,0 +1,13 @@
+Kernel checked AgeratumPrimes (16 constants)
+Kernel checked AgeratumBridge (6 constants)
+Kernel checked AgeratumSmooth (1 constants)
+Kernel checked AgeratumTotient (10 constants)
+Kernel checked AgeratumCRT (5 constants)
+Kernel checked AgeratumGrowth (15 constants)
+Kernel checked AgeratumAverage (5 constants)
+Kernel checked AgeratumOffsets (10 constants)
+Kernel checked AgeratumGap (4 constants)
+Kernel checked AgeratumBlocks (15 constants)
+Kernel checked AgeratumConsecutive (9 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 96 constants including 94 theorem declarations

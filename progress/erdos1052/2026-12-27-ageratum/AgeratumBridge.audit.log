@@ -1,0 +1,2 @@
+'FiveSeedForest.agr_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

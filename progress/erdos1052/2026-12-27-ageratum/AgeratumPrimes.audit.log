@@ -1,0 +1,7 @@
+'FiveSeedForest.agr_pi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_pi_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_large_power' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.agr_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.agr_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_top_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_budget' depends on axioms: [propext, Quot.sound]

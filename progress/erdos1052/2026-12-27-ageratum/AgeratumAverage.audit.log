@@ -1,0 +1,4 @@
+'FiveSeedForest.agr_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_thin' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.agr_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_spares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agr_block' depends on axioms: [propext, Classical.choice, Quot.sound]

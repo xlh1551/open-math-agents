@@ -1,0 +1,6 @@
+Dyadic totient inequality checked for k = 1 through 9
+C, D, x = 2 5 32 offsets 64 fresh assignments 8
+C, D, x = 3 6 64 offsets 192 fresh assignments 22
+C, D, x = 4 7 128 offsets 512 fresh assignments 48
+C, D, x = 5 8 256 offsets 1280 fresh assignments 129
+Consecutive primes 31397 31469 height test across 33 exponents
