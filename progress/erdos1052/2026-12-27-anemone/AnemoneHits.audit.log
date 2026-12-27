@@ -1,0 +1,6 @@
+'FiveSeedForest.anm_cong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.anm_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_success' depends on axioms: [propext, Classical.choice, Quot.sound]

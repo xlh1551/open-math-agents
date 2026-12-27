@@ -1,0 +1,4 @@
+'FiveSeedForest.anm_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anm_center' depends on axioms: [propext, Classical.choice, Quot.sound]

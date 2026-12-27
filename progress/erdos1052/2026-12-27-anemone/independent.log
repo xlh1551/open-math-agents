@@ -1,0 +1,5 @@
+M, j, primes, sum, square sum, maximum 16 1 16 109 109 1
+M, j, primes, sum, square sum, maximum 16 513 16 109 121 2
+M, j, primes, sum, square sum, maximum 131344 7 15 96 98 2
+M, j, primes, sum, square sum, maximum 0 0 0 0 0 0
+Passed 24 reduced rows and the exact Chebyshev constant

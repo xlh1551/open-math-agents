@@ -1,0 +1,8 @@
+Kernel checked AnemoneHits (10 constants)
+Kernel checked AnemoneIncidence (8 constants)
+Kernel checked AnemoneMoments (7 constants)
+Kernel checked AnemoneChebyshev (2 constants)
+Kernel checked AnemoneVariance (9 constants)
+Kernel checked AnemoneComplete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 39 constants including 34 theorem declarations
