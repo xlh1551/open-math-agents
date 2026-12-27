@@ -1,0 +1,4 @@
+'FiveSeedForest.ffw_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ffw_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ffw_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ffw_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

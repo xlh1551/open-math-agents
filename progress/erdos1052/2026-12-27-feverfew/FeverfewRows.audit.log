@@ -1,0 +1,5 @@
+'FiveSeedForest.ffw_short' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ffw_middle' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ffw_long' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ffw_rows' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ffw_test' depends on axioms: [propext, Quot.sound]
