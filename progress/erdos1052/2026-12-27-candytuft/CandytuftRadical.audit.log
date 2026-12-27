@@ -1,0 +1,3 @@
+'FiveSeedForest.cdy_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdy_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdy_lead' depends on axioms: [propext, Classical.choice, Quot.sound]

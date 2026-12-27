@@ -1,0 +1,2 @@
+'FiveSeedForest.cdy_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdy_window' depends on axioms: [propext, Classical.choice, Quot.sound]
