@@ -1,0 +1,2 @@
+'FiveSeedForest.aly_tail_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

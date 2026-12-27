@@ -1,0 +1,4 @@
+'FiveSeedForest.aly_loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_column' depends on axioms: [propext, Classical.choice, Quot.sound]

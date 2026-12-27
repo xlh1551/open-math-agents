@@ -1,0 +1,7 @@
+'FiveSeedForest.aly_free_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_equal' depends on axioms: [propext, Classical.choice, Quot.sound]

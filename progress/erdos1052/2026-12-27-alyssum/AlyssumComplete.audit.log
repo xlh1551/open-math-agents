@@ -1,0 +1,4 @@
+'FiveSeedForest.aly_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_count' depends on axioms: [propext, Classical.choice, Quot.sound]

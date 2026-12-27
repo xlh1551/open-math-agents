@@ -1,0 +1,5 @@
+'FiveSeedForest.aly_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_omit_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_sift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_free_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

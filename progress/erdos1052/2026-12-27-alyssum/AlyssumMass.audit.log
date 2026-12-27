@@ -1,0 +1,3 @@
+'FiveSeedForest.aly_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

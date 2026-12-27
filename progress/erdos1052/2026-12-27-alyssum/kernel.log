@@ -1,0 +1,11 @@
+Kernel checked AlyssumBase (12 constants)
+Kernel checked AlyssumFree (14 constants)
+Kernel checked AlyssumProduct (9 constants)
+Kernel checked AlyssumTail (5 constants)
+Kernel checked AlyssumLoss (11 constants)
+Kernel checked AlyssumMass (4 constants)
+Kernel checked AlyssumDyadic (11 constants)
+Kernel checked AlyssumScale (12 constants)
+Kernel checked AlyssumComplete (5 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 83 constants including 72 theorem declarations
