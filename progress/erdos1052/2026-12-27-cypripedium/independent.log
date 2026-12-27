@@ -1,0 +1,8 @@
+base 11 possible small primes 26
+base 17 possible small primes 30
+base 19 possible small primes 30
+base 41 possible small primes 32
+base 53 possible small primes 28
+base 79 possible small primes 22
+candidates 170 after sieve 58 primes 45
+height exponent 1045 tail factor 262139/262144

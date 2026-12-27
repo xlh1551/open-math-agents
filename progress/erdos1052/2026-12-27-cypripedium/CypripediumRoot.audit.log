@@ -1,0 +1,5 @@
+'FiveSeedForest.cypd_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cypd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cypd_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cypd_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cypd_select' depends on axioms: [propext, Classical.choice, Quot.sound]
