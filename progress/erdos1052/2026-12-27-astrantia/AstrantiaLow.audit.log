@@ -1,0 +1,6 @@
+'FiveSeedForest.ast_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_low_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_upper_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_lower_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_low' depends on axioms: [propext, Classical.choice, Quot.sound]

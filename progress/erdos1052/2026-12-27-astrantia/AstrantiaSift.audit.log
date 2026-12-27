@@ -1,0 +1,4 @@
+'FiveSeedForest.ast_small_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_sift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_small_div' depends on axioms: [propext, Classical.choice, Quot.sound]

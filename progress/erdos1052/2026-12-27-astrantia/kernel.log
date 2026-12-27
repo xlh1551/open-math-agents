@@ -1,0 +1,15 @@
+Kernel checked AstrantiaPrice (21 constants)
+Kernel checked AstrantiaRatio (12 constants)
+Kernel checked AstrantiaFree (13 constants)
+Kernel checked AstrantiaRestrict (7 constants)
+Kernel checked AstrantiaWeight (18 constants)
+Kernel checked AstrantiaTable (13 constants)
+Kernel checked AstrantiaTail (8 constants)
+Kernel checked AstrantiaSift (22 constants)
+Kernel checked AstrantiaCutoff (19 constants)
+Kernel checked AstrantiaLow (6 constants)
+Kernel checked AstrantiaSharp (5 constants)
+Kernel checked AstrantiaResult (12 constants)
+Kernel checked AstrantiaComplete (9 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 165 constants including 146 theorem declarations

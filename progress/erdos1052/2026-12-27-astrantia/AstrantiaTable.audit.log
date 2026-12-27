@@ -1,0 +1,3 @@
+'FiveSeedForest.ast_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_table' depends on axioms: [propext, Classical.choice, Quot.sound]

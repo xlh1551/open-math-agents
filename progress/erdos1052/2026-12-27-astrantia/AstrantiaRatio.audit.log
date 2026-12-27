@@ -1,0 +1,3 @@
+'FiveSeedForest.ast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

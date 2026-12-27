@@ -1,0 +1,4 @@
+'FiveSeedForest.ast_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_no_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

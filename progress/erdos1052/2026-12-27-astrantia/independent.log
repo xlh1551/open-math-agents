@@ -1,0 +1,5 @@
+Small possible roots before order and primality checks [211, 1483, 2755]
+Successive pool sizes [45, 20, 12, 10]
+Admissible subsets and surviving triples 42 [((7, 13, 127), 53, 7)]
+Heads [13, 127] exact excess 12677872941203/152236482730393600
+Heads [127, 1663] exact excess 510630979781/13286093038288896

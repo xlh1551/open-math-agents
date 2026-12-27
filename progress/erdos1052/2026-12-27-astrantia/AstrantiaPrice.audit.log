@@ -1,0 +1,5 @@
+'FiveSeedForest.ast_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_price' depends on axioms: [propext, Classical.choice, Quot.sound]

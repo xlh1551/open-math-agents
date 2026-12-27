@@ -1,0 +1,7 @@
+'FiveSeedForest.ast_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_half' depends on axioms: [propext, Classical.choice, Quot.sound]

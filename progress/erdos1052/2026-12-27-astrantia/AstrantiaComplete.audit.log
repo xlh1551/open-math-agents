@@ -1,0 +1,4 @@
+'FiveSeedForest.ast_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ast_three' depends on axioms: [propext, Classical.choice, Quot.sound]
