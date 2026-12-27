@@ -1,0 +1,7 @@
+'FiveSeedForest.cymb_part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cymb_part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cymb_part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cymb_part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cymb_part4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cymb_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cymb_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
