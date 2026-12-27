@@ -1,0 +1,3 @@
+'FiveSeedForest.clv_sift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]

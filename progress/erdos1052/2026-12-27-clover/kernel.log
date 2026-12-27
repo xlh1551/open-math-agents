@@ -1,0 +1,15 @@
+Kernel checked CloverHarmonic (5 constants)
+Kernel checked CloverLedger (4 constants)
+Kernel checked CloverFortyOne (9 constants)
+Kernel checked CloverFiftyThree (9 constants)
+Kernel checked CloverLists (1 constants)
+Kernel checked CloverTail (14 constants)
+Kernel checked CloverFloor (21 constants)
+Kernel checked CloverUpper (14 constants)
+Kernel checked CloverSplit (16 constants)
+Kernel checked CloverTests (7 constants)
+Kernel checked CloverBound (16 constants)
+Kernel checked CloverWeight (9 constants)
+Kernel checked CloverComplete (16 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 141 constants including 120 theorem declarations

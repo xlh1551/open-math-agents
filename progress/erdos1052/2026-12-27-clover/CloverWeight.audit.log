@@ -1,0 +1,5 @@
+'FiveSeedForest.clv_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

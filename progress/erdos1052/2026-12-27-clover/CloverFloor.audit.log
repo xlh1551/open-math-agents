@@ -1,0 +1,6 @@
+'FiveSeedForest.clv_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_z_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

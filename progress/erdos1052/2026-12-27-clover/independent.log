@@ -1,0 +1,8 @@
+support 41 rows 327 proper divisors 97 terminals 28 rounded lower bound 1656964161/2500000000
+support 53 rows 317 proper divisors 93 terminals 31 rounded lower bound 1654762091/2500000000
+First five forced terminals checked for both supports
+exponent 2 terminal gaps for 127 and 157 positive
+exponent 4 terminal gaps for 127 and 157 positive
+Parent tests 8 minimum gap in millionths, rounded down 48
+Forced primes 7 13 31 37 43 61 67 73 103 127 157
+Five lifting factors for 17 checked

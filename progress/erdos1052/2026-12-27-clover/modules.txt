@@ -1,0 +1,13 @@
+CloverHarmonic
+CloverLedger
+CloverFortyOne
+CloverFiftyThree
+CloverLists
+CloverTail
+CloverFloor
+CloverUpper
+CloverSplit
+CloverTests
+CloverBound
+CloverWeight
+CloverComplete

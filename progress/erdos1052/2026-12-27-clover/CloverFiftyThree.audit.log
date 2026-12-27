@@ -1,0 +1,5 @@
+'FiveSeedForest.clv_support53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_rows53' depends on axioms: [propext]
+'FiveSeedForest.clv_order53' does not depend on any axioms
+'FiveSeedForest.clv_sum53' depends on axioms: [propext]
+'FiveSeedForest.clv_excess53' depends on axioms: [propext, Classical.choice, Quot.sound]

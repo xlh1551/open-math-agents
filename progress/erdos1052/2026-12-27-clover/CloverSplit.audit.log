@@ -1,0 +1,5 @@
+'FiveSeedForest.clv_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clv_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
