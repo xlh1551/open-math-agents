@@ -1,0 +1,4 @@
+'FiveSeedForest.aur_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_shell_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_shell_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

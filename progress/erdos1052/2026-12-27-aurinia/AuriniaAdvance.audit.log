@@ -1,0 +1,3 @@
+'FiveSeedForest.aur_reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_option' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_advance' depends on axioms: [propext, Classical.choice, Quot.sound]

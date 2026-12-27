@@ -1,0 +1,4 @@
+'FiveSeedForest.aur_no271' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_no1627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_price' depends on axioms: [propext, Classical.choice, Quot.sound]

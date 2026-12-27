@@ -1,0 +1,17 @@
+AuriniaBase
+AuriniaExtract
+AuriniaState
+AuriniaHeads
+AuriniaRatio
+AuriniaFirst
+AuriniaScreen
+AuriniaKeep
+AuriniaShell
+AuriniaAdvance
+AuriniaRoot
+AuriniaCross
+AuriniaStep
+AuriniaRow
+AuriniaStart
+AuriniaSeven
+AuriniaComplete

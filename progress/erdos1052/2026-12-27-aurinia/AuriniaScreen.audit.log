@@ -1,0 +1,4 @@
+'FiveSeedForest.aur_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_eligible' depends on axioms: [propext, Classical.choice, Quot.sound]

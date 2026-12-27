@@ -1,0 +1,9 @@
+Trial division
+Initial states 20
+Counts for b = 1 to 37 [20, 20, 34, 46, 53, 108, 121, 201, 109, 206, 73, 111, 65, 207, 50, 72, 54, 113, 165, 317, 66, 158, 45, 81, 25, 45, 11, 11, 10, 10, 12, 22, 4, 4, 1, 1, 0]
+Maximum width 7 possible root and index [(1627, 271)]
+Necessary congruences on ordinary vertices
+Initial states 20
+Counts for b = 1 to 37 [20, 20, 34, 46, 53, 108, 121, 201, 109, 206, 73, 111, 65, 207, 50, 72, 54, 113, 165, 317, 66, 158, 45, 81, 25, 45, 11, 11, 10, 10, 12, 22, 4, 4, 1, 1, 0]
+Maximum width 7 possible root and index [(1627, 271)]
+The exceptional index fails the divisor test.

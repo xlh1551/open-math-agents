@@ -1,0 +1,3 @@
+'FiveSeedForest.aur_large_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aur_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
