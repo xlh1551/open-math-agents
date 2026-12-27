@@ -1,0 +1,4 @@
+'FiveSeedForest.tth_row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_band_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_geo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_tail_card' depends on axioms: [propext, Classical.choice, Quot.sound]

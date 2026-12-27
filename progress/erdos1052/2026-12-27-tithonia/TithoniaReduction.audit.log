@@ -1,0 +1,6 @@
+'FiveSeedForest.tth_next_a' depends on axioms: [propext]
+'FiveSeedForest.tth_next_b' depends on axioms: [propext]
+'FiveSeedForest.tth_trace' depends on axioms: [propext]
+'FiveSeedForest.tth_norm' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tth_quad' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tth_power' depends on axioms: [propext, Classical.choice, Quot.sound]

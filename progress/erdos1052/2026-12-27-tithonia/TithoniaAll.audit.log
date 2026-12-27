@@ -1,0 +1,3 @@
+'FiveSeedForest.tth_all_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_all_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_at_256' depends on axioms: [propext, Classical.choice, Quot.sound]

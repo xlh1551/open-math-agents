@@ -1,0 +1,2 @@
+'FiveSeedForest.tth_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_signed' depends on axioms: [propext, Classical.choice, Quot.sound]

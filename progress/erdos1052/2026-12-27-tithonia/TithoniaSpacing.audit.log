@@ -1,0 +1,3 @@
+'FiveSeedForest.tth_exponential' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tth_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]

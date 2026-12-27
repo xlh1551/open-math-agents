@@ -1,0 +1,4 @@
+'FiveSeedForest.tth_pair_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_all_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_all_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

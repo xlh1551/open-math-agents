@@ -1,0 +1,3 @@
+'FiveSeedForest.tth_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

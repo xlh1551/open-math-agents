@@ -1,0 +1,20 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+04:32:43 TithoniaReduction
+04:32:47 TithoniaRoot
+04:32:52 TithoniaScale
+04:32:57 TithoniaCompare
+04:33:01 TithoniaSpacing
+04:33:05 TithoniaSlack
+04:33:09 TithoniaIndex
+04:33:14 TithoniaSigned
+04:33:19 TithoniaUnit
+04:33:23 TithoniaCandidates
+04:33:27 TithoniaCount
+04:33:31 TithoniaPositive
+04:33:37 TithoniaMany
+04:33:41 TithoniaFinish
+04:33:45 TithoniaWitness
+04:33:52 TithoniaCover
+04:33:55 TithoniaAll
+17 modules and 45 theorem reports checked
+All reports checked

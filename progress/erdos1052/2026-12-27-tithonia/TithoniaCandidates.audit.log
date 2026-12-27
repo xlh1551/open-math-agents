@@ -1,0 +1,2 @@
+'FiveSeedForest.tth_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tth_high' depends on axioms: [propext, Classical.choice, Quot.sound]
