@@ -1,0 +1,8 @@
+Kernel checked CosmosRoot (12 constants)
+Kernel checked CosmosOutside (10 constants)
+Kernel checked CosmosReserve (5 constants)
+Kernel checked CosmosTail (7 constants)
+Kernel checked CosmosUpper (10 constants)
+Kernel checked CosmosComplete (2 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 46 constants including 38 theorem declarations

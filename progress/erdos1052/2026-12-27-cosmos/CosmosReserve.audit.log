@@ -1,0 +1,4 @@
+'FiveSeedForest.csm_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csm_pair_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csm_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csm_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

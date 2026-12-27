@@ -1,0 +1,4 @@
+'FiveSeedForest.csm_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csm_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csm_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csm_select' depends on axioms: [propext, Classical.choice, Quot.sound]
