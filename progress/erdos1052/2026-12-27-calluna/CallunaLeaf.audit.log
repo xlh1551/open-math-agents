@@ -1,0 +1,4 @@
+'FiveSeedForest.cln_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cln_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cln_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cln_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]

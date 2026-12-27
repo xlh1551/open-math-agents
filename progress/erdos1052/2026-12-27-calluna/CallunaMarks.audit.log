@@ -1,0 +1,3 @@
+'FiveSeedForest.cln_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cln_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cln_height' depends on axioms: [propext, Classical.choice, Quot.sound]

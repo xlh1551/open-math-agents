@@ -1,0 +1,2 @@
+'FiveSeedForest.cln_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cln_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

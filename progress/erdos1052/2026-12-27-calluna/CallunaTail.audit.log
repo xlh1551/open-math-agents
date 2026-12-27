@@ -1,0 +1,2 @@
+'FiveSeedForest.cln_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cln_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

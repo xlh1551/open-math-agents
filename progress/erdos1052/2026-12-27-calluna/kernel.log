@@ -1,0 +1,14 @@
+Kernel checked CallunaMarks (5 constants)
+Kernel checked CallunaLeaf (10 constants)
+Kernel checked CallunaTail (5 constants)
+Kernel checked CallunaScore (6 constants)
+Kernel checked CallunaAttach (4 constants)
+Kernel checked CallunaStrict (8 constants)
+Kernel checked CallunaChain (9 constants)
+Kernel checked CallunaDescent (9 constants)
+Kernel checked CallunaTop (2 constants)
+Kernel checked CallunaResult (6 constants)
+Kernel checked CallunaScale (14 constants)
+Kernel checked CallunaComplete (2 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 80 constants including 76 theorem declarations
