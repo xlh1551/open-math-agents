@@ -1,0 +1,4 @@
+'FiveSeedForest.emi_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_forced' depends on axioms: [propext, Classical.choice, Quot.sound]

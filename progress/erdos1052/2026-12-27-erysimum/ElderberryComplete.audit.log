@@ -1,0 +1,6 @@
+'FiveSeedForest.eld_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

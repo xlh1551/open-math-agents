@@ -1,0 +1,5 @@
+'FiveSeedForest.erm_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

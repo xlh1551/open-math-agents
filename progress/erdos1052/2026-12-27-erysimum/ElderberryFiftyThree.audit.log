@@ -1,0 +1,5 @@
+'FiveSeedForest.eld_support_fifty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_rows_fifty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_order_fifty_three' does not depend on any axioms
+'FiveSeedForest.eld_sum_fifty_three' depends on axioms: [propext]
+'FiveSeedForest.eld_excess_fifty_three' depends on axioms: [propext, Classical.choice, Quot.sound]

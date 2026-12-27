@@ -1,0 +1,3 @@
+'FiveSeedForest.erm_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

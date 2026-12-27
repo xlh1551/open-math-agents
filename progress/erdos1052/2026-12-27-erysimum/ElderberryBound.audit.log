@@ -1,0 +1,5 @@
+'FiveSeedForest.eld_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.erm_key_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_terminal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

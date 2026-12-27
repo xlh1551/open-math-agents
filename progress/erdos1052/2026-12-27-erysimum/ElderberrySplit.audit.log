@@ -1,0 +1,7 @@
+'FiveSeedForest.eld_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eld_price' depends on axioms: [propext, Classical.choice, Quot.sound]

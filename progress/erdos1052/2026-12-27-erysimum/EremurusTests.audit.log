@@ -1,0 +1,8 @@
+'FiveSeedForest.erm_cover_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_cap_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_key_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_edge_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.erm_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]

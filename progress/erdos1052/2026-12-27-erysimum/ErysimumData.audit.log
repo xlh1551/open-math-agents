@@ -1,0 +1,4 @@
+'FiveSeedForest.eys_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eys_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eys_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eys_num' depends on axioms: [propext, Classical.choice, Quot.sound]

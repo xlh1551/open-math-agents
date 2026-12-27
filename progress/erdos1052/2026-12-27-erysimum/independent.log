@@ -1,0 +1,28 @@
+Checking elderberry
+FortyOne keys 38 exclusions 744 reciprocal sum remaining at most 373/1000000
+Low keys 33 exclusions 215 reciprocal sum remaining at most 257/1000000
+FiftyThree keys 41 exclusions 593 reciprocal sum remaining at most 1767/5000000
+41 high floor in millionths 998438 forced terminals 16 [7, 31, 37, 43, 67, 127, 151, 157, 163, 241, 271, 373, 577, 607, 631, 967]
+53 low floor in millionths 998117 forced terminals 12 [7, 37, 43, 67, 127, 151, 157, 211, 271, 373, 577, 607]
+53 middle floor in millionths 999206 forced terminals 18 [7, 37, 43, 67, 127, 151, 157, 211, 241, 271, 373, 577, 607, 631, 967, 1087, 1291, 2311]
+53 high floor in millionths 997093 forced terminals 11 [7, 31, 37, 43, 67, 127, 151, 157, 211, 241, 271]
+Common to all four lists [7, 37, 43, 67, 127, 151, 157, 271]
+Checking emilia
+63 extra rows 277.782189 ppm
+64 extra rows 277.575585 ppm
+Relative excess without 373 0.286807 ppm
+Relative excess without 1801 18.581983 ppm
+Checking eremurus
+fortyOne mandatory 20 extra powers 30 reserve 78
+fortyOne vertices 62 edges 20 tests 105 composites 85 sum 9051 slack 24 W 42 U 42
+low mandatory 17 extra powers 26 reserve 67
+low vertices 53 edges 18 tests 79 composites 61 sum 8291 slack 4 W 33 U 35
+middle mandatory 23 extra powers 38 reserve 98
+middle vertices 64 edges 21 tests 108 composites 87 sum 4562 slack 43 W 52 U 54
+high mandatory 15 extra powers 22 reserve 67
+high vertices 67 edges 22 tests 110 composites 88 sum 11444 slack 169 W 39 U 39
+Checking erysimum
+fortyOne vertices 62 cap 77 sum 8935 gap 55 need 96 prefix minimum 96 reserve 102
+low vertices 53 cap 64 sum 6649 gap 26 need 75 prefix minimum 75 reserve 87
+middle vertices 64 cap 21 sum 3213 gap 8 need 123 prefix minimum 123 reserve 135
+high vertices 67 cap 77 sum 9626 gap 10 need 90 prefix minimum 90 reserve 96

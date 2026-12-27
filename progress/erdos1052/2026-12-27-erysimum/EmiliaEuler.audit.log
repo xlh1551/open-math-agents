@@ -1,0 +1,8 @@
+'FiveSeedForest.emi_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.emi_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
