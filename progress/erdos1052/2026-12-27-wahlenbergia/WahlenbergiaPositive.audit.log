@@ -1,0 +1,3 @@
+'FiveSeedForest.whg_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.whg_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.whg_data_five' depends on axioms: [propext, Classical.choice, Quot.sound]

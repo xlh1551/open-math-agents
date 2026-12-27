@@ -1,0 +1,2 @@
+'FiveSeedForest.whg_layer_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.whg_both_card' depends on axioms: [propext, Classical.choice, Quot.sound]

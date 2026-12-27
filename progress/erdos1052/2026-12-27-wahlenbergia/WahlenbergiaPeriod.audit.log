@@ -1,0 +1,4 @@
+'FiveSeedForest.whg_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.whg_span' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.whg_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.whg_small' depends on axioms: [propext, Classical.choice, Quot.sound]

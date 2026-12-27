@@ -1,0 +1,3 @@
+'FiveSeedForest.whg_result_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.whg_row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.whg_subset' depends on axioms: [propext, Classical.choice, Quot.sound]

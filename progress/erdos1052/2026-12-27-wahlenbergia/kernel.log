@@ -1,0 +1,17 @@
+Kernel checked WahlenbergiaPeriod (12 constants)
+Kernel checked WahlenbergiaPhase (9 constants)
+Kernel checked WahlenbergiaPositive (14 constants)
+Kernel checked WahlenbergiaNegative (2 constants)
+Kernel checked WahlenbergiaLift (11 constants)
+Kernel checked WahlenbergiaCodes (10 constants)
+Kernel checked WahlenbergiaCount (7 constants)
+Kernel checked WahlenbergiaJoint (4 constants)
+Kernel checked WahlenbergiaWord (14 constants)
+Kernel checked WahlenbergiaFamily (5 constants)
+Kernel checked WahlenbergiaHeight (5 constants)
+Kernel checked WahlenbergiaDensity (31 constants)
+Kernel checked WahlenbergiaRates (6 constants)
+Kernel checked WahlenbergiaWindow (15 constants)
+Kernel checked WahlenbergiaComplete (8 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 153 constants including 138 theorem declarations

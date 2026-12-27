@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+WahlenbergiaPeriod verified
+WahlenbergiaPhase verified
+WahlenbergiaPositive verified
+WahlenbergiaNegative verified
+WahlenbergiaLift verified
+WahlenbergiaCodes verified
+WahlenbergiaCount verified
+WahlenbergiaJoint verified
+WahlenbergiaWord verified
+WahlenbergiaFamily verified
+WahlenbergiaHeight verified
+WahlenbergiaDensity verified
+WahlenbergiaRates verified
+WahlenbergiaWindow verified
+05:59:28 WahlenbergiaComplete
+15 modules and 34 theorem reports checked
+All reports checked
