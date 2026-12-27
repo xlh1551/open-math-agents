@@ -1,0 +1,3 @@
+'FiveSeedForest.agp_power' depends on axioms: [propext]
+'FiveSeedForest.agp_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agp_size' depends on axioms: [propext]

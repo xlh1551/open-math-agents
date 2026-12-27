@@ -1,0 +1,6 @@
+'FiveSeedForest.agp_expand' depends on axioms: [propext]
+'FiveSeedForest.agp_disjoint' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.agp_center' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.agp_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agp_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agp_original' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+Kernel checked AgapanthusOrder (10 constants)
+Kernel checked AgapanthusPrime (11 constants)
+Kernel checked AgapanthusCheck (18 constants)
+Kernel checked AgapanthusHeight (12 constants)
+Kernel checked AgapanthusLog (15 constants)
+Kernel checked AgapanthusTable (8 constants)
+Kernel checked AgapanthusComplete (11 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 85 constants including 73 theorem declarations

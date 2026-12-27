@@ -1,0 +1,2 @@
+'FiveSeedForest.agp_append' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.agp_lift' depends on axioms: [propext, Quot.sound]

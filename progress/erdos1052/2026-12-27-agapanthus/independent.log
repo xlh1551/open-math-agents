@@ -1,0 +1,4 @@
+First 2^520 intervals have centers below 2^1024
+First 2^6693 intervals have centers below 2^7197
+Period bits 504 prime center bits 1016
+Checked 512 candidate heights, 73 distinct factors and 57442 endpoint cases.

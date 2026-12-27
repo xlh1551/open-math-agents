@@ -1,0 +1,6 @@
+'FiveSeedForest.agp_link' depends on axioms: [propext]
+'FiveSeedForest.agp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agp_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agp_prime_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agp_separation' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.agp_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
