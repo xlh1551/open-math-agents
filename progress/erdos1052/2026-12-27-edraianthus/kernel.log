@@ -1,0 +1,13 @@
+Kernel checked EdraianthusBound (17 constants)
+Kernel checked EdraianthusTables (21 constants)
+Kernel checked EdraianthusSearch (14 constants)
+Kernel checked EdraianthusLow5 (5 constants)
+Kernel checked EdraianthusLow6 (5 constants)
+Kernel checked EdraianthusHigh1 (5 constants)
+Kernel checked EdraianthusLow3 (5 constants)
+Kernel checked EdraianthusLow1 (5 constants)
+Kernel checked EdraianthusLow4 (5 constants)
+Kernel checked EdraianthusLow2 (5 constants)
+Kernel checked EdraianthusComplete (6 constants)
+Omitted 2 compiler-generated partial recursion helpers
+Kernel checked 93 constants including 72 theorem declarations

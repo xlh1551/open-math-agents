@@ -1,0 +1,2 @@
+'FiveSeedForest.edw_check_low6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edw_no_low6' depends on axioms: [propext, Classical.choice, Quot.sound]

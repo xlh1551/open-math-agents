@@ -1,0 +1,2 @@
+'FiveSeedForest.edw_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edw_search' depends on axioms: [propext, Classical.choice, Quot.sound]

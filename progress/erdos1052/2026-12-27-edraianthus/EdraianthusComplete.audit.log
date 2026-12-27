@@ -1,0 +1,3 @@
+'FiveSeedForest.edw_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edw_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.edw_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

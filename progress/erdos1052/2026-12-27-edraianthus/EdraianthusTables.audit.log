@@ -1,0 +1,7 @@
+'FiveSeedForest.edw_low1' depends on axioms: [propext]
+'FiveSeedForest.edw_low2' depends on axioms: [propext]
+'FiveSeedForest.edw_low3' depends on axioms: [propext]
+'FiveSeedForest.edw_low4' depends on axioms: [propext]
+'FiveSeedForest.edw_low5' depends on axioms: [propext]
+'FiveSeedForest.edw_low6' depends on axioms: [propext]
+'FiveSeedForest.edw_high1' depends on axioms: [propext]
