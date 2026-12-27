@@ -1,0 +1,6 @@
+Kernel checked CytisusRows (9 constants)
+Kernel checked CytisusWalk (15 constants)
+Kernel checked CytisusChecks (20 constants)
+Kernel checked CytisusComplete (9 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 53 constants including 42 theorem declarations

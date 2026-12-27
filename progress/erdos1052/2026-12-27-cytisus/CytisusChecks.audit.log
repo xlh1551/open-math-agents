@@ -1,0 +1,6 @@
+'FiveSeedForest.cyt_part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_part4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_check' depends on axioms: [propext, Classical.choice, Quot.sound]

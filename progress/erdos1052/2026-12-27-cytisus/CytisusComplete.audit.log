@@ -1,0 +1,5 @@
+'FiveSeedForest.cyt_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyt_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
