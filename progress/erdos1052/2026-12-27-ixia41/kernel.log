@@ -1,0 +1,5 @@
+Kernel checked Ixia41Bounds (14 constants)
+Kernel checked Ixia41Cost (14 constants)
+Kernel checked Ixia41Complete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 34 constants including 25 theorem declarations

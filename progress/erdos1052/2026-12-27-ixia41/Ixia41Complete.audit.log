@@ -1,0 +1,4 @@
+'FiveSeedForest.ixb_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixb_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixb_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixb_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

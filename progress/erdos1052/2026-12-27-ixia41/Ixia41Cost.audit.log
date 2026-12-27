@@ -1,0 +1,5 @@
+'FiveSeedForest.ixb_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixb_cost41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixb_cost79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixb_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ixb_spend' depends on axioms: [propext, Classical.choice, Quot.sound]
