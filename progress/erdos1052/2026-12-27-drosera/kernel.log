@@ -1,0 +1,7 @@
+Kernel checked DroseraTable (16 constants)
+Kernel checked DroseraEdge (11 constants)
+Kernel checked DroseraWeight (10 constants)
+Kernel checked DroseraTests (10 constants)
+Kernel checked DroseraComplete (14 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 61 constants including 42 theorem declarations

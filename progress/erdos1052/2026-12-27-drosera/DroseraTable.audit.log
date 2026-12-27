@@ -1,0 +1,3 @@
+'FiveSeedForest.drs_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_small' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.drs_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

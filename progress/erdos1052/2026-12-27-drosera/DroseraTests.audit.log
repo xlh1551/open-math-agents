@@ -1,0 +1,6 @@
+'FiveSeedForest.drs_free_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_floor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

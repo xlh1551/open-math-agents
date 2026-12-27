@@ -1,0 +1,5 @@
+'FiveSeedForest.drs_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.drs_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
