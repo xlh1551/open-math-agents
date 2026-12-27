@@ -1,0 +1,11 @@
+distinct code headers, rectangular budgets 390640 86
+synthetic two-factor congruences, excluded by size 56196 1810
+rounded power checks 22830
+both distinct-prime bounds checked through U=5000
+R, U, T, actual exponent, joint residue exponent 128 128 588 129 131
+R, U, T, actual exponent, joint residue exponent 128 179 721 155 157
+R, U, T, actual exponent, joint residue exponent 256 256 1177 229 231
+R, U, T, actual exponent, joint residue exponent 256 358 1443 280 282
+R, U, T, actual exponent, joint residue exponent 1024 1024 4710 826 828
+R, U, T, actual exponent, joint residue exponent 1024 1433 5775 1031 1033
+both headline inequalities checked through R=5000

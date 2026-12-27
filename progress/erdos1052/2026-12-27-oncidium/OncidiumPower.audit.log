@@ -1,0 +1,4 @@
+'FiveSeedForest.onc_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.onc_scale' depends on axioms: [propext]
+'FiveSeedForest.onc_weighted_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.onc_power' depends on axioms: [propext, Classical.choice, Quot.sound]

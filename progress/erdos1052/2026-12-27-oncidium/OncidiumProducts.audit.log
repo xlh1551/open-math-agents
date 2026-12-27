@@ -1,0 +1,4 @@
+'FiveSeedForest.onc_near_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.onc_product_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.onc_lower_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.onc_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

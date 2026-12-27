@@ -1,0 +1,2 @@
+'FiveSeedForest.onc_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.onc_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

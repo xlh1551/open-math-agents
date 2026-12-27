@@ -1,0 +1,10 @@
+Kernel checked OncidiumPrior (151 constants)
+Kernel checked OncidiumCode (10 constants)
+Kernel checked OncidiumSet (5 constants)
+Kernel checked OncidiumPower (5 constants)
+Kernel checked OncidiumProducts (14 constants)
+Kernel checked OncidiumClose (6 constants)
+Kernel checked OncidiumJoint (6 constants)
+Kernel checked OncidiumDensity (24 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 221 constants including 205 theorem declarations

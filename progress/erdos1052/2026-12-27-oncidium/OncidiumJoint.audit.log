@@ -1,0 +1,3 @@
+'FiveSeedForest.onc_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.onc_joint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.onc_height' depends on axioms: [propext, Classical.choice, Quot.sound]
