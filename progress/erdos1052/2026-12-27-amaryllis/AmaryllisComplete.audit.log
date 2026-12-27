@@ -1,0 +1,3 @@
+'FiveSeedForest.amy_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

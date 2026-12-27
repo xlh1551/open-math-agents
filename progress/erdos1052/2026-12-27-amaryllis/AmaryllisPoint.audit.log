@@ -1,0 +1,4 @@
+'FiveSeedForest.amy_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_point' depends on axioms: [propext, Classical.choice, Quot.sound]

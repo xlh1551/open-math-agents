@@ -1,0 +1,2 @@
+'FiveSeedForest.amy_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_kept' depends on axioms: [propext, Classical.choice, Quot.sound]

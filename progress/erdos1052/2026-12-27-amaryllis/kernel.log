@@ -1,0 +1,12 @@
+Kernel checked AmaryllisFactor (19 constants)
+Kernel checked AmaryllisPoint (4 constants)
+Kernel checked AmaryllisColumn (8 constants)
+Kernel checked AmaryllisMean (6 constants)
+Kernel checked AmaryllisOdd (13 constants)
+Kernel checked AmaryllisOffset (1 constants)
+Kernel checked AmaryllisKept (3 constants)
+Kernel checked AmaryllisPeriod (8 constants)
+Kernel checked AmaryllisTotal (8 constants)
+Kernel checked AmaryllisComplete (9 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 79 constants including 72 theorem declarations

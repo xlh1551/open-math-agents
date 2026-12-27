@@ -1,0 +1,5 @@
+'FiveSeedForest.amy_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amy_period' depends on axioms: [propext, Classical.choice, Quot.sound]
