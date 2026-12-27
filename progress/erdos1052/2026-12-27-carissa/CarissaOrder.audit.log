@@ -1,0 +1,3 @@
+'FiveSeedForest.crs_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crs_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crs_height' depends on axioms: [propext, Classical.choice, Quot.sound]

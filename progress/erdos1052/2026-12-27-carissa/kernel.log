@@ -1,0 +1,8 @@
+Kernel checked CarissaPrice (10 constants)
+Kernel checked CarissaOrder (11 constants)
+Kernel checked CarissaRoot (2 constants)
+Kernel checked CarissaMany (2 constants)
+Kernel checked CarissaRatio (1 constants)
+Kernel checked CarissaComplete (9 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 35 constants including 35 theorem declarations

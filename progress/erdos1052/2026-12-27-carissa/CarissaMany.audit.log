@@ -1,0 +1,2 @@
+'FiveSeedForest.crs_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crs_many' depends on axioms: [propext, Classical.choice, Quot.sound]

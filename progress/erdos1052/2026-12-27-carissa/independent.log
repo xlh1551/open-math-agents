@@ -1,0 +1,5 @@
+Support [11, 17, 19, 41, 79] prices 35 dyadic exponents [11, 12, 13, 14, 15, 16, 17, 18, 19]
+Support [11, 17, 19, 53, 79] prices 35 dyadic exponents [11, 12, 13, 14, 15, 16, 17, 18, 19]
+Tail tests including ties and large gaps 936
+Exploratory search 41 nodes, hits and largest upper bound (19217, 0, 12753427979569)
+Exploratory search 53 nodes, hits and largest upper bound (6500, 0, 598164624373)

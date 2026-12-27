@@ -1,0 +1,4 @@
+'FiveSeedForest.crs_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crs_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crs_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crs_three' depends on axioms: [propext, Classical.choice, Quot.sound]
