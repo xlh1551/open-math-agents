@@ -1,0 +1,4 @@
+'FiveSeedForest.hth_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hth_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hth_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hth_compare' depends on axioms: [propext, Classical.choice, Quot.sound]

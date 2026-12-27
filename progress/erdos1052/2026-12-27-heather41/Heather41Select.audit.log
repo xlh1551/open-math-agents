@@ -1,0 +1,4 @@
+'FiveSeedForest.hth_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hth_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hth_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hth_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

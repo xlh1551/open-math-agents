@@ -1,0 +1,3 @@
+'FiveSeedForest.hth_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hth_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hth_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
