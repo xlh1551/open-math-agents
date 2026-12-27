@@ -1,0 +1,5 @@
+'FiveSeedForest.chr_bounds' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.chr_default' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.chr_big' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.chr_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_small' depends on axioms: [propext, Classical.choice, Quot.sound]

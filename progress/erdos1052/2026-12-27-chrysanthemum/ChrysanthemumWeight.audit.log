@@ -1,0 +1,8 @@
+'FiveSeedForest.chr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_y_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_y_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

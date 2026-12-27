@@ -1,0 +1,7 @@
+Kernel checked ChrysanthemumTable (28 constants)
+Kernel checked ChrysanthemumForest (9 constants)
+Kernel checked ChrysanthemumEdge (16 constants)
+Kernel checked ChrysanthemumWeight (11 constants)
+Kernel checked ChrysanthemumComplete (10 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 74 constants including 60 theorem declarations

@@ -1,0 +1,5 @@
+'FiveSeedForest.chr_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chr_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
