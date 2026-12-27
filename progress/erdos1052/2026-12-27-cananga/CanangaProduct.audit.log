@@ -1,0 +1,4 @@
+'FiveSeedForest.cng_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]

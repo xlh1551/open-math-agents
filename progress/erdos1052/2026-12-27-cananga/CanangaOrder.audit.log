@@ -1,0 +1,4 @@
+'FiveSeedForest.cng_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_block_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_union' depends on axioms: [propext, Classical.choice, Quot.sound]

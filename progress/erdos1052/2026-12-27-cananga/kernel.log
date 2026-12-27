@@ -1,0 +1,5 @@
+Kernel checked CanangaOrder (8 constants)
+Kernel checked CanangaProduct (5 constants)
+Kernel checked CanangaInvert (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 19 constants including 15 theorem declarations

@@ -1,0 +1,4 @@
+'FiveSeedForest.cng_norm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_corr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_norm_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cng_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
