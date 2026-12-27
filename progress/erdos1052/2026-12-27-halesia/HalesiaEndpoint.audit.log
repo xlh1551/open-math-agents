@@ -1,0 +1,7 @@
+'FiveSeedForest.hls_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_stem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_17_4' depends on axioms: [propext]
+'FiveSeedForest.hls_17_5' depends on axioms: [propext]
+'FiveSeedForest.hls_17_6' depends on axioms: [propext]
+'FiveSeedForest.hls_17_7' depends on axioms: [propext]
+'FiveSeedForest.hls_no105' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+00:26:03 HalesiaStep
+00:26:09 HalesiaSearch
+00:26:12 HalesiaPath
+00:26:16 HalesiaTree
+00:26:20 HalesiaRowsA
+00:27:41 HalesiaReach
+00:27:45 HalesiaRowsB
+00:29:00 HalesiaRowsC
+00:30:14 HalesiaRowsD
+00:32:33 HalesiaBound
+00:32:39 HalesiaPrior
+00:33:19 HalesiaSquare
+00:33:23 HalesiaEndpoint
+00:33:45 HalesiaSharp
+14 modules and 304 theorem reports checked
+All reports checked

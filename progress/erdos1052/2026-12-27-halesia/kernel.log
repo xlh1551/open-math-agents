@@ -1,0 +1,16 @@
+Kernel checked HalesiaStep (24 constants)
+Kernel checked HalesiaSearch (8 constants)
+Kernel checked HalesiaPath (27 constants)
+Kernel checked HalesiaTree (27 constants)
+Kernel checked HalesiaRowsA (69 constants)
+Kernel checked HalesiaReach (13 constants)
+Kernel checked HalesiaRowsB (81 constants)
+Kernel checked HalesiaRowsC (54 constants)
+Kernel checked HalesiaRowsD (147 constants)
+Kernel checked HalesiaBound (23 constants)
+Kernel checked HalesiaPrior (242 constants)
+Kernel checked HalesiaSquare (18 constants)
+Kernel checked HalesiaEndpoint (44 constants)
+Kernel checked HalesiaSharp (15 constants)
+Omitted 3 compiler-generated partial recursion helpers
+Kernel checked 792 constants including 765 theorem declarations

@@ -1,0 +1,2 @@
+'FiveSeedForest.hls_can_one' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.hls_tree' depends on axioms: [propext, Classical.choice, Quot.sound]

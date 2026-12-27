@@ -1,0 +1,6 @@
+'FiveSeedForest.hls_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_square_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

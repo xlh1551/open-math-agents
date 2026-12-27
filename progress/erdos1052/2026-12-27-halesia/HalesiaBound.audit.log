@@ -1,0 +1,4 @@
+'FiveSeedForest.hls_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hls_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
