@@ -1,0 +1,2 @@
+'FiveSeedForest.cst_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cst_53' depends on axioms: [propext, Classical.choice, Quot.sound]

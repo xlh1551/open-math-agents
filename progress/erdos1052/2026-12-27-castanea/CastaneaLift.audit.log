@@ -1,0 +1,5 @@
+'FiveSeedForest.cst_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cst_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cst_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cst_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cst_769' depends on axioms: [propext, Classical.choice, Quot.sound]
