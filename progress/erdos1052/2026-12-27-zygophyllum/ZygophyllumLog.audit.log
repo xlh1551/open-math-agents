@@ -1,0 +1,2 @@
+'FiveSeedForest.zph_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zph_three' depends on axioms: [propext, Classical.choice, Quot.sound]

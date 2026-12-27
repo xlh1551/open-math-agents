@@ -1,0 +1,5 @@
+'FiveSeedForest.zph_norm' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zph_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zph_seq_scale' depends on axioms: [propext]
+'FiveSeedForest.zph_scale' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zph_div' depends on axioms: [propext, Quot.sound]

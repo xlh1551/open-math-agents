@@ -1,0 +1,14 @@
+Kernel checked ZygophyllumNorm (7 constants)
+Kernel checked ZygophyllumDescent (14 constants)
+Kernel checked ZygophyllumPowers (11 constants)
+Kernel checked ZygophyllumEliminate (9 constants)
+Kernel checked ZygophyllumGrowth (8 constants)
+Kernel checked ZygophyllumEven (4 constants)
+Kernel checked ZygophyllumWitness (9 constants)
+Kernel checked ZygophyllumMagnitude (7 constants)
+Kernel checked ZygophyllumRadius (10 constants)
+Kernel checked ZygophyllumHeight (7 constants)
+Kernel checked ZygophyllumLog (7 constants)
+Kernel checked ZygophyllumComplete (5 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 98 constants including 93 theorem declarations

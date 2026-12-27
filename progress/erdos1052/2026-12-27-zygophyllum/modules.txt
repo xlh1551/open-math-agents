@@ -1,0 +1,12 @@
+ZygophyllumNorm
+ZygophyllumDescent
+ZygophyllumPowers
+ZygophyllumEliminate
+ZygophyllumGrowth
+ZygophyllumEven
+ZygophyllumWitness
+ZygophyllumMagnitude
+ZygophyllumRadius
+ZygophyllumHeight
+ZygophyllumLog
+ZygophyllumComplete

@@ -1,0 +1,4 @@
+'FiveSeedForest.zph_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zph_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zph_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zph_signed' depends on axioms: [propext, Classical.choice, Quot.sound]

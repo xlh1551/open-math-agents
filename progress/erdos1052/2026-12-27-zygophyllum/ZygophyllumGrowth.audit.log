@@ -1,0 +1,3 @@
+'FiveSeedForest.zph_seq_bound' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zph_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zph_coeff' depends on axioms: [propext, Quot.sound]
