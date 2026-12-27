@@ -1,0 +1,4 @@
+'FiveSeedForest.vls_rebuild' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.vls_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

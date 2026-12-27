@@ -1,0 +1,17 @@
+Kernel checked VallisneriaCodes (13 constants)
+Kernel checked VallisneriaCount (6 constants)
+Kernel checked VallisneriaJoint (3 constants)
+Kernel checked VallisneriaGrade (10 constants)
+Kernel checked VallisneriaPositive (24 constants)
+Kernel checked VallisneriaMod (11 constants)
+Kernel checked VallisneriaExclusion (20 constants)
+Kernel checked VallisneriaNegative (7 constants)
+Kernel checked VallisneriaWord (17 constants)
+Kernel checked VallisneriaHeight (5 constants)
+Kernel checked VallisneriaDensity (31 constants)
+Kernel checked VallisneriaRates (6 constants)
+Kernel checked VallisneriaLog (5 constants)
+Kernel checked VallisneriaWindow (9 constants)
+Kernel checked VallisneriaComplete (8 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 175 constants including 161 theorem declarations

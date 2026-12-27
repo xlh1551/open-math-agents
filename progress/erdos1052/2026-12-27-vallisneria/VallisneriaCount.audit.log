@@ -1,0 +1,2 @@
+'FiveSeedForest.vls_layer_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_both_card' depends on axioms: [propext, Classical.choice, Quot.sound]

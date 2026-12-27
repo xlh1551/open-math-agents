@@ -1,0 +1,4 @@
+'FiveSeedForest.vls_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.vls_product_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_subset' depends on axioms: [propext, Classical.choice, Quot.sound]

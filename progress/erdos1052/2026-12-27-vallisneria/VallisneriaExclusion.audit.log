@@ -1,0 +1,4 @@
+'FiveSeedForest.vls_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_parity' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.vls_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

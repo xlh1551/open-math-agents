@@ -1,0 +1,5 @@
+'FiveSeedForest.vls_cross' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.vls_positive_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vls_data_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
