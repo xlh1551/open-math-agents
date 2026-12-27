@@ -1,0 +1,4 @@
+'FiveSeedForest.bov_Uwindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bov_nearU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bov_Hwindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bov_nearH' depends on axioms: [propext, Classical.choice, Quot.sound]

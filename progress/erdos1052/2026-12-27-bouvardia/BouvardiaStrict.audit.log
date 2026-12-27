@@ -1,0 +1,2 @@
+'FiveSeedForest.bov_strictU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bov_strictH' depends on axioms: [propext, Classical.choice, Quot.sound]

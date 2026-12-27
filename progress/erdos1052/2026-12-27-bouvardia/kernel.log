@@ -1,0 +1,16 @@
+Kernel checked BouvardiaNumber (14 constants)
+Kernel checked BouvardiaWindow (17 constants)
+Kernel checked BouvardiaNear (11 constants)
+Kernel checked BouvardiaPrice (7 constants)
+Kernel checked BouvardiaLeaves (14 constants)
+Kernel checked BouvardiaMark (8 constants)
+Kernel checked BouvardiaDouble (11 constants)
+Kernel checked BouvardiaStrict (3 constants)
+Kernel checked BouvardiaSetup (4 constants)
+Kernel checked BouvardiaPowers (15 constants)
+Kernel checked BouvardiaDescent (6 constants)
+Kernel checked BouvardiaTop (4 constants)
+Kernel checked BouvardiaResult (5 constants)
+Kernel checked BouvardiaComplete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 122 constants including 119 theorem declarations

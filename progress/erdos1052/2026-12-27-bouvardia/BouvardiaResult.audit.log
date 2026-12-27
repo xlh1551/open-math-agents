@@ -1,0 +1,2 @@
+'FiveSeedForest.bov_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bov_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

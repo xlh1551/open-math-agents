@@ -1,0 +1,3 @@
+'FiveSeedForest.bov_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bov_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bov_branch' depends on axioms: [propext, Classical.choice, Quot.sound]

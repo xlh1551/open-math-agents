@@ -1,0 +1,3 @@
+'FiveSeedForest.bov_step' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.bov_grow' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.bov_outer' depends on axioms: [propext, Quot.sound]
