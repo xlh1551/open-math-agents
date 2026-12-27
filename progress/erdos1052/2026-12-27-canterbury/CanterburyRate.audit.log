@@ -1,0 +1,2 @@
+'FiveSeedForest.ctb_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctb_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

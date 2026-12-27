@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+CanterburyCount verified
+CanterburySmall verified
+11:57:37 CanterburyFour
+11:57:41 CanterburyCut
+11:57:44 CanterburyTransfer
+11:57:48 CanterburyScale
+11:57:51 CanterburyRate
+11:57:55 CanterburyComplete
+8 modules and 15 theorem reports checked
+All reports checked

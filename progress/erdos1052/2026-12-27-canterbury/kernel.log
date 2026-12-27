@@ -1,0 +1,10 @@
+Kernel checked CanterburyCount (5 constants)
+Kernel checked CanterburySmall (4 constants)
+Kernel checked CanterburyFour (9 constants)
+Kernel checked CanterburyCut (6 constants)
+Kernel checked CanterburyTransfer (2 constants)
+Kernel checked CanterburyScale (7 constants)
+Kernel checked CanterburyRate (5 constants)
+Kernel checked CanterburyComplete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 41 constants including 41 theorem declarations

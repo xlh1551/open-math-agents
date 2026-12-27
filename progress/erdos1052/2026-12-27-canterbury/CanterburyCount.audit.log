@@ -1,0 +1,3 @@
+'FiveSeedForest.ctb_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctb_submul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctb_collect' depends on axioms: [propext, Classical.choice, Quot.sound]

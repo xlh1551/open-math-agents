@@ -1,0 +1,2 @@
+'FiveSeedForest.ctb_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctb_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

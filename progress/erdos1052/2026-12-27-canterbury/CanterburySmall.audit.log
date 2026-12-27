@@ -1,0 +1,2 @@
+'FiveSeedForest.ctb_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctb_small' depends on axioms: [propext, Classical.choice, Quot.sound]
