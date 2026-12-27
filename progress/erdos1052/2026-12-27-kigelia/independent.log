@@ -1,0 +1,12 @@
+Allowed suffixes, lower residues, upper residues 36 36 36
+Width | lower + | lower - | upper | odd classes passing | odd classes left
+24 | 1 | 0 | 0 | 2012 | 36
+26 | 3 | 0 | 0 | 1976 | 72
+28 | 6 | 0 | 1 | 1907 | 141
+30 | 12 | 0 | 3 | 1771 | 277
+32 | 24 | 0 | 6 | 1538 | 510
+34 | 48 | 0 | 12 | 1081 | 967
+36 | 96 | 0 | 24 | 521 | 1527
+38 | 193 | 1 | 48 | 90 | 1958
+40 | 386 | 12 | 96 | 2 | 2046
+Nine projected examples passed. Width 40 residues [1359, 3071]

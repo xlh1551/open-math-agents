@@ -1,0 +1,12 @@
+Kernel checked KigeliaMask (17 constants)
+Kernel checked KigeliaTest (11 constants)
+Kernel checked KigeliaCounts (18 constants)
+Kernel checked KigeliaLower (19 constants)
+Kernel checked KigeliaUpper (20 constants)
+Kernel checked KigeliaSign (5 constants)
+Kernel checked KigeliaCaps (8 constants)
+Kernel checked KigeliaWindow (4 constants)
+Kernel checked KigeliaWidths (9 constants)
+Kernel checked KigeliaExamples (32 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 143 constants including 135 theorem declarations

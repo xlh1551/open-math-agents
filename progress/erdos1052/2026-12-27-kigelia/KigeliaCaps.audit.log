@@ -1,0 +1,2 @@
+'FiveSeedForest.kgl_cap' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kgl_checked' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.kgl_high_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kgl_upper_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kgl_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

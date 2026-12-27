@@ -1,0 +1,6 @@
+'FiveSeedForest.kgl_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kgl_low_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kgl_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kgl_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kgl_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kgl_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.kgl_low_hit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kgl_high_hit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kgl_count30' does not depend on any axioms
