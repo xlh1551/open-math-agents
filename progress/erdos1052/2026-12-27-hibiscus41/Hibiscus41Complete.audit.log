@@ -1,0 +1,4 @@
+'FiveSeedForest.hbw_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

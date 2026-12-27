@@ -1,0 +1,7 @@
+'FiveSeedForest.hbw_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_low_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbw_step' depends on axioms: [propext, Classical.choice, Quot.sound]

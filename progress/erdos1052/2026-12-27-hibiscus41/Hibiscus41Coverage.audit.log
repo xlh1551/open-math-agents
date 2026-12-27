@@ -1,0 +1,4 @@
+'FiveSeedForest.hbs_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbs_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbs_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbs_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

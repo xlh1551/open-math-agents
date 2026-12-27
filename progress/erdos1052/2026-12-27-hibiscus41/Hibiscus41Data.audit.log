@@ -1,0 +1,4 @@
+'FiveSeedForest.hbs_size' depends on axioms: [propext]
+'FiveSeedForest.hbs_prod' depends on axioms: [propext]
+'FiveSeedForest.hbs_nonzero' depends on axioms: [propext]
+'FiveSeedForest.hbs_dvd' depends on axioms: [propext]

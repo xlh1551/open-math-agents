@@ -1,0 +1,4 @@
+328 eligible primes, 723 composites and the value one.
+Ordinary child counts [(0, 39), (1, 170), (2, 109), (3, 10)]
+Price checks [('discount', 28), ('pair', 1), ('single', 218), ('unit', 81)]
+100 closed forest products with disjoint deletions checked.
