@@ -1,0 +1,7 @@
+'FiveSeedForest.fmt_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fmt_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fmt_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fmt_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fmt_mu_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fmt_ratio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fmt_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
