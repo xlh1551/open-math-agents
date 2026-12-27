@@ -1,0 +1,3 @@
+'FiveSeedForest.cne_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_all' depends on axioms: [propext, Classical.choice, Quot.sound]

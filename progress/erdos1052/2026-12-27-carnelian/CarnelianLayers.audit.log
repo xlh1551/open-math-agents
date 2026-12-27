@@ -1,0 +1,4 @@
+'FiveSeedForest.cne_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_chain' depends on axioms: [propext, Classical.choice, Quot.sound]

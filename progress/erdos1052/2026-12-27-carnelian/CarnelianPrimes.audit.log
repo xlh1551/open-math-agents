@@ -1,0 +1,4 @@
+'FiveSeedForest.cne_prime523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_prime156901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_prime46146251' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_prime316955440822738177' depends on axioms: [propext, Classical.choice, Quot.sound]

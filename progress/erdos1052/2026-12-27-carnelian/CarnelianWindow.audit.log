@@ -1,0 +1,2 @@
+'FiveSeedForest.cne_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cne_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
