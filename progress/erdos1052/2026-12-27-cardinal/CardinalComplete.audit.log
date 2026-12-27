@@ -1,0 +1,3 @@
+'FiveSeedForest.crd_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crd_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crd_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

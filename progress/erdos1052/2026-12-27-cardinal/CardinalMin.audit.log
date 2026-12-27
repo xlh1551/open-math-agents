@@ -1,0 +1,2 @@
+'FiveSeedForest.crd_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crd_min' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.crd_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crd_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crd_head' depends on axioms: [propext, Classical.choice, Quot.sound]

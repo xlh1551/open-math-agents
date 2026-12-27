@@ -1,0 +1,9 @@
+Kernel checked CardinalMin (2 constants)
+Kernel checked CardinalBound (2 constants)
+Kernel checked CardinalSplit (7 constants)
+Kernel checked CardinalBalance (4 constants)
+Kernel checked CardinalRange (11 constants)
+Kernel checked CardinalScale (5 constants)
+Kernel checked CardinalComplete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 34 constants including 32 theorem declarations

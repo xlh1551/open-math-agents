@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+CardinalMin verified
+CardinalBound verified
+CardinalSplit verified
+CardinalBalance verified
+12:02:37 CardinalRange
+12:02:43 CardinalScale
+12:02:48 CardinalComplete
+7 modules and 18 theorem reports checked
+All reports checked
