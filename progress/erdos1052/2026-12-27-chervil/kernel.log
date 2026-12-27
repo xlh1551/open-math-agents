@@ -1,0 +1,7 @@
+Kernel checked ChervilIdentity (4 constants)
+Kernel checked ChervilPrice (6 constants)
+Kernel checked ChervilVectors (19 constants)
+Kernel checked ChervilTable (11 constants)
+Kernel checked ChervilComplete (2 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 42 constants including 33 theorem declarations
