@@ -1,0 +1,6 @@
+Kernel checked GoldenrodData (33 constants)
+Kernel checked GoldenrodFlags (9 constants)
+Kernel checked GoldenrodCuts (8 constants)
+Kernel checked GoldenrodComplete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 56 constants including 21 theorem declarations

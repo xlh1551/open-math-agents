@@ -1,0 +1,4 @@
+'FiveSeedForest.gld_pos' does not depend on any axioms
+'FiveSeedForest.gld_cmp' does not depend on any axioms
+'FiveSeedForest.gld_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gld_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]

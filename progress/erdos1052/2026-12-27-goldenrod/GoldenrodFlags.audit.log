@@ -1,0 +1,3 @@
+'FiveSeedForest.gld_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gld_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gld_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
