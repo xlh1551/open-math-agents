@@ -1,0 +1,3 @@
+'FiveSeedForest.aty_mod' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.aty_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_no_square' depends on axioms: [propext, Classical.choice, Quot.sound]

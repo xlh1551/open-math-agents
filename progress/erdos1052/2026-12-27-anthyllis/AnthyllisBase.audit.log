@@ -1,0 +1,4 @@
+'FiveSeedForest.aty_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_child' depends on axioms: [propext, Classical.choice, Quot.sound]

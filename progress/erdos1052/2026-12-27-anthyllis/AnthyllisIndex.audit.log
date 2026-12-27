@@ -1,0 +1,3 @@
+'FiveSeedForest.aty_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

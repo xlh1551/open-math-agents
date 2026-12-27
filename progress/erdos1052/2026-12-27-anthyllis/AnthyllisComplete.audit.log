@@ -1,0 +1,3 @@
+'FiveSeedForest.aty_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

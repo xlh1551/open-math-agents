@@ -1,0 +1,9 @@
+Kernel checked AnthyllisBase (9 constants)
+Kernel checked AnthyllisFactor (14 constants)
+Kernel checked AnthyllisIndex (16 constants)
+Kernel checked AnthyllisRoots (5 constants)
+Kernel checked AnthyllisEuler (9 constants)
+Kernel checked AnthyllisLower (7 constants)
+Kernel checked AnthyllisComplete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 64 constants including 62 theorem declarations

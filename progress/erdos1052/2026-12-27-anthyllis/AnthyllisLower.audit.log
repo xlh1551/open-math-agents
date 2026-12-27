@@ -1,0 +1,3 @@
+'FiveSeedForest.aty_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aty_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
