@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ComfreyTerminals verified
+ComfreyFree verified
+ComfreyTail verified
+ComfreyBound verified
+ComfreyLists verified
+ComfreyBase verified
+ComfreyPaid verified
+ComfreyPrices verified
+ComfreyEntry verified
+ComfreyProduct verified
+ComfreyOverlap verified
+ComfreyJoint verified
+ComfreyVectors verified
+ComfreyChecks verified
+14:47:37 ComfreyComplete
+15 modules and 50 theorem reports checked
+All reports checked

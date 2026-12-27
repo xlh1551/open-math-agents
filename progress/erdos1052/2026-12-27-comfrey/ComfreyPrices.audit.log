@@ -1,0 +1,4 @@
+'FiveSeedForest.cmz_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_check' depends on axioms: [propext, Classical.choice, Quot.sound]

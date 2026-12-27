@@ -1,0 +1,7 @@
+'FiveSeedForest.cmz_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_first' depends on axioms: [propext, Classical.choice, Quot.sound]

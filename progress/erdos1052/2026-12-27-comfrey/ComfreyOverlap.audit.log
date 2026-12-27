@@ -1,0 +1,4 @@
+'FiveSeedForest.cmz_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

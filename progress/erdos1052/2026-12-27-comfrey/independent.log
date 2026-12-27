@@ -1,0 +1,10 @@
+Checked 4 free shifts, 30 paid candidates, 19 rounded entries and 6 price pairs
+exponent two False t 41 K 6 vectors 210 past filter 128
+exponent two False t 41 K 7 vectors 330 past filter 183
+exponent two False t 53 K 6 vectors 210 past filter 123
+exponent two False t 53 K 7 vectors 330 past filter 192
+exponent two True t 41 K 6 vectors 210 past filter 128
+exponent two True t 41 K 7 vectors 330 past filter 183
+exponent two True t 53 K 6 vectors 210 past filter 123
+exponent two True t 53 K 7 vectors 330 past filter 192
+All 2160 cases excluded. Minimum gap on 1252 filtered rows exceeds 0.0001728759 [True, 41, (17, 17, 17, 19, 41, 79, 79), 23885723707, 35]

@@ -1,0 +1,3 @@
+'FiveSeedForest.cmz_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmz_group' depends on axioms: [propext, Classical.choice, Quot.sound]

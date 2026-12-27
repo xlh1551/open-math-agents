@@ -1,0 +1,17 @@
+Kernel checked ComfreyTerminals (11 constants)
+Kernel checked ComfreyFree (14 constants)
+Kernel checked ComfreyTail (7 constants)
+Kernel checked ComfreyBound (6 constants)
+Kernel checked ComfreyLists (11 constants)
+Kernel checked ComfreyBase (11 constants)
+Kernel checked ComfreyPaid (3 constants)
+Kernel checked ComfreyPrices (41 constants)
+Kernel checked ComfreyEntry (7 constants)
+Kernel checked ComfreyProduct (8 constants)
+Kernel checked ComfreyOverlap (4 constants)
+Kernel checked ComfreyJoint (3 constants)
+Kernel checked ComfreyVectors (11 constants)
+Kernel checked ComfreyChecks (9 constants)
+Kernel checked ComfreyComplete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 150 constants including 125 theorem declarations

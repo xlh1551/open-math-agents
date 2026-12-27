@@ -1,0 +1,5 @@
+'FiveSeedForest.cmf_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmf_paid_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmf_free_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmf_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmf_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
