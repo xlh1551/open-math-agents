@@ -1,0 +1,3 @@
+'FiveSeedForest.eut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eut_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eut_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

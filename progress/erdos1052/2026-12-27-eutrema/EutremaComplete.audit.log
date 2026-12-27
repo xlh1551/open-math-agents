@@ -1,0 +1,5 @@
+'FiveSeedForest.eut_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eut_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eut_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eut_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.eut_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

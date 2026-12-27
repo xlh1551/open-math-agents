@@ -1,0 +1,5 @@
+Kernel checked EutremaSelect (18 constants)
+Kernel checked EutremaReserve (8 constants)
+Kernel checked EutremaComplete (9 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 35 constants including 32 theorem declarations
