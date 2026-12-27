@@ -1,0 +1,3 @@
+'FiveSeedForest.alc_identity' depends on axioms: [propext]
+'FiveSeedForest.alc_u_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_v_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

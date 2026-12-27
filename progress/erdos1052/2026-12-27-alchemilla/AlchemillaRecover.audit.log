@@ -1,0 +1,4 @@
+'FiveSeedForest.alc_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_cross_lt' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.alc_recover' depends on axioms: [propext, Classical.choice, Quot.sound]

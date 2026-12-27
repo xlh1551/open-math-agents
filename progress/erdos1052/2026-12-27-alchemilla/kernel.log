@@ -1,0 +1,15 @@
+Kernel checked AlchemillaBase (9 constants)
+Kernel checked AlchemillaSize (19 constants)
+Kernel checked AlchemillaPoint (9 constants)
+Kernel checked AlchemillaSmall (4 constants)
+Kernel checked AlchemillaLarge (4 constants)
+Kernel checked AlchemillaTail (11 constants)
+Kernel checked AlchemillaCount (1 constants)
+Kernel checked AlchemillaMany (4 constants)
+Kernel checked AlchemillaLocal (16 constants)
+Kernel checked AlchemillaRecover (6 constants)
+Kernel checked AlchemillaFiber (14 constants)
+Kernel checked AlchemillaWindow (6 constants)
+Kernel checked AlchemillaComplete (7 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 110 constants including 96 theorem declarations

@@ -1,0 +1,4 @@
+'FiveSeedForest.alc_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_ident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]

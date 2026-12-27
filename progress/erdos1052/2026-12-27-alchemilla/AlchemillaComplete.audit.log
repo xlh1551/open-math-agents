@@ -1,0 +1,2 @@
+'FiveSeedForest.alc_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

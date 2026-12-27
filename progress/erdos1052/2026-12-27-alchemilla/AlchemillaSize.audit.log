@@ -1,0 +1,4 @@
+'FiveSeedForest.alc_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_size' depends on axioms: [propext, Classical.choice, Quot.sound]

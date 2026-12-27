@@ -1,0 +1,5 @@
+'FiveSeedForest.alc_move' depends on axioms: [propext]
+'FiveSeedForest.alc_congr' depends on axioms: [propext]
+'FiveSeedForest.alc_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.alc_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
