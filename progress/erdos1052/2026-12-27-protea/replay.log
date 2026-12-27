@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ProteaEliminate verified
+ProteaSize verified
+ProteaWitness verified
+ProteaCount verified
+ProteaClose verified
+ProteaBudget verified
+ProteaJoint verified
+03:10:11 ProteaDensity
+8 modules and 33 theorem reports checked
+All reports checked

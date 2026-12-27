@@ -1,0 +1,4 @@
+'FiveSeedForest.prt_row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prt_tail_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prt_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prt_small_log' depends on axioms: [propext, Classical.choice, Quot.sound]

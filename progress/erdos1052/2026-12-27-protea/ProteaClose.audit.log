@@ -1,0 +1,3 @@
+'FiveSeedForest.prt_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prt_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prt_close_256' depends on axioms: [propext, Classical.choice, Quot.sound]

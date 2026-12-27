@@ -1,0 +1,10 @@
+Kernel checked ProteaEliminate (11 constants)
+Kernel checked ProteaSize (18 constants)
+Kernel checked ProteaWitness (14 constants)
+Kernel checked ProteaCount (17 constants)
+Kernel checked ProteaClose (10 constants)
+Kernel checked ProteaBudget (11 constants)
+Kernel checked ProteaJoint (7 constants)
+Kernel checked ProteaDensity (37 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 125 constants including 114 theorem declarations

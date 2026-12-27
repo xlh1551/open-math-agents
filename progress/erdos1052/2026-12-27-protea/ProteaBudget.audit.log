@@ -1,0 +1,5 @@
+'FiveSeedForest.prt_prior_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prt_linear' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.prt_tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prt_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prt_joint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
