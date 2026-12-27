@@ -1,0 +1,3 @@
+'FiveSeedForest.dgt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dgt_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dgt_size' depends on axioms: [propext, Classical.choice, Quot.sound]

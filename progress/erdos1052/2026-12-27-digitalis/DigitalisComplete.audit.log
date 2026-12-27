@@ -1,0 +1,6 @@
+'FiveSeedForest.dgt_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dgt_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dgt_fixed_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dgt_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dgt_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dgt_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

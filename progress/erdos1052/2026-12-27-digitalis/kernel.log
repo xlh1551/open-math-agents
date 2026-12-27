@@ -1,0 +1,7 @@
+Kernel checked DigitalisBound (13 constants)
+Kernel checked DigitalisLevels (47 constants)
+Kernel checked DigitalisWeight (12 constants)
+Kernel checked DigitalisDenominator (13 constants)
+Kernel checked DigitalisComplete (11 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 96 constants including 91 theorem declarations
