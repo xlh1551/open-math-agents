@@ -1,0 +1,3 @@
+'FiveSeedForest.ctn_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctn_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctn_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

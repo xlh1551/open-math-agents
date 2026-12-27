@@ -1,0 +1,2 @@
+'FiveSeedForest.ctn_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctn_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
