@@ -1,0 +1,5 @@
+'FiveSeedForest.sld_seq_cast' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sld_norm' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sld_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]

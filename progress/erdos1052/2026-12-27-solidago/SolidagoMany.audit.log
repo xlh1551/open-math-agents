@@ -1,0 +1,2 @@
+'FiveSeedForest.sld_many_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_many' depends on axioms: [propext, Classical.choice, Quot.sound]

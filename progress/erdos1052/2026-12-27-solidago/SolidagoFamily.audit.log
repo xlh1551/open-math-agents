@@ -1,0 +1,2 @@
+'FiveSeedForest.sld_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

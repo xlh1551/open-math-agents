@@ -1,0 +1,5 @@
+'FiveSeedForest.sld_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_close_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_close_256' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.sld_row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_tail_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

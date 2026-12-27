@@ -1,0 +1,16 @@
+SolidagoMagnitude
+SolidagoRecurrence
+SolidagoGrowth
+SolidagoPowers
+SolidagoSize
+SolidagoEliminate
+SolidagoPositive
+SolidagoFactors
+SolidagoWitness
+SolidagoCount
+SolidagoFamily
+SolidagoMany
+SolidagoCover
+SolidagoBudget
+SolidagoJoint
+SolidagoDensity

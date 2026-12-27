@@ -1,0 +1,5 @@
+'FiveSeedForest.sld_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_upper_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_seq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

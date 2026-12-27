@@ -1,0 +1,19 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+SolidagoMagnitude verified
+SolidagoRecurrence verified
+SolidagoGrowth verified
+SolidagoPowers verified
+SolidagoSize verified
+SolidagoEliminate verified
+SolidagoPositive verified
+SolidagoFactors verified
+SolidagoWitness verified
+SolidagoCount verified
+SolidagoFamily verified
+SolidagoMany verified
+SolidagoCover verified
+SolidagoBudget verified
+03:54:27 SolidagoJoint
+03:54:32 SolidagoDensity
+16 modules and 55 theorem reports checked
+All reports checked

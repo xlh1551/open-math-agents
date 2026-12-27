@@ -1,0 +1,3 @@
+'FiveSeedForest.sld_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sld_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

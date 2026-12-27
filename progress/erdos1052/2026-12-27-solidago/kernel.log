@@ -1,0 +1,18 @@
+Kernel checked SolidagoMagnitude (11 constants)
+Kernel checked SolidagoRecurrence (17 constants)
+Kernel checked SolidagoGrowth (6 constants)
+Kernel checked SolidagoPowers (12 constants)
+Kernel checked SolidagoSize (4 constants)
+Kernel checked SolidagoEliminate (8 constants)
+Kernel checked SolidagoPositive (11 constants)
+Kernel checked SolidagoFactors (7 constants)
+Kernel checked SolidagoWitness (25 constants)
+Kernel checked SolidagoCount (17 constants)
+Kernel checked SolidagoFamily (9 constants)
+Kernel checked SolidagoMany (13 constants)
+Kernel checked SolidagoCover (15 constants)
+Kernel checked SolidagoBudget (10 constants)
+Kernel checked SolidagoJoint (9 constants)
+Kernel checked SolidagoDensity (45 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 219 constants including 198 theorem declarations

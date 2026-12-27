@@ -1,0 +1,3 @@
+'FiveSeedForest.sld_seq_bound' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sld_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sld_power' depends on axioms: [propext, Classical.choice, Quot.sound]
