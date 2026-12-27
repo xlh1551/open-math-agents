@@ -1,0 +1,3 @@
+'FiveSeedForest.csr_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csr_price' does not depend on any axioms
+'FiveSeedForest.csr_drop' depends on axioms: [propext, Classical.choice, Quot.sound]

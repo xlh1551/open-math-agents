@@ -1,0 +1,3 @@
+'FiveSeedForest.csr_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csr_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.csr_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

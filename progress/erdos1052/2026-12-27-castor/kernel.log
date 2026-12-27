@@ -1,0 +1,12 @@
+Kernel checked CastorMany (3 constants)
+Kernel checked CastorChain (4 constants)
+Kernel checked CastorEleven (14 constants)
+Kernel checked CastorEight (3 constants)
+Kernel checked CastorChecks (7 constants)
+Kernel checked CastorGap (10 constants)
+Kernel checked CastorPrefix (8 constants)
+Kernel checked CastorSound (6 constants)
+Kernel checked CastorExclude (7 constants)
+Kernel checked CastorComplete (2 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 64 constants including 62 theorem declarations
