@@ -1,0 +1,5 @@
+'FiveSeedForest.flb_count' does not depend on any axioms
+'FiveSeedForest.flb_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.flb_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.flb_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.flb_large' depends on axioms: [propext, Classical.choice, Quot.sound]

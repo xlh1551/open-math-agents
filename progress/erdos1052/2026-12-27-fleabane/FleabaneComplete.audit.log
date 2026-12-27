@@ -1,0 +1,4 @@
+'FiveSeedForest.flb_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.flb_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.flb_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.flb_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
