@@ -1,0 +1,13 @@
+Kernel checked AubrietaGraph (9 constants)
+Kernel checked AubrietaWeight (9 constants)
+Kernel checked AubrietaLeaves (11 constants)
+Kernel checked AubrietaCount (5 constants)
+Kernel checked AubrietaBound (8 constants)
+Kernel checked AubrietaProduct (12 constants)
+Kernel checked AubrietaPrice (11 constants)
+Kernel checked AubrietaPower (7 constants)
+Kernel checked AubrietaWindow (7 constants)
+Kernel checked AubrietaPair (16 constants)
+Kernel checked AubrietaComplete (9 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 104 constants including 95 theorem declarations

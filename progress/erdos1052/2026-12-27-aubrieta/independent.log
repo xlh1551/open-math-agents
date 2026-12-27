@@ -1,0 +1,52 @@
+Cost inequalities checked for 2 through 200
+Cutoff exponent 3 counts by support [44, 43] total 87
+Cutoff exponent 5 counts by support [36, 34] total 70
+Cutoff exponent 7 counts by support [88, 73] total 161
+b 7 sets per w [48, 48, 72, 24, 24] trials 1872 passes 88
+b 7 sets per w [48, 48, 72, 24, 24] trials 1896 passes 73
+Exact match with enumeration from scratch at 7
+Cutoff exponent 9 counts by support [70, 67] total 137
+b 9 sets per w [92, 126, 168, 84, 126] trials 5676 passes 70
+b 9 sets per w [92, 126, 168, 126, 126] trials 6306 passes 67
+Exact match with enumeration from scratch at 9
+Cutoff exponent 11 counts by support [42, 52] total 94
+b 11 sets per w [296, 578, 660, 318, 424] trials 21432 passes 42
+b 11 sets per w [296, 578, 660, 330, 424] trials 21906 passes 52
+Exact match with enumeration from scratch at 11
+Cutoff exponent 13 counts by support [50, 52] total 102
+b 13 sets per w [1614, 3092, 3132, 1384, 2464] trials 110580 passes 50
+b 13 sets per w [1614, 3092, 3132, 2106, 2464] trials 121350 passes 52
+Exact match with enumeration from scratch at 13
+Cutoff exponent 15 counts by support [39, 36] total 75
+Cutoff exponent 17 counts by support [31, 39] total 70
+Cutoff exponent 19 counts by support [74, 113] total 187
+Cutoff exponent 21 counts by support [40, 49] total 89
+Cutoff exponent 23 counts by support [42, 37] total 79
+Cutoff exponent 25 counts by support [25, 18] total 43
+Cutoff exponent 27 counts by support [11, 7] total 18
+Cutoff exponent 29 counts by support [10, 6] total 16
+Cutoff exponent 31 counts by support [12, 6] total 18
+Cutoff exponent 33 counts by support [4, 0] total 4
+Cutoff exponent 35 counts by support [1, 0] total 1
+Cutoff exponent 37 counts by support [0, 0] total 0
+Paid roots with a possible index [(1627, 271, 11, 19)]
+b 3 rows 44 support counts [21, 23] prices [(121, 4), (187, 4), (209, 4), (289, 4), (451, 4), (583, 4), (697, 2), (779, 1), (869, 4), (901, 4), (1007, 2), (1681, 2), (2809, 1), (3239, 2), (4187, 2)]
+b 5 rows 70 support counts [36, 34] prices [(121, 8), (187, 8), (209, 6), (289, 2), (451, 8), (583, 2), (697, 2), (779, 2), (869, 10), (901, 8), (1007, 3), (1681, 4), (2809, 1), (3239, 3), (4187, 3)]
+b 7 rows 161 support counts [88, 73] prices [(121, 14), (187, 28), (209, 22), (451, 29), (697, 5), (779, 5), (869, 16), (901, 29), (1007, 2), (1681, 6), (2809, 2), (3239, 3)]
+b 9 rows 137 support counts [70, 67] prices [(187, 4), (209, 42), (451, 22), (697, 5), (869, 10), (901, 39), (1681, 11), (3239, 4)]
+b 11 rows 94 support counts [42, 52] prices [(209, 32), (451, 12), (869, 10), (901, 31), (1681, 3), (3239, 6)]
+b 13 rows 102 support counts [50, 52] prices [(209, 34), (869, 40), (901, 15), (1681, 2), (3239, 11)]
+b 15 rows 75 support counts [39, 36] prices [(209, 22), (869, 28), (901, 11), (1681, 5), (3239, 9)]
+b 17 rows 70 support counts [31, 39] prices [(209, 22), (869, 10), (901, 23), (1681, 3), (3239, 12)]
+b 19 rows 187 support counts [74, 113] prices [(209, 40), (869, 4), (901, 91), (3239, 52)]
+b 21 rows 89 support counts [40, 49] prices [(209, 46), (901, 26), (3239, 17)]
+b 23 rows 79 support counts [42, 37] prices [(209, 68), (901, 3), (3239, 8)]
+b 25 rows 43 support counts [25, 18] prices [(209, 36), (3239, 7)]
+b 27 rows 18 support counts [11, 7] prices [(209, 14), (3239, 4)]
+b 29 rows 16 support counts [10, 6] prices [(209, 12), (3239, 4)]
+b 31 rows 18 support counts [12, 6] prices [(209, 12), (3239, 6)]
+b 33 rows 4 support counts [4, 0] prices [(3239, 4)]
+b 35 rows 1 support counts [1, 0] prices [(3239, 1)]
+b 37 rows 0 support counts [0, 0] prices []
+First root crossings 16 [(271, 1627)]
+The only crossing index fails the bad-residue divisor test.

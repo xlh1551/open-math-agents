@@ -1,0 +1,5 @@
+'FiveSeedForest.aub_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_child' depends on axioms: [propext, Classical.choice, Quot.sound]

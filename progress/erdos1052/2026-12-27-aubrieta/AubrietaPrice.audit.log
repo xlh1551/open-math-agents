@@ -1,0 +1,6 @@
+'FiveSeedForest.aub_split_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_shorten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.aub_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_bare' depends on axioms: [propext, Classical.choice, Quot.sound]

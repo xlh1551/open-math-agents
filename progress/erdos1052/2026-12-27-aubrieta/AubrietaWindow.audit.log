@@ -1,0 +1,2 @@
+'FiveSeedForest.aub_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_window' depends on axioms: [propext, Classical.choice, Quot.sound]

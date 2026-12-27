@@ -1,0 +1,4 @@
+'FiveSeedForest.aub_paid_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_bare_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_paid_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_product' depends on axioms: [propext, Classical.choice, Quot.sound]

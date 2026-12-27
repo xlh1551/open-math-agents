@@ -1,0 +1,5 @@
+'FiveSeedForest.aub_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

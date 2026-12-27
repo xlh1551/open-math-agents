@@ -1,0 +1,5 @@
+'FiveSeedForest.aub_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aub_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
