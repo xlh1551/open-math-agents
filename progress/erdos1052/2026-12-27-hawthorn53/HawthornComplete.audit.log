@@ -1,0 +1,4 @@
+'FiveSeedForest.haw_cover' does not depend on any axioms
+'FiveSeedForest.haw_tests' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.haw_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.haw_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
