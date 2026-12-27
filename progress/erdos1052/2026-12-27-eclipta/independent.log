@@ -1,0 +1,22 @@
+Checked 1467 products and 144 universal candidates.
+All 71 coefficient replacements verified using trial division.
+All 48 additional coefficient replacements verified using trial division.
+Exploratory outside search: candidates, calls, viable, max adjusted bits, remaining
+All low rows fail the strengthened inequality. Maximum headroom < 668 ppm.
+exponent two 25 to 17 removed [13, 14, 16, 17, 18, 23, 24, 25]
+feasible leaf cases 226 projected rows 13 full rows 32 vectors 6
+at 262144 projected rows 11 full rows 24 vectors 4
+projected rows 6 full assignments 10
+at cutoff 1600, full assignments 6
+low 1 66 2451 81 181 0
+low 2 73 7933 418 200 0
+low 3 73 897 32 158 0
+low 4 73 4320 231 198 0
+low 5 44 174 4 150 0
+low 6 46 434 9 150 0
+exponent divisible by four 14 to 14 removed []
+feasible leaf cases 246 projected rows 9 full rows 18 vectors 7
+at 262144 projected rows 6 full rows 7 vectors 5
+projected rows 2 full assignments 2
+at cutoff 1600, full assignments 1
+high 1 75 509 6 186 0

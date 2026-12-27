@@ -1,0 +1,6 @@
+'FiveSeedForest.ecl_powers' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ecl_limit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecl_base' does not depend on any axioms
+'FiveSeedForest.ecl_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecl_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecl_universe' depends on axioms: [propext, Classical.choice, Quot.sound]

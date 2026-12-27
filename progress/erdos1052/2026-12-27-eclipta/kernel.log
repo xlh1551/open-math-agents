@@ -1,0 +1,7 @@
+Kernel checked EcliptaOutside (9 constants)
+Kernel checked EcliptaRows (11 constants)
+Kernel checked EcliptaSearch (28 constants)
+Kernel checked EcliptaSieve (21 constants)
+Kernel checked EcliptaComplete (17 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 86 constants including 59 theorem declarations
