@@ -1,0 +1,8 @@
+Kernel checked AmbrosiaBase (11 constants)
+Kernel checked AmbrosiaScale (5 constants)
+Kernel checked AmbrosiaCount (10 constants)
+Kernel checked AmbrosiaGap (13 constants)
+Kernel checked AmbrosiaValues (11 constants)
+Kernel checked AmbrosiaComplete (2 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 52 constants including 51 theorem declarations

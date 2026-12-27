@@ -1,0 +1,2 @@
+'FiveSeedForest.amb_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amb_many' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+Boundary cases: 5000
+Reduced grid, retained indices: 72 [1, 2, 4, 5, 7]
+Removed pairs, survivors, distinct norms: 2695 1087 1087
+Near-height composite checks across the blocks: 7032

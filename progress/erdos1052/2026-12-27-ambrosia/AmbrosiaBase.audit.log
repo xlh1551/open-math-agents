@@ -1,0 +1,5 @@
+'FiveSeedForest.amb_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amb_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amb_norm' depends on axioms: [propext]
+'FiveSeedForest.amb_phase' depends on axioms: [propext]
+'FiveSeedForest.amb_high' depends on axioms: [propext, Classical.choice, Quot.sound]
