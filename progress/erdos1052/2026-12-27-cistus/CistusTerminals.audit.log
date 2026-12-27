@@ -1,0 +1,7 @@
+'FiveSeedForest.cis_eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_paid_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_free_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_miss' depends on axioms: [propext, Classical.choice, Quot.sound]

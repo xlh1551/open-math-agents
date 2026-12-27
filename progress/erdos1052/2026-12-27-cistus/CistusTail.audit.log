@@ -1,0 +1,6 @@
+'FiveSeedForest.cis_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_floor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cis_free' depends on axioms: [propext, Classical.choice, Quot.sound]

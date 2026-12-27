@@ -1,0 +1,6 @@
+Kernel checked CistusTerminals (14 constants)
+Kernel checked CistusFree (13 constants)
+Kernel checked CistusTail (8 constants)
+Kernel checked CistusComplete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 41 constants including 34 theorem declarations
