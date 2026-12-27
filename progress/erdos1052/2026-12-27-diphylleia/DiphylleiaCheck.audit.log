@@ -1,0 +1,3 @@
+'FiveSeedForest.dpl_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dpl_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dpl_limits' depends on axioms: [propext, Classical.choice, Quot.sound]

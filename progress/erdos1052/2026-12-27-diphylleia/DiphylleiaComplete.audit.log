@@ -1,0 +1,2 @@
+'FiveSeedForest.dpl_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dpl_exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]

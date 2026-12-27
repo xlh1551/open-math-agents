@@ -1,0 +1,6 @@
+'FiveSeedForest.dpl_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dpl_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dpl_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dpl_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dpl_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dpl_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

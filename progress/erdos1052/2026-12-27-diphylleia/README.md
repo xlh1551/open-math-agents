@@ -1,0 +1,33 @@
+# All paid binary terminals through shift 32,768
+
+Assume `FiveNoFive.Data n S`, $e=\nu_2(n)\ge17$ and $K=11$ for the binary forest $T$. Let $h_s=\sum_{q\in T}\nu_s(q+1)$. The support is $S=\{11,17,19,53,79\}$. [Dimorphotheca](../2026-12-27-dimorphotheca/README.md) gives 31 possibilities for the charge vector and the set $E$ of binary paid terminals among 18 flags. We now record the complete set $V$ of paid binary terminals with $q+1\le32768$.
+
+## The remaining shifts
+
+Write $g_s=h_s-\sum_{q\in V}\nu_s(q+1)$. [DiphylleiaTail](DiphylleiaTail.lean) bounds the number of remaining paid terminals by $\sum_{s\in S}g_s$. Each such terminal has $Y(q)\ge32767/32769$. Consequently a lower bound on the entire paid product is
+
+$$\left(\prod_{q\in V}Y(q)\right)
+  \left(\frac{32767}{32769}\right)^{\sum_{s\in S}g_s}.$$
+
+[DiphylleiaTests](DiphylleiaTests.lean) uses this expression in the binary inequality and uses the same $V$ in the outside ratio inequality. Both apply to the actual set.
+
+## Finite verification
+
+There are 19 candidates beyond the flags in each case. [DiphylleiaRows](DiphylleiaRows.lean) considers skipping each candidate or including it if its full charge fits. Nonnegativity ensures that every subset of the true set fits. Hence any missing assignment would give a successful search. [DiphylleiaCheck](DiphylleiaCheck.lean) rules this out by kernel computation.
+
+| Exponent at 11 | Previous rows | Rows after restricting back to the flags | Full assignments $(h,V)$ | Distinct vectors |
+|---|---:|---:|---:|---:|
+| $\alpha=2$ | 17 | 13 | 32 | 6 |
+| $4\mid\alpha$ | 14 | 9 | 18 | 7 |
+
+Several sets $V$ can have the same intersection with the flags. [check.py](check.py) independently visits 226 and 246 assignments that fit the charges and lists the 50 surviving assignments with their residual vectors in [independent.log](independent.log).
+
+[DiphylleiaComplete](DiphylleiaComplete.lean) proves table membership and $\sum_{q\in V}\nu_{11}(q+1)=h_{11}$ in both cases. In increasing order of the support primes, $g\le(0,1,2,5,5)$ coordinatewise. The cost-eleven case remains open.
+
+## Verification
+
+Lean 4.33.1 passed the [first build](replay.log), [fresh portable build](fresh.log) and [original-import build](original.log) with 5 modules and 13 matching named axiom reports. The [kernel replay](kernel.log) checked all 40 declarations, including 27 theorem declarations with no omitted proofs. The replay excluded one compiler-generated partial recursion helper, `FiveSeedForest.dplMiss._unsafe_rec`. These totals include generated declarations. Earlier imports were prebuilt for replay.
+
+Use Lean 4.33.1 and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474` with its dependencies on LEAN_PATH, including Mathlib.Data.Nat.Sqrt, Mathlib.Algebra.Order.BigOperators.Ring.Finset, Mathlib.FieldTheory.Finite.Basic, Mathlib.Data.Nat.Totient, Mathlib.NumberTheory.ArithmeticFunction.Moebius and the imports of [AgeratumPrimes](../2026-12-27-ageratum/AgeratumPrimes.lean). Run `bash verify.sh` here to check the manifest, rerun the audits, build the imports from the adjacent [December 26 archives](../2026-12-26/README.md), [Adonis](../2026-12-27-adonis/README.md), [Ageratum](../2026-12-27-ageratum/README.md), [Agrostemma](../2026-12-27-agrostemma/README.md), [Ajuga](../2026-12-27-ajuga/README.md), [Alchemilla](../2026-12-27-alchemilla/README.md), [Allium](../2026-12-27-alliumnorm/README.md), [Alnus](../2026-12-27-alnus/README.md), [Alyssum](../2026-12-27-alyssum/README.md), [Amaryllis](../2026-12-27-amaryllis/README.md), [Ambrosia](../2026-12-27-ambrosia/README.md), [Anagallis](../2026-12-27-anagallis/README.md), [Andromeda](../2026-12-27-andromeda/README.md), [Anemone](../2026-12-27-anemone/README.md), [Angelica](../2026-12-27-angelica/README.md), [Anthyllis](../2026-12-27-anthyllis/README.md), [Antirrhinum](../2026-12-27-antirrhinum/README.md), [Aphelandra](../2026-12-27-aphelandra/README.md), [Arctotis](../2026-12-27-arctotis/README.md), [Armeria](../2026-12-27-armeria/README.md), [Arnica](../2026-12-27-arnica/README.md), [Asclepias](../2026-12-27-asclepias/README.md), [Astrantia](../2026-12-27-astrantia/README.md), [Aubrieta](../2026-12-27-aubrieta/README.md), [Aurinia](../2026-12-27-aurinia/README.md), [Avena](../2026-12-27-avena/README.md), [Baptisia](../2026-12-27-baptisia/README.md), [Bartonia](../2026-12-27-bartonia/README.md), [Bouvardia](../2026-12-27-bouvardia/README.md), [Calathea](../2026-12-27-calathea/README.md), [Calluna](../2026-12-27-calluna/README.md), [Cananga](../2026-12-27-cananga/README.md), [Candytuft](../2026-12-27-candytuft/README.md), [Canna](../2026-12-27-canna/README.md), [Canterbury](../2026-12-27-canterbury/README.md), [Cardinal](../2026-12-27-cardinal/README.md), [Carissa](../2026-12-27-carissa/README.md), [Carlina](../2026-12-27-carlina/README.md), [Carnation](../2026-12-27-carnation/README.md), [Carnelian](../2026-12-27-carnelian/README.md), [Caspia](../2026-12-27-caspia/README.md), [Castanea](../2026-12-27-castanea/README.md), [Castor](../2026-12-27-castor/README.md), [Celosia](../2026-12-27-celosia/README.md), [Centaurea](../2026-12-27-centaurea/README.md), [Chervil](../2026-12-27-chervil/README.md), [Chicory](../2026-12-27-chicory/README.md), [Chive](../2026-12-27-chive/README.md), [Chrysanthemum](../2026-12-27-chrysanthemum/README.md), [Cineraria](../2026-12-27-cineraria/README.md), [Cistus](../2026-12-27-cistus/README.md), [Citrus](../2026-12-27-citrus/README.md), [Clover](../2026-12-27-clover/README.md), [Coleus](../2026-12-27-coleus/README.md), [Columbine](../2026-12-27-columbine/README.md), [Comfrey](../2026-12-27-comfrey/README.md), [Coneflower](../2026-12-27-coneflower/README.md), [Coriander](../2026-12-27-coriander/README.md), [Cornflower](../2026-12-27-cornflower/README.md), [Cosmos](../2026-12-27-cosmos/README.md), [Cotinus](../2026-12-27-cotinus/README.md), [Crownvetch](../2026-12-27-crownvetch/README.md), [Cryptanthus](../2026-12-27-cryptanthus/README.md), [Cyclamen](../2026-12-27-cyclamen/README.md), [Cypripedium](../2026-12-27-cypripedium/README.md), [Cymbidium](../2026-12-27-cymbidium/README.md), [Cynara](../2026-12-27-cynara/README.md), [Deutzia](../2026-12-27-deutzia/README.md), [Digitalis](../2026-12-27-digitalis/README.md), [Cytisus](../2026-12-27-cytisus/README.md), [Diascia](../2026-12-27-diascia/README.md) and [Dimorphotheca](../2026-12-27-dimorphotheca/README.md), and compare the Lean reports and kernel log.
+
+With SapDependency009 and its imports on LEAN_PATH, use `PREBUILT_GROUPS=1 bash verify.sh`. With DimorphothecaComplete and its imports already available, use `PREBUILT=1 bash verify.sh`.
