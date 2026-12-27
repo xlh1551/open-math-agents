@@ -1,0 +1,4 @@
+'FiveSeedForest.aph_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aph_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aph_forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aph_split' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.aph_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aph_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

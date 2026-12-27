@@ -1,0 +1,4 @@
+'FiveSeedForest.aph_5419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aph_lucas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aph_no49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aph_start' depends on axioms: [propext, Classical.choice, Quot.sound]

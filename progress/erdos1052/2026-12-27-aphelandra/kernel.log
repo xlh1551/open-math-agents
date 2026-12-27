@@ -1,0 +1,10 @@
+Kernel checked AphelandraBase (17 constants)
+Kernel checked AphelandraStart (14 constants)
+Kernel checked AphelandraOrder (7 constants)
+Kernel checked AphelandraStrip (25 constants)
+Kernel checked AphelandraReach (20 constants)
+Kernel checked AphelandraDescent (12 constants)
+Kernel checked AphelandraPayment (14 constants)
+Kernel checked AphelandraComplete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 115 constants including 109 theorem declarations
