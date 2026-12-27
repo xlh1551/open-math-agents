@@ -1,0 +1,4 @@
+'FiveSeedForest.glt_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_distance' depends on axioms: [propext, Classical.choice, Quot.sound]

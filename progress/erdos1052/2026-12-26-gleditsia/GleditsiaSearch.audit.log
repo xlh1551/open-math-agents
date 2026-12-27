@@ -1,0 +1,2 @@
+'FiveSeedForest.glt_split' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.glt_all' depends on axioms: [propext]

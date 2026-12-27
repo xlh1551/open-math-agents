@@ -1,0 +1,3 @@
+'FiveSeedForest.glt_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_tree' depends on axioms: [propext, Classical.choice, Quot.sound]

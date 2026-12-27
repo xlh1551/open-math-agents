@@ -1,0 +1,3 @@
+'FiveSeedForest.glt_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

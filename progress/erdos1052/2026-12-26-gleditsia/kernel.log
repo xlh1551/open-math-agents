@@ -1,0 +1,15 @@
+Kernel checked GleditsiaDefs (11 constants)
+Kernel checked GleditsiaCut (10 constants)
+Kernel checked GleditsiaLink (7 constants)
+Kernel checked GleditsiaNode (11 constants)
+Kernel checked GleditsiaLists (13 constants)
+Kernel checked GleditsiaLift (12 constants)
+Kernel checked GleditsiaMask (19 constants)
+Kernel checked GleditsiaSearch (20 constants)
+Kernel checked GleditsiaPath (32 constants)
+Kernel checked GleditsiaFirst (24 constants)
+Kernel checked GleditsiaSecond (39 constants)
+Kernel checked GleditsiaThird (39 constants)
+Kernel checked GleditsiaBound (23 constants)
+Omitted 3 compiler-generated partial recursion helpers
+Kernel checked 260 constants including 234 theorem declarations

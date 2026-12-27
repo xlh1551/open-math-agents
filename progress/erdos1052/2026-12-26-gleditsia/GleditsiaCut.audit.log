@@ -1,0 +1,4 @@
+'FiveSeedForest.glt_cut' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.glt_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glt_forward' depends on axioms: [propext, Classical.choice, Quot.sound]

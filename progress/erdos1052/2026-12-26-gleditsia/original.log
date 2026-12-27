@@ -1,0 +1,16 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+00:01:19 GleditsiaDefs
+00:01:25 GleditsiaCut
+00:01:30 GleditsiaLink
+00:01:35 GleditsiaNode
+00:01:41 GleditsiaLists
+00:01:46 GleditsiaLift
+00:01:50 GleditsiaMask
+00:01:56 GleditsiaSearch
+00:02:01 GleditsiaPath
+00:02:06 GleditsiaFirst
+00:02:56 GleditsiaSecond
+00:04:20 GleditsiaThird
+00:06:05 GleditsiaBound
+13 modules and 87 theorem reports checked
+All reports checked
