@@ -1,0 +1,5 @@
+'FiveSeedForest.gyp_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gyp_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gyp_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gyp_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gyp_mu' depends on axioms: [propext, Classical.choice, Quot.sound]

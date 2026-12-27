@@ -1,0 +1,3 @@
+'FiveSeedForest.gyp_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gyp_to' depends on axioms: [propext]
+'FiveSeedForest.gyp_batch' depends on axioms: [propext, Quot.sound]

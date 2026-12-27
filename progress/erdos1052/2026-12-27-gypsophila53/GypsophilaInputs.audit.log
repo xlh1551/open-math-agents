@@ -1,0 +1,3 @@
+'FiveSeedForest.gyp_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gyp_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gyp_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
