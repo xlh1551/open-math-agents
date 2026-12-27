@@ -1,0 +1,2 @@
+'FiveSeedForest.xrh_at_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_examples' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.xrh_ismall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_log' depends on axioms: [propext, Classical.choice, Quot.sound]

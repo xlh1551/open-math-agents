@@ -1,0 +1,4 @@
+'FiveSeedForest.xrh_budget_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xrh_budget_of_bounds' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xrh_standard' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xrh_wide' depends on axioms: [propext, Quot.sound]

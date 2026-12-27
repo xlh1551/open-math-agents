@@ -1,0 +1,3 @@
+'FiveSeedForest.xrh_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_eight' depends on axioms: [propext, Quot.sound]

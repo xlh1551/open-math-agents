@@ -1,0 +1,2 @@
+'FiveSeedForest.xrh_joint_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_joint_card' depends on axioms: [propext, Classical.choice, Quot.sound]

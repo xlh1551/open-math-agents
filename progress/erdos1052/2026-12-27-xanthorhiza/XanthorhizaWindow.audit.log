@@ -1,0 +1,2 @@
+'FiveSeedForest.xrh_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_window' depends on axioms: [propext, Classical.choice, Quot.sound]

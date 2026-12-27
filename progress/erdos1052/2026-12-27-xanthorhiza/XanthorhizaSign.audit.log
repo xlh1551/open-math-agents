@@ -1,0 +1,4 @@
+'FiveSeedForest.xrh_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

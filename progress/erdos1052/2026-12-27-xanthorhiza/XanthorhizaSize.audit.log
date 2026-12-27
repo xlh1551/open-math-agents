@@ -1,0 +1,3 @@
+'FiveSeedForest.xrh_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

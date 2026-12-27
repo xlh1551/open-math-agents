@@ -1,0 +1,3 @@
+'FiveSeedForest.xrh_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_iword' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_fword' depends on axioms: [propext, Classical.choice, Quot.sound]

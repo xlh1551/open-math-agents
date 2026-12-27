@@ -1,0 +1,4 @@
+'FiveSeedForest.xrh_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_data_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_data_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_point_examples' depends on axioms: [propext, Classical.choice, Quot.sound]

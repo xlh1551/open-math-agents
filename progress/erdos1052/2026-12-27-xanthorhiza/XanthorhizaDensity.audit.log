@@ -1,0 +1,2 @@
+'FiveSeedForest.xrh_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xrh_uniform_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
