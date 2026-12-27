@@ -1,0 +1,11 @@
+Kernel checked AgrostemmaNorm (17 constants)
+Kernel checked AgrostemmaSpares (10 constants)
+Kernel checked AgrostemmaSystem (6 constants)
+Kernel checked AgrostemmaGrowth (21 constants)
+Kernel checked AgrostemmaLift (4 constants)
+Kernel checked AgrostemmaEligibility (7 constants)
+Kernel checked AgrostemmaReflect (16 constants)
+Kernel checked AgrostemmaBuild (12 constants)
+Kernel checked AgrostemmaComplete (11 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 104 constants including 103 theorem declarations

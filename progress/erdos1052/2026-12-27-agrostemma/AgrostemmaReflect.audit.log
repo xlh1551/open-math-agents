@@ -1,0 +1,4 @@
+'FiveSeedForest.ags_odd_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ags_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ags_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ags_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]

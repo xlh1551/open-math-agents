@@ -1,0 +1,3 @@
+'FiveSeedForest.ags_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ags_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ags_budget' depends on axioms: [propext, Quot.sound]

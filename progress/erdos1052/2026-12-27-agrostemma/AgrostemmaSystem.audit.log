@@ -1,0 +1,2 @@
+'FiveSeedForest.ags_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ags_system' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.ags_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ags_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ags_build' depends on axioms: [propext, Classical.choice, Quot.sound]
