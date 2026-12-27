@@ -1,0 +1,7 @@
+Kernel checked CentaureaTable (38 constants)
+Kernel checked CentaureaEntry (19 constants)
+Kernel checked CentaureaProduct (10 constants)
+Kernel checked CentaureaOverlap (5 constants)
+Kernel checked CentaureaComplete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 76 constants including 65 theorem declarations

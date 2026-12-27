@@ -1,0 +1,4 @@
+'FiveSeedForest.ctr_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

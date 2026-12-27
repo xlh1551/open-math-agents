@@ -1,0 +1,4 @@
+'FiveSeedForest.ctr_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_anti' depends on axioms: [propext, Classical.choice, Quot.sound]

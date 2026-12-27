@@ -1,0 +1,11 @@
+s 11 first q 43 next lower limit 175
+s 17 first q 67 next lower limit 271
+s 19 first q 37 next lower limit 151
+s 41 first q 163 next lower limit 655
+s 53 first q 211 next lower limit 847
+s 79 first q 157 next lower limit 631
+Support 41 sets 2048 with overlap 1024 with excess 1024
+Support 41 quadruples 70
+Support 53 sets 2048 with overlap 1024 with excess 1024
+Support 53 quadruples 70
+Verified all 9 permitted pairs of known and actual omissions

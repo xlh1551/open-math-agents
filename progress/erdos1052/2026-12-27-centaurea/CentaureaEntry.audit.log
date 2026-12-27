@@ -1,0 +1,5 @@
+'FiveSeedForest.ctr_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_no_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ctr_later' depends on axioms: [propext, Classical.choice, Quot.sound]
