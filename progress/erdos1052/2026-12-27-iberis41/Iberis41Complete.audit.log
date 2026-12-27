@@ -1,0 +1,4 @@
+'FiveSeedForest.ibs_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ibs_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ibs_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ibs_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

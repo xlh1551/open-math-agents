@@ -1,0 +1,6 @@
+'FiveSeedForest.ibs_yp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ibs_cp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ibs_binary_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ibs_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ibs_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ibs_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
