@@ -1,0 +1,5 @@
+'FiveSeedForest.allm_phase' depends on axioms: [propext]
+'FiveSeedForest.allm_avoid' depends on axioms: [propext]
+'FiveSeedForest.allm_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_many' depends on axioms: [propext, Classical.choice, Quot.sound]

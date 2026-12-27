@@ -1,0 +1,4 @@
+'FiveSeedForest.allm_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_budget' depends on axioms: [propext]

@@ -1,0 +1,7 @@
+T, distinct values, ordered equal-norm pairs, shells 12 75 296 4
+T, distinct values, ordered equal-norm pairs, shells 60 1520 9816 6
+T, distinct values, ordered equal-norm pairs, shells 120 5658 43760 7
+T, distinct values, ordered equal-norm pairs, shells 240 21250 192892 8
+T, distinct values, ordered equal-norm pairs, shells 480 80439 843412 9
+Fixed-period example, distinct endpoints and composite candidates 16 48
+Cutoff and size checks 40

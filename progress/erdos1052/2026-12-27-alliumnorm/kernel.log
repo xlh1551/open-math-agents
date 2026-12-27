@@ -1,0 +1,10 @@
+Kernel checked AlliumNormFixed (8 constants)
+Kernel checked AlliumNormCode (20 constants)
+Kernel checked AlliumNormShell (16 constants)
+Kernel checked AlliumNormPairs (8 constants)
+Kernel checked AlliumNormScale (11 constants)
+Kernel checked AlliumNormImage (11 constants)
+Kernel checked AlliumNormValues (12 constants)
+Kernel checked AlliumNormAdditive (20 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 106 constants including 98 theorem declarations

@@ -1,0 +1,3 @@
+'FiveSeedForest.allm_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

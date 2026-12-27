@@ -1,0 +1,4 @@
+'FiveSeedForest.allm_forward_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.allm_shell_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_codes_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_code_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_encode' depends on axioms: [propext, Classical.choice, Quot.sound]

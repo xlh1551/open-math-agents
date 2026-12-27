@@ -1,0 +1,4 @@
+'FiveSeedForest.allm_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.allm_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

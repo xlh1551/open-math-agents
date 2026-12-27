@@ -1,0 +1,4 @@
+'FiveSeedForest.allm_unique' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.allm_down' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.allm_split' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.allm_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
