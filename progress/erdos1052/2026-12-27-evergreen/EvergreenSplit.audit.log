@@ -1,0 +1,3 @@
+'FiveSeedForest.evg_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.evg_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.evg_double' depends on axioms: [propext, Classical.choice, Quot.sound]
