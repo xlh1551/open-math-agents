@@ -1,0 +1,2 @@
+'FiveSeedForest.ado_append' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ado_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

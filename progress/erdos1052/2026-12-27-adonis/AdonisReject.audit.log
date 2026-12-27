@@ -1,0 +1,4 @@
+'FiveSeedForest.ado_pow' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ado_even_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_reject' depends on axioms: [propext, Classical.choice, Quot.sound]

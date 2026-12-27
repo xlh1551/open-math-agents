@@ -1,0 +1,3 @@
+'FiveSeedForest.ado_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_height' depends on axioms: [propext, Classical.choice, Quot.sound]
