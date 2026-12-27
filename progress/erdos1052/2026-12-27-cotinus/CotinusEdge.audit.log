@@ -1,0 +1,4 @@
+'FiveSeedForest.cti_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cti_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cti_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cti_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

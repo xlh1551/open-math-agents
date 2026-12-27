@@ -1,0 +1,6 @@
+Kernel checked CotinusTable (32 constants)
+Kernel checked CotinusEdge (15 constants)
+Kernel checked CotinusWeight (11 constants)
+Kernel checked CotinusComplete (28 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 86 constants including 71 theorem declarations
