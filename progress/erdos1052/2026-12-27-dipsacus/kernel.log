@@ -1,0 +1,5 @@
+Kernel checked DipsacusSieve (10 constants)
+Kernel checked DipsacusBound (9 constants)
+Kernel checked DipsacusComplete (10 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 29 constants including 21 theorem declarations
