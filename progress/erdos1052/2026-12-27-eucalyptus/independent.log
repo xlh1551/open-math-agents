@@ -1,0 +1,7 @@
+exponent 8192 witness 497221633
+exponent 16384 witness 65537
+exponent 32768 witness 2752513
+exponent 65536 witness 983826433
+exponent 131072 witness 786433
+cutoff 2^40 minimum 9 worst exponent 1326848 gap 114944
+cutoff 2^21 minimum 10 worst exponent 1417216 gap 24576

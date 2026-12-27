@@ -1,0 +1,4 @@
+'FiveSeedForest.euc_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

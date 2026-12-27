@@ -1,0 +1,7 @@
+'FiveSeedForest.euc_prime497221633' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_prime2752513' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_prime1376257' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_prime983826433' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_prime786433' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_used' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.euc_level' depends on axioms: [propext, Classical.choice, Quot.sound]

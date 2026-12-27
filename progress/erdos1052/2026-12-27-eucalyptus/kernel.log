@@ -1,0 +1,5 @@
+Kernel checked EucalyptusLevels (24 constants)
+Kernel checked EucalyptusBound (14 constants)
+Kernel checked EucalyptusComplete (9 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 47 constants including 46 theorem declarations
