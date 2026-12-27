@@ -1,0 +1,4 @@
+'FiveSeedForest.flx_size' depends on axioms: [propext]
+'FiveSeedForest.flx_prod' depends on axioms: [propext]
+'FiveSeedForest.flx_nonzero' depends on axioms: [propext]
+'FiveSeedForest.flx_dvd' depends on axioms: [propext]
