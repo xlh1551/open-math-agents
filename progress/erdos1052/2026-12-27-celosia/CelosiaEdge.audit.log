@@ -1,0 +1,4 @@
+'FiveSeedForest.ced_bounds' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ced_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

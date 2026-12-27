@@ -1,0 +1,5 @@
+'FiveSeedForest.ced_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_floor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

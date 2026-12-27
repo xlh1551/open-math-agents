@@ -1,0 +1,5 @@
+'FiveSeedForest.ced_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ced_remove' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Multiplier two: 7 composite parents, 4 equalities
+Parent up to 100000: 4266 edges, 671 equalities
+On 32768 subsets: 24576 separated, 24544 strict improvements
+Omitted () free product lower bound 6431954607/8589934592
+Omitted (7,) free product lower bound 126116757/134217728
+Omitted (31,) free product lower bound 26468949/33554432
+Omitted (7, 31) free product lower bound 518999/524288

@@ -1,0 +1,7 @@
+Kernel checked CelosiaEdge (13 constants)
+Kernel checked CelosiaWeight (9 constants)
+Kernel checked CelosiaTerminals (15 constants)
+Kernel checked CelosiaTail (6 constants)
+Kernel checked CelosiaComplete (7 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 50 constants including 41 theorem declarations
