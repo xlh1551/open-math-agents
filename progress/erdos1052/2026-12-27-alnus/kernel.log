@@ -1,0 +1,13 @@
+Kernel checked AlnusConic (13 constants)
+Kernel checked AlnusAffine (25 constants)
+Kernel checked AlnusWeight (9 constants)
+Kernel checked AlnusMoments (4 constants)
+Kernel checked AlnusBox (6 constants)
+Kernel checked AlnusProduct (13 constants)
+Kernel checked AlnusTail (2 constants)
+Kernel checked AlnusReceiver (3 constants)
+Kernel checked AlnusCRT (5 constants)
+Kernel checked AlnusCorrelation (4 constants)
+Kernel checked AlnusComplete (2 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 86 constants including 68 theorem declarations

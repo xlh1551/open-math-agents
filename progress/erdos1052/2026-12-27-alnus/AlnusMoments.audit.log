@@ -1,0 +1,4 @@
+'FiveSeedForest.aln_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

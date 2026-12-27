@@ -1,0 +1,4 @@
+'FiveSeedForest.aln_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_pull_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]

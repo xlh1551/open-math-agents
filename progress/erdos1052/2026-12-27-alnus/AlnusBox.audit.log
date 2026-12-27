@@ -1,0 +1,4 @@
+'FiveSeedForest.aln_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_box_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

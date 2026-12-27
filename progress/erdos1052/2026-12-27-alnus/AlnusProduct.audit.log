@@ -1,0 +1,5 @@
+'FiveSeedForest.aln_ready_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_per' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_local_abs' depends on axioms: [propext, Classical.choice, Quot.sound]

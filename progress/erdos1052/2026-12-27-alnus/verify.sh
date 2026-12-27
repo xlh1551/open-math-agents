@@ -1,0 +1,89 @@
+#!/usr/bin/env bash
+# Run with Lean 4.33.1 in PATH and Mathlib and its packages on LEAN_PATH.
+set -euo pipefail
+cd "$(dirname "$0")"
+here=$PWD
+sha256sum -c --quiet SHA256SUMS
+python3 -B audit.py
+python3 -B check.py | cmp - independent.log
+scratch=$(mktemp -d)
+scratch=$(cd "$scratch" && pwd)
+trap 'rm -rf -- "$scratch"' EXIT
+export LEAN_NAT_MAX_SIZE=40000000000
+if [[ ${PREBUILT:-0} != 1 ]];then
+  if [[ ${PREBUILT_GROUPS:-0} != 1 ]];then
+  (
+    cd ../2026-12-26
+    sha256sum -c --quiet - <<'HASH'
+2928ab198f6cb0fe0998e29ebc5a7b50203e395277f1b4a76767abd1d8ccc9d3  dependencies.tar.xz
+9d4e2ac9eec361073c63139c066de0d9e91e9a3d9cfdeb7d645cac6dbc7682ca  portable-base.tar.xz
+HASH
+    mkdir "$scratch/base" "$scratch/dependencies"
+    tar -xJf portable-base.tar.xz -C "$scratch/base"
+    tar -xJf dependencies.tar.xz -C "$scratch/dependencies"
+  )
+  if [[ ${CAMELLIA_FULL_UPSTREAM:-0} != 1 ]];then
+    (cd "$scratch/base";sha256sum --quiet -c SOURCES;bash build.sh)
+    export LEAN_PATH="$scratch/base:$LEAN_PATH"
+  fi
+  export LEAN_PATH="$scratch/dependencies:$LEAN_PATH"
+  (
+    cd "$scratch/dependencies"
+    for i in {0..9};do
+      m="SapDependency00$i"
+      echo "Checking $m"
+      opts=(-j2 -DElab.async=true)
+      if grep -q 'decide +kernel' "$m.lean";then opts=(-j1 -DElab.async=false);fi
+      lean "${opts[@]}" -M5300 -o "$m.olean" "$m.lean" >"$m.log" 2>&1 || { tail -30 "$m.log";exit 1; }
+      if grep -E 'error:|sorryAx|uses .sorry.' "$m.log";then exit 1;fi
+    done
+  )
+  fi
+  (
+    cd ../2026-12-27-adonis
+    echo '5e5c95964cb0beb4b3246550a1f40781b34372a1a7eb59139f08017f3840258c  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/adonis"
+  )
+  export LEAN_PATH="$scratch/adonis:$LEAN_PATH"
+  (
+    cd ../2026-12-27-ageratum
+    echo 'a23c33d424eee170aeb8b99e375a470072ef83949bbcff92fa1200131995ab1a  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/ageratum"
+  )
+  export LEAN_PATH="$scratch/ageratum:$LEAN_PATH"
+  (
+    cd ../2026-12-27-agrostemma
+    echo '2fc69466d14278c2490b5ecf1ade29b0f8086a10b52af72891700613e7b9bd23  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/agrostemma"
+  )
+  export LEAN_PATH="$scratch/agrostemma:$LEAN_PATH"
+  (
+    cd ../2026-12-27-ajuga
+    echo '582dd21f899834c998f26090e0a7c2d9a8f1223f5b361fc1ffb6fe79220a1938  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/ajuga"
+  )
+  export LEAN_PATH="$scratch/ajuga:$LEAN_PATH"
+  (
+    cd ../2026-12-27-alchemilla
+    echo '5430c2c07e46a2d870b84160e60651e421fbab2b5e457cd4a71641901f956ac3  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/alchemilla"
+  )
+  export LEAN_PATH="$scratch/alchemilla:$LEAN_PATH"
+  (
+    cd ../2026-12-27-alliumnorm
+    echo 'ea8233f98c90f31b31cb71575d89ee19788cb30b929db9883cc629620ff6b911  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/alliumnorm"
+  )
+  export LEAN_PATH="$scratch/alliumnorm:$LEAN_PATH"
+fi
+bash "$here/replay.sh" "$scratch/proofs"
+export LEAN_PATH="$scratch/proofs:$LEAN_PATH"
+mapfile -t modules <modules.txt
+lean -j1 -M6600 --run KernelReplay.lean "${modules[@]}" | tee "$scratch/kernel.log"
+cmp kernel.log "$scratch/kernel.log"

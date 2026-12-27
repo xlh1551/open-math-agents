@@ -1,0 +1,4 @@
+'FiveSeedForest.aln_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_prime_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

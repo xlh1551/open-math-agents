@@ -1,0 +1,3 @@
+'FiveSeedForest.aln_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aln_receive' depends on axioms: [propext, Classical.choice, Quot.sound]
