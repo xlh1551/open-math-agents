@@ -1,0 +1,3 @@
+'FiveSeedForest.jnp_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnp_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnp_checks' depends on axioms: [propext, Classical.choice, Quot.sound]

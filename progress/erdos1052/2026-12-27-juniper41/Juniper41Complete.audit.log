@@ -1,0 +1,2 @@
+'FiveSeedForest.jnp_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jnp_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
