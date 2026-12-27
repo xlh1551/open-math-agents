@@ -1,0 +1,2 @@
+'FiveSeedForest.tcl_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tcl_fiber_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

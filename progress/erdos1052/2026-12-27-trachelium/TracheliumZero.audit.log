@@ -1,0 +1,3 @@
+'FiveSeedForest.tcl_linear' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tcl_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tcl_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

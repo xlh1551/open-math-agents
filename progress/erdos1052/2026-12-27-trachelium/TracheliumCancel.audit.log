@@ -1,0 +1,2 @@
+'FiveSeedForest.tcl_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tcl_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

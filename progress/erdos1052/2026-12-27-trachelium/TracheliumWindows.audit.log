@@ -1,0 +1,2 @@
+'FiveSeedForest.tcl_standard' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tcl_wide' depends on axioms: [propext, Quot.sound]

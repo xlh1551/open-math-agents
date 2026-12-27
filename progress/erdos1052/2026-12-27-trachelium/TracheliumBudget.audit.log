@@ -1,0 +1,5 @@
+'FiveSeedForest.tcl_size' depends on axioms: [propext]
+'FiveSeedForest.tcl_size_power' depends on axioms: [propext]
+'FiveSeedForest.tcl_base' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tcl_pos_budget' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tcl_zero_budget' depends on axioms: [propext, Quot.sound]

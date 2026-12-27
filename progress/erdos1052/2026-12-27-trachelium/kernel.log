@@ -1,0 +1,16 @@
+Kernel checked TracheliumSlack (24 constants)
+Kernel checked TracheliumCancel (7 constants)
+Kernel checked TracheliumFiber (6 constants)
+Kernel checked TracheliumCount (15 constants)
+Kernel checked TracheliumBudget (14 constants)
+Kernel checked TracheliumWindows (27 constants)
+Kernel checked TracheliumWords (13 constants)
+Kernel checked TracheliumFinish (11 constants)
+Kernel checked TracheliumZero (29 constants)
+Kernel checked TracheliumWitness (21 constants)
+Kernel checked TracheliumJoint (9 constants)
+Kernel checked TracheliumHeight (6 constants)
+Kernel checked TracheliumDensity (31 constants)
+Kernel checked TracheliumAll (7 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 220 constants including 198 theorem declarations

@@ -1,0 +1,5 @@
+Synthetic cleared identities 14700
+Reduced zero records with both signs 64128
+Residue reconstructions 6096 cancellation tests 524280
+Standard 9857 nontrivial budgets {'start': 144, 'tail margin': 6, 'zero margin': 32, 'slack margin': 34}
+Wide 8561 nontrivial budgets {'start': 1440, 'tail margin': 43, 'zero margin': 544, 'slack margin': 277}

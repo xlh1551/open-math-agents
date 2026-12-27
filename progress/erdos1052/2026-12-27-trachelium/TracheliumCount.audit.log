@@ -1,0 +1,4 @@
+'FiveSeedForest.tcl_row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tcl_band_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tcl_tail_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tcl_all_card' depends on axioms: [propext, Classical.choice, Quot.sound]
