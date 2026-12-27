@@ -1,0 +1,3 @@
+'FiveSeedForest.clt_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clt_exponent' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.clt_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]

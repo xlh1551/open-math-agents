@@ -1,0 +1,14 @@
+Kernel checked CalatheaBase (13 constants)
+Kernel checked CalatheaRatio (4 constants)
+Kernel checked CalatheaLoss (10 constants)
+Kernel checked CalatheaScore (8 constants)
+Kernel checked CalatheaAttach (4 constants)
+Kernel checked CalatheaStrict (8 constants)
+Kernel checked CalatheaChain (11 constants)
+Kernel checked CalatheaDescent (9 constants)
+Kernel checked CalatheaTop (2 constants)
+Kernel checked CalatheaResult (6 constants)
+Kernel checked CalatheaScale (12 constants)
+Kernel checked CalatheaComplete (8 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 95 constants including 90 theorem declarations

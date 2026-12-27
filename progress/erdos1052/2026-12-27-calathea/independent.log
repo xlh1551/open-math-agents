@@ -1,0 +1,9 @@
+Rounding checks with exact division 13009
+log2(K) 16 d 1 constant 25
+log2(K) 32 d 3 constant 25
+log2(K) 64 d 7 constant 25
+log2(K) 128 d 15 constant 10
+log2(K) 256 d 31 constant 10
+log2(K) 512 d 63 constant 10
+log2(K) 1024 d 127 constant 10
+Scale bounds passed at both ends of every dyadic interval from 16 to 1024

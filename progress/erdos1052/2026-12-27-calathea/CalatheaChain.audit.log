@@ -1,0 +1,3 @@
+'FiveSeedForest.clt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clt_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clt_outer' depends on axioms: [propext, Quot.sound]

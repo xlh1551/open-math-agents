@@ -1,0 +1,243 @@
+#!/usr/bin/env bash
+# Run with Lean 4.33.1 in PATH and Mathlib and its packages on LEAN_PATH.
+set -euo pipefail
+cd "$(dirname "$0")"
+here=$PWD
+sha256sum -c --quiet SHA256SUMS
+python3 -B audit.py
+python3 -B check.py | cmp - independent.log
+scratch=$(mktemp -d)
+scratch=$(cd "$scratch" && pwd)
+trap 'rm -rf -- "$scratch"' EXIT
+export LEAN_NAT_MAX_SIZE=40000000000
+if [[ ${PREBUILT:-0} != 1 ]];then
+  if [[ ${PREBUILT_GROUPS:-0} != 1 ]];then
+  (
+    cd ../2026-12-26
+    sha256sum -c --quiet - <<'HASH'
+2928ab198f6cb0fe0998e29ebc5a7b50203e395277f1b4a76767abd1d8ccc9d3  dependencies.tar.xz
+9d4e2ac9eec361073c63139c066de0d9e91e9a3d9cfdeb7d645cac6dbc7682ca  portable-base.tar.xz
+HASH
+    mkdir "$scratch/base" "$scratch/dependencies"
+    tar -xJf portable-base.tar.xz -C "$scratch/base"
+    tar -xJf dependencies.tar.xz -C "$scratch/dependencies"
+  )
+  if [[ ${CAMELLIA_FULL_UPSTREAM:-0} != 1 ]];then
+    (cd "$scratch/base";sha256sum --quiet -c SOURCES;bash build.sh)
+    export LEAN_PATH="$scratch/base:$LEAN_PATH"
+  fi
+  export LEAN_PATH="$scratch/dependencies:$LEAN_PATH"
+  (
+    cd "$scratch/dependencies"
+    for i in {0..9};do
+      m="SapDependency00$i"
+      echo "Checking $m"
+      opts=(-j2 -DElab.async=true)
+      if grep -q 'decide +kernel' "$m.lean";then opts=(-j1 -DElab.async=false);fi
+      lean "${opts[@]}" -M5300 -o "$m.olean" "$m.lean" >"$m.log" 2>&1 || { tail -30 "$m.log";exit 1; }
+      if grep -E 'error:|sorryAx|uses .sorry.' "$m.log";then exit 1;fi
+    done
+  )
+  fi
+  (
+    cd ../2026-12-27-adonis
+    echo '5e5c95964cb0beb4b3246550a1f40781b34372a1a7eb59139f08017f3840258c  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/adonis"
+  )
+  export LEAN_PATH="$scratch/adonis:$LEAN_PATH"
+  (
+    cd ../2026-12-27-ageratum
+    echo 'a23c33d424eee170aeb8b99e375a470072ef83949bbcff92fa1200131995ab1a  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/ageratum"
+  )
+  export LEAN_PATH="$scratch/ageratum:$LEAN_PATH"
+  (
+    cd ../2026-12-27-agrostemma
+    echo '2fc69466d14278c2490b5ecf1ade29b0f8086a10b52af72891700613e7b9bd23  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/agrostemma"
+  )
+  export LEAN_PATH="$scratch/agrostemma:$LEAN_PATH"
+  (
+    cd ../2026-12-27-ajuga
+    echo '582dd21f899834c998f26090e0a7c2d9a8f1223f5b361fc1ffb6fe79220a1938  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/ajuga"
+  )
+  export LEAN_PATH="$scratch/ajuga:$LEAN_PATH"
+  (
+    cd ../2026-12-27-alchemilla
+    echo '5430c2c07e46a2d870b84160e60651e421fbab2b5e457cd4a71641901f956ac3  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/alchemilla"
+  )
+  export LEAN_PATH="$scratch/alchemilla:$LEAN_PATH"
+  (
+    cd ../2026-12-27-alliumnorm
+    echo 'ea8233f98c90f31b31cb71575d89ee19788cb30b929db9883cc629620ff6b911  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/alliumnorm"
+  )
+  export LEAN_PATH="$scratch/alliumnorm:$LEAN_PATH"
+  (
+    cd ../2026-12-27-alnus
+    echo '34984f655f7ff59237db693033edb245bbe53f3d5f4de1e87a3cbc084049cf6d  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/alnus"
+  )
+  export LEAN_PATH="$scratch/alnus:$LEAN_PATH"
+  (
+    cd ../2026-12-27-alyssum
+    echo 'e1a3c0df9f5928345bcbf4c086471c45a8ce022d79e13aedae9d63b681efffa0  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/alyssum"
+  )
+  export LEAN_PATH="$scratch/alyssum:$LEAN_PATH"
+  (
+    cd ../2026-12-27-amaryllis
+    echo '32989957bf83f620f0760856546a9c3fc07ea5b9a451b6ead09234673aa11a1f  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/amaryllis"
+  )
+  export LEAN_PATH="$scratch/amaryllis:$LEAN_PATH"
+  (
+    cd ../2026-12-27-ambrosia
+    echo '4643de456b48bb27ef096ca4291db1293fa6b71e84715e19def327efbbc7869d  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/ambrosia"
+  )
+  export LEAN_PATH="$scratch/ambrosia:$LEAN_PATH"
+  (
+    cd ../2026-12-27-anagallis
+    echo '58dc21121d43317721a301d148e8ed1e59cde894a6b751a4cb81d98520a7640a  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/anagallis"
+  )
+  export LEAN_PATH="$scratch/anagallis:$LEAN_PATH"
+  (
+    cd ../2026-12-27-andromeda
+    echo '5e2b45620e342dc5536ff08d97f2c2bea3bd6dda7dd3add5d34507ad81592058  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/andromeda"
+  )
+  export LEAN_PATH="$scratch/andromeda:$LEAN_PATH"
+  (
+    cd ../2026-12-27-anemone
+    echo '5e438dccc9e72612a24ea2473d79a48506d86b1e96ed1cd6bacc53b967023912  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/anemone"
+  )
+  export LEAN_PATH="$scratch/anemone:$LEAN_PATH"
+  (
+    cd ../2026-12-27-angelica
+    echo '704f92fdf1e5d7e7391ce679a82144aa7402450542b18bcdc5716c6fbd77611d  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/angelica"
+  )
+  export LEAN_PATH="$scratch/angelica:$LEAN_PATH"
+  (
+    cd ../2026-12-27-anthyllis
+    echo '98b9ade6a550789d3281c3976be0cc10d0762185f4fbd2ff7b1b4df17cd0393a  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/anthyllis"
+  )
+  export LEAN_PATH="$scratch/anthyllis:$LEAN_PATH"
+  (
+    cd ../2026-12-27-antirrhinum
+    echo '567e0df59bcb484a1321312edd1cda4813c2bce31733970418df499d722c84ff  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/antirrhinum"
+  )
+  export LEAN_PATH="$scratch/antirrhinum:$LEAN_PATH"
+  (
+    cd ../2026-12-27-aphelandra
+    echo '6cfebc4aa9fc3f2900900be5e886a08966ca8e05aba6cc240533e8f029c92c0a  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/aphelandra"
+  )
+  export LEAN_PATH="$scratch/aphelandra:$LEAN_PATH"
+  (
+    cd ../2026-12-27-arctotis
+    echo 'e5ebf951e83109af35e998db98668a14e59ee4232ea44225775a45575bc94d59  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/arctotis"
+  )
+  export LEAN_PATH="$scratch/arctotis:$LEAN_PATH"
+  (
+    cd ../2026-12-27-armeria
+    echo '181281012ab6dfcee79b4f054cbb9d079579eb1d6d27916b1548dce2494ea0b9  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/armeria"
+  )
+  export LEAN_PATH="$scratch/armeria:$LEAN_PATH"
+  (
+    cd ../2026-12-27-arnica
+    echo 'f529984f0750f1d278a2fdf7782475aa480411b4db85d46e1df7d19cbd418136  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/arnica"
+  )
+  export LEAN_PATH="$scratch/arnica:$LEAN_PATH"
+  (
+    cd ../2026-12-27-asclepias
+    echo '31450c4b45c9a96058ef3f2b9fce9dab6aec46abbc92d3af8cbe87493dfb7438  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/asclepias"
+  )
+  export LEAN_PATH="$scratch/asclepias:$LEAN_PATH"
+  (
+    cd ../2026-12-27-astrantia
+    echo '05a85c34d3e121e871a46ead75aba185e83460c638ef17d934618ba62b7757c4  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/astrantia"
+  )
+  export LEAN_PATH="$scratch/astrantia:$LEAN_PATH"
+  (
+    cd ../2026-12-27-aubrieta
+    echo '5341325d39c3aefb53c240b54e9c5b8ceabb5776d7d20d5373dd1c2c581c97ed  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/aubrieta"
+  )
+  export LEAN_PATH="$scratch/aubrieta:$LEAN_PATH"
+  (
+    cd ../2026-12-27-aurinia
+    echo '388efb0d43973ace51cf58d1beb405b2a0a05a34f5f5e29256c05291b2f703ce  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/aurinia"
+  )
+  export LEAN_PATH="$scratch/aurinia:$LEAN_PATH"
+  (
+    cd ../2026-12-27-avena
+    echo 'c5c967db1ded34f56a5324db3b90b1a07fd7a298046cc68a5eb80679282c53d8  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/avena"
+  )
+  export LEAN_PATH="$scratch/avena:$LEAN_PATH"
+  (
+    cd ../2026-12-27-baptisia
+    echo 'd19bcde27c3ebebe97a7ca424278a8edeb358ddb5b821c11aacae03419fadbc0  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/baptisia"
+  )
+  export LEAN_PATH="$scratch/baptisia:$LEAN_PATH"
+  (
+    cd ../2026-12-27-bartonia
+    echo '046929a42a9565e8e46614a8f518136269b8f2cf7b18ef1bfa8d2fd612668d84  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/bartonia"
+  )
+  export LEAN_PATH="$scratch/bartonia:$LEAN_PATH"
+  (
+    cd ../2026-12-27-bouvardia
+    echo 'ae3cc1f986941db826cbf3d3b81f4c4c3c435be20e912d8ce7e2092118db4fa5  SHA256SUMS' | sha256sum --quiet -c -
+    sha256sum --quiet -c SHA256SUMS
+    bash replay.sh "$scratch/bouvardia"
+  )
+  export LEAN_PATH="$scratch/bouvardia:$LEAN_PATH"
+fi
+bash "$here/replay.sh" "$scratch/proofs"
+export LEAN_PATH="$scratch/proofs:$LEAN_PATH"
+mapfile -t modules <modules.txt
+lean -j1 -M6600 --run KernelReplay.lean "${modules[@]}" | tee "$scratch/kernel.log"
+cmp kernel.log "$scratch/kernel.log"

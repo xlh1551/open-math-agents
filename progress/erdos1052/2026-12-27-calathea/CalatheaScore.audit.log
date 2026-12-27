@@ -1,0 +1,6 @@
+'FiveSeedForest.clt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clt_score_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clt_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clt_score_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clt_score_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.clt_score_step' depends on axioms: [propext, Classical.choice, Quot.sound]
