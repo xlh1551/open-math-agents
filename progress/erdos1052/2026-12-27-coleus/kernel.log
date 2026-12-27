@@ -1,0 +1,7 @@
+Kernel checked ColeusRoot (10 constants)
+Kernel checked ColeusOutside (13 constants)
+Kernel checked ColeusReserve (7 constants)
+Kernel checked ColeusTail (9 constants)
+Kernel checked ColeusComplete (2 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 41 constants including 38 theorem declarations

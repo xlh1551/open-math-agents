@@ -1,0 +1,2 @@
+'FiveSeedForest.col_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

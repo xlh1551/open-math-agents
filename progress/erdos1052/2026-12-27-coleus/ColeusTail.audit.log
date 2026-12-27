@@ -1,0 +1,4 @@
+'FiveSeedForest.col_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

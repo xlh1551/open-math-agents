@@ -1,0 +1,8 @@
+Outside primes at most 45, ordinary outside primes at most 40
+Height bound for all small factors 2^1005, below 2^1025
+support 41 cost 6 vectors 210 bit lengths 21 38
+support 41 cost 7 vectors 330 bit lengths 25 45
+support 53 cost 6 vectors 210 bit lengths 21 38
+support 53 cost 7 vectors 330 bit lengths 25 45
+exponent at 11 equals two False reserve 9 tail times pair 16777171/16777216
+exponent at 11 equals two True reserve 15 tail times pair 1023407431/1073741824

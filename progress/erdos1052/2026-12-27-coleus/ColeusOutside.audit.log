@@ -1,0 +1,6 @@
+'FiveSeedForest.col_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_omit31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.col_omit11' depends on axioms: [propext, Classical.choice, Quot.sound]
