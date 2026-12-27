@@ -1,0 +1,2 @@
+'FiveSeedForest.ajg_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ajg_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

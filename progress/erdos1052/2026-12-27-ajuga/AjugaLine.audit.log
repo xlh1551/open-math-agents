@@ -1,0 +1,6 @@
+'FiveSeedForest.ajg_shift' depends on axioms: [propext]
+'FiveSeedForest.ajg_coprime' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ajg_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ajg_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ajg_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ajg_separate' depends on axioms: [propext, Classical.choice, Quot.sound]

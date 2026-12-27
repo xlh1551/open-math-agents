@@ -1,0 +1,3 @@
+'FiveSeedForest.ajg_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ajg_number' depends on axioms: [propext]
+'FiveSeedForest.ajg_window' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Kernel checked AjugaScale (15 constants)
+Kernel checked AjugaGrowth (16 constants)
+Kernel checked AjugaGrid (18 constants)
+Kernel checked AjugaLine (11 constants)
+Kernel checked AjugaWindow (13 constants)
+Kernel checked AjugaComplete (7 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 80 constants including 72 theorem declarations
