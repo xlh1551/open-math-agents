@@ -1,0 +1,4 @@
+'FiveSeedForest.arc_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

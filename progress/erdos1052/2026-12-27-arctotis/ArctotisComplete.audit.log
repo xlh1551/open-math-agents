@@ -1,0 +1,2 @@
+'FiveSeedForest.arc_paid_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

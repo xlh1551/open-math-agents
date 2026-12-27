@@ -1,0 +1,3 @@
+'FiveSeedForest.arc_rank_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_single' depends on axioms: [propext, Classical.choice, Quot.sound]

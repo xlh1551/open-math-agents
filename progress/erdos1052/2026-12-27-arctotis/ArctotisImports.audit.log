@@ -1,0 +1,5 @@
+'FiveSeedForest.ordinary_children_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.singleton_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cost_by_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.basin_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.canopy_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

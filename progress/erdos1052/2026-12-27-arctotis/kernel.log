@@ -1,0 +1,8 @@
+Kernel checked ArctotisImports (13 constants)
+Kernel checked ArctotisTerminal (10 constants)
+Kernel checked ArctotisBudget (8 constants)
+Kernel checked ArctotisRoots (4 constants)
+Kernel checked ArctotisSingle (11 constants)
+Kernel checked ArctotisComplete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 52 constants including 45 theorem declarations

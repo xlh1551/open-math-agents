@@ -1,0 +1,4 @@
+'FiveSeedForest.arc_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.arc_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
