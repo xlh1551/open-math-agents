@@ -1,0 +1,4 @@
+'FiveSeedForest.gzn_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gzn_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gzn_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gzn_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

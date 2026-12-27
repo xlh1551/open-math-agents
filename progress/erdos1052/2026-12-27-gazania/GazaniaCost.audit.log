@@ -1,0 +1,5 @@
+'FiveSeedForest.gzn_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gzn_cost53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gzn_cost79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gzn_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.gzn_spend' depends on axioms: [propext, Classical.choice, Quot.sound]

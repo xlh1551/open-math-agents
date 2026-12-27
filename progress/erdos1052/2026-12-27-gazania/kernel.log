@@ -1,0 +1,5 @@
+Kernel checked GazaniaBounds (14 constants)
+Kernel checked GazaniaCost (14 constants)
+Kernel checked GazaniaComplete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 34 constants including 25 theorem declarations
