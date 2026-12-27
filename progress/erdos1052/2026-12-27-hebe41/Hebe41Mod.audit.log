@@ -1,0 +1,6 @@
+'FiveSeedForest.hbe_mod' depends on axioms: [propext]
+'FiveSeedForest.hbe_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_hit' depends on axioms: [propext, Classical.choice, Quot.sound]

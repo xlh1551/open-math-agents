@@ -1,0 +1,3 @@
+'FiveSeedForest.hbe_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_two' depends on axioms: [propext, Classical.choice, Quot.sound]

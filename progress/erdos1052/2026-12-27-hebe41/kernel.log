@@ -1,0 +1,7 @@
+Kernel checked Hebe41Range (9 constants)
+Kernel checked Hebe41Mod (27 constants)
+Kernel checked Hebe41Root (15 constants)
+Kernel checked Hebe41Child (8 constants)
+Kernel checked Hebe41Complete (3 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 62 constants including 53 theorem declarations

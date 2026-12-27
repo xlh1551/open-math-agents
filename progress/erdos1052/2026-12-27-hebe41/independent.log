@@ -1,0 +1,3 @@
+Verified the bounds 82 and 89 and the size inequality for a second large prime.
+396 base-height pairs, 1980 square exclusions and 2747 small candidates.
+Hits (s, j, q): [(41, 11, 12289), (41, 11, 147457), (41, 11, 307201)]

@@ -1,0 +1,6 @@
+'FiveSeedForest.hbe_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hbe_range' depends on axioms: [propext, Classical.choice, Quot.sound]
