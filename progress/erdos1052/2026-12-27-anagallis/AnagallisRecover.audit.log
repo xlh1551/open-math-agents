@@ -1,0 +1,4 @@
+'FiveSeedForest.ang_six' depends on axioms: [propext]
+'FiveSeedForest.ang_modulus' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ang_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_recover' depends on axioms: [propext, Classical.choice, Quot.sound]

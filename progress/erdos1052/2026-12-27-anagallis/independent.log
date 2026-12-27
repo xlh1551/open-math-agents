@@ -1,0 +1,6 @@
+N, roots, code multipliers: 1 1 [(1, 1)]
+N, roots, code multipliers: 100 27 [(1, 27)]
+N, roots, code multipliers: 1000 257 [(1, 257)]
+N, roots, code multipliers: 4000 1031 [(1, 1031)]
+N, roots, code multipliers: 10000 2611 [(1, 2611)]
+Admissible moduli and dyadic checks: 3043 14

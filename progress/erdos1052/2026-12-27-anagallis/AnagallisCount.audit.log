@@ -1,0 +1,2 @@
+'FiveSeedForest.ang_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_count' depends on axioms: [propext, Classical.choice, Quot.sound]

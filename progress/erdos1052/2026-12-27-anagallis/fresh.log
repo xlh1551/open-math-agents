@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+09:19:33 AnagallisBase
+09:19:36 AnagallisCRT
+09:19:40 AnagallisSize
+09:19:43 AnagallisPrime
+09:19:46 AnagallisShort
+09:19:50 AnagallisModulus
+09:19:53 AnagallisRecover
+09:19:56 AnagallisCount
+09:19:59 AnagallisWeighted
+09:20:02 AnagallisComplete
+10 modules and 25 theorem reports checked
+All reports checked

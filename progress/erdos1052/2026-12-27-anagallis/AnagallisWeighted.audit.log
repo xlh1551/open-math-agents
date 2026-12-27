@@ -1,0 +1,2 @@
+'FiveSeedForest.ang_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]

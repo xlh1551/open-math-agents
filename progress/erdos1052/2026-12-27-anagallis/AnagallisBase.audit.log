@@ -1,0 +1,2 @@
+'FiveSeedForest.ang_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_good' depends on axioms: [propext, Classical.choice, Quot.sound]

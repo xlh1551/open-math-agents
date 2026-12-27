@@ -1,0 +1,12 @@
+Kernel checked AnagallisBase (18 constants)
+Kernel checked AnagallisCRT (7 constants)
+Kernel checked AnagallisSize (5 constants)
+Kernel checked AnagallisPrime (2 constants)
+Kernel checked AnagallisShort (16 constants)
+Kernel checked AnagallisModulus (3 constants)
+Kernel checked AnagallisRecover (4 constants)
+Kernel checked AnagallisCount (3 constants)
+Kernel checked AnagallisWeighted (8 constants)
+Kernel checked AnagallisComplete (1 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 67 constants including 55 theorem declarations

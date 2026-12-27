@@ -1,0 +1,4 @@
+'FiveSeedForest.ang_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_norm_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_norm_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_encode' depends on axioms: [propext, Classical.choice, Quot.sound]

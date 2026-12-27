@@ -1,0 +1,2 @@
+'FiveSeedForest.ang_box_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_pairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.ang_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.ang_per' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ang_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
