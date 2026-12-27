@@ -1,0 +1,16 @@
+11 exponent 512 bits 1772
+17 exponent 256 bits 1047
+19 exponent 256 bits 1088
+41 exponent 256 bits 1372
+53 exponent 256 bits 1467
+79 exponent 256 bits 1614
+11 exceptional exponents below cutoff [2, 6, 10, 14] first over 18
+17 exceptional exponents below cutoff [4, 12] first over 20
+41 exceptions 0 0 large powers guaranteed 10
+41 exceptions 0 1 large powers guaranteed 8
+41 exceptions 1 0 large powers guaranteed 8
+41 exceptions 1 1 large powers guaranteed 6
+53 exceptions 0 0 large powers guaranteed 10
+53 exceptions 0 1 large powers guaranteed 8
+53 exceptions 1 0 large powers guaranteed 8
+53 exceptions 1 1 large powers guaranteed 6

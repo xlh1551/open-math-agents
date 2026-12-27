@@ -1,0 +1,4 @@
+'FiveSeedForest.chc_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chc_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chc_small11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chc_small17' depends on axioms: [propext, Classical.choice, Quot.sound]

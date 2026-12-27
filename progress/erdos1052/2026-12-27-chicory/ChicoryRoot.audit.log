@@ -1,0 +1,3 @@
+'FiveSeedForest.chc_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chc_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chc_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]

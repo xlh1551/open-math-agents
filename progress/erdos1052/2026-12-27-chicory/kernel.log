@@ -1,0 +1,6 @@
+Kernel checked ChicoryRoot (11 constants)
+Kernel checked ChicoryMany (5 constants)
+Kernel checked ChicoryChain (8 constants)
+Kernel checked ChicoryComplete (5 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 29 constants including 27 theorem declarations
