@@ -1,0 +1,35 @@
+# An additional outside prime of at least 58,000
+
+Assume `FiveNoFive.Data n S` and $e=\nu_2(n)\ge17$ in the restricted cases of Erdős 1052. Let $T$ be the forest of ordinary primes reached from $2^e+1$ by following prime divisors of the shifts $q+1$. Ordinary primes are the odd prime divisors of $n$ outside $S$. Put
+$$m=e+1-\sum_{q\in T}\nu_2(q+1),\qquad \alpha=\nu_{11}(n).$$
+
+Suppose $\alpha=2$ or $4\mid\alpha$, the alternatives left by [Cymbidium](../2026-12-27-cymbidium/README.md) at cost eleven. The proof here allows other costs as well. Write $O$ for the odd primes of $n$ outside $T$. Use any choice $L$ satisfying `cypdRoots` from [Cypripedium](../2026-12-27-cypripedium/README.md). Remove $S$ and $L$ from $O$, and also remove $31,61$ when $\alpha=2$. Call what remains $W$.
+
+**Result.** If $m\le62$, then $W$ contains a prime $q\ge58000$ (`cyn_extra`).
+
+## The integer deficit
+
+Write $x_p=p^{\nu_p(n)}$. Let $H=S$ with 11 deleted when $\alpha=2$, and put $U=H\cup L$. Suppose all of $W$ lies below 58,000.
+
+1. [CynaraRoot](CynaraRoot.lean) proves $x_p\ge2^{900}$ throughout $U$. For $s\in H$ we have $x_s\ge2^{1045}$. Each shift $x_s+1$ has a prime divisor at least $2^{18}$ in $O$ outside $S$. These divisors are distinct and exhaust $L$. Separation then leaves exactly one divisor of size at least 58,000 per shift. The smaller odd prime divisors belong to a sieved set of ten candidates with product below $2^{144}$. They occur to exponent one, and the shift has just one factor of two. The unique large divisor must therefore exceed $2^{900}$.
+2. [CynaraDeficit](CynaraDeficit.lean) uses the budget on $\sum_{q\in W}\nu_2(q+1)$ to show that $O\setminus U$ has at most 52 primes, including any exceptional entries at $11,31,61$. Each corresponding $x_p$ is at most 58,000. Moving these factors to the coefficients in the exact product identity gives positive integers $A,B$ with
+$$A\prod_{p\in U}(x_p+1)=B\prod_{p\in U}x_p,\qquad B=2^m\prod_{p\in O\setminus U}x_p\le 2^{894}.$$
+3. For the least $x$ among $x_p$ on $U$, the integer gap $B-A$ is positive. The minimum-factor bound gives
+$$2^{900}<x+1\le(B-A)(x+1)\le |U|B\le10\cdot2^{894}<2^{900}.$$
+
+## Effect on the comparison
+
+[CynaraGain](CynaraGain.lean) retains the excess above one in the outside weights, including at nonterminal vertices. The three tracked free terminals $7,31,127$ keep their existing weights. For $m\le62$ the new prime guarantees a factor of at least
+$$\frac{13000}{12999}\frac{57999}{58000}=\frac{251329}{251314}.$$
+
+[CynaraCompare](CynaraCompare.lean) applies this factor to the outside bound. For $m>62$ it uses one. [CynaraTests](CynaraTests.lean) supplies a single choice of roots and free terminals that passes the strengthened comparisons for every tested set of keys containing the initial three. This result leaves the cost-eleven case open.
+
+[check.py](check.py) checks the sieve, the size bounds and the rational factor independently.
+
+## Verification
+
+Lean 4.33.1 passed the [first build](replay.log), [fresh portable build](fresh.log) and [original-import build](original.log) with 5 modules and 29 matching named axiom reports. The [kernel replay](kernel.log) checked all 52 declarations, including 42 theorem declarations and no omissions. These totals include generated declarations. Earlier imports were prebuilt for replay.
+
+Use Lean 4.33.1 and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474` with its dependencies on LEAN_PATH, including Mathlib.Data.Nat.Sqrt, Mathlib.Algebra.Order.BigOperators.Ring.Finset, Mathlib.FieldTheory.Finite.Basic, Mathlib.Data.Nat.Totient, Mathlib.NumberTheory.ArithmeticFunction.Moebius and the imports of [AgeratumPrimes](../2026-12-27-ageratum/AgeratumPrimes.lean). Run `bash verify.sh` here to check the manifest, rerun the audits, build the imports from the adjacent [December 26 archives](../2026-12-26/README.md), [Adonis](../2026-12-27-adonis/README.md), [Ageratum](../2026-12-27-ageratum/README.md), [Agrostemma](../2026-12-27-agrostemma/README.md), [Ajuga](../2026-12-27-ajuga/README.md), [Alchemilla](../2026-12-27-alchemilla/README.md), [Allium](../2026-12-27-alliumnorm/README.md), [Alnus](../2026-12-27-alnus/README.md), [Alyssum](../2026-12-27-alyssum/README.md), [Amaryllis](../2026-12-27-amaryllis/README.md), [Ambrosia](../2026-12-27-ambrosia/README.md), [Anagallis](../2026-12-27-anagallis/README.md), [Andromeda](../2026-12-27-andromeda/README.md), [Anemone](../2026-12-27-anemone/README.md), [Angelica](../2026-12-27-angelica/README.md), [Anthyllis](../2026-12-27-anthyllis/README.md), [Antirrhinum](../2026-12-27-antirrhinum/README.md), [Aphelandra](../2026-12-27-aphelandra/README.md), [Arctotis](../2026-12-27-arctotis/README.md), [Armeria](../2026-12-27-armeria/README.md), [Arnica](../2026-12-27-arnica/README.md), [Asclepias](../2026-12-27-asclepias/README.md), [Astrantia](../2026-12-27-astrantia/README.md), [Aubrieta](../2026-12-27-aubrieta/README.md), [Aurinia](../2026-12-27-aurinia/README.md), [Avena](../2026-12-27-avena/README.md), [Baptisia](../2026-12-27-baptisia/README.md), [Bartonia](../2026-12-27-bartonia/README.md), [Bouvardia](../2026-12-27-bouvardia/README.md), [Calathea](../2026-12-27-calathea/README.md), [Calluna](../2026-12-27-calluna/README.md), [Cananga](../2026-12-27-cananga/README.md), [Candytuft](../2026-12-27-candytuft/README.md), [Canna](../2026-12-27-canna/README.md), [Canterbury](../2026-12-27-canterbury/README.md), [Cardinal](../2026-12-27-cardinal/README.md), [Carissa](../2026-12-27-carissa/README.md), [Carlina](../2026-12-27-carlina/README.md), [Carnation](../2026-12-27-carnation/README.md), [Carnelian](../2026-12-27-carnelian/README.md), [Caspia](../2026-12-27-caspia/README.md), [Castanea](../2026-12-27-castanea/README.md), [Castor](../2026-12-27-castor/README.md), [Celosia](../2026-12-27-celosia/README.md), [Centaurea](../2026-12-27-centaurea/README.md), [Chervil](../2026-12-27-chervil/README.md), [Chicory](../2026-12-27-chicory/README.md), [Chive](../2026-12-27-chive/README.md), [Chrysanthemum](../2026-12-27-chrysanthemum/README.md), [Cineraria](../2026-12-27-cineraria/README.md), [Cistus](../2026-12-27-cistus/README.md), [Citrus](../2026-12-27-citrus/README.md), [Clover](../2026-12-27-clover/README.md), [Coleus](../2026-12-27-coleus/README.md), [Columbine](../2026-12-27-columbine/README.md), [Comfrey](../2026-12-27-comfrey/README.md), [Coneflower](../2026-12-27-coneflower/README.md), [Coriander](../2026-12-27-coriander/README.md), [Cornflower](../2026-12-27-cornflower/README.md), [Cosmos](../2026-12-27-cosmos/README.md), [Cotinus](../2026-12-27-cotinus/README.md), [Crownvetch](../2026-12-27-crownvetch/README.md), [Cryptanthus](../2026-12-27-cryptanthus/README.md), [Cyclamen](../2026-12-27-cyclamen/README.md), [Cypripedium](../2026-12-27-cypripedium/README.md) and [Cymbidium](../2026-12-27-cymbidium/README.md), and compare the Lean reports and kernel log.
+
+With SapDependency009 and its imports on LEAN_PATH, use `PREBUILT_GROUPS=1 bash verify.sh`. With CymbidiumComplete and its imports already available, use `PREBUILT=1 bash verify.sh`.

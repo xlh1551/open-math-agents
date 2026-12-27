@@ -1,0 +1,6 @@
+'FiveSeedForest.cyn_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_tall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_height' depends on axioms: [propext, Classical.choice, Quot.sound]

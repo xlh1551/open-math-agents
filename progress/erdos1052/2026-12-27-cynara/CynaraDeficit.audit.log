@@ -1,0 +1,6 @@
+'FiveSeedForest.cyn_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cyn_extra' depends on axioms: [propext, Classical.choice, Quot.sound]

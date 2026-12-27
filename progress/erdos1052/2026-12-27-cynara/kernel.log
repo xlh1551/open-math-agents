@@ -1,0 +1,7 @@
+Kernel checked CynaraRoot (11 constants)
+Kernel checked CynaraDeficit (12 constants)
+Kernel checked CynaraGain (13 constants)
+Kernel checked CynaraCompare (11 constants)
+Kernel checked CynaraTests (5 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 52 constants including 42 theorem declarations
