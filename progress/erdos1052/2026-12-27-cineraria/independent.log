@@ -1,0 +1,8 @@
+support 41 quintuples 126 preliminary candidates 78 largest m 32
+support 53 quintuples 126 preliminary candidates 73 largest m 32
+exceptions 0 0 high bases 5 minimum paid 10 adjusted reserve 10
+exceptions 0 1 high bases 4 minimum paid 8 adjusted reserve 10
+exceptions 1 0 high bases 4 minimum paid 15 adjusted reserve 15
+exceptions 1 1 high bases 3 minimum paid 13 adjusted reserve 15
+exception at 11 0 uniform upper bound 972850150410799089188796851/1459094548995355896689297408
+exception at 11 1 uniform upper bound 8105977212820481415177791/12058632636325255344539648

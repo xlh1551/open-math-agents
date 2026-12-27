@@ -1,0 +1,6 @@
+'FiveSeedForest.cin_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

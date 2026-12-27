@@ -1,0 +1,7 @@
+CinerariaRoot
+CinerariaOutside
+CinerariaReserve
+CinerariaIdentity
+CinerariaCap
+CinerariaTail
+CinerariaComplete

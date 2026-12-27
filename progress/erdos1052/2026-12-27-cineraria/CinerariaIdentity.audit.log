@@ -1,0 +1,4 @@
+'FiveSeedForest.cin_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

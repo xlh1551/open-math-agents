@@ -1,0 +1,5 @@
+'FiveSeedForest.cin_upper_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

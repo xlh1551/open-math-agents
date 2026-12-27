@@ -1,0 +1,5 @@
+'FiveSeedForest.cin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cin_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

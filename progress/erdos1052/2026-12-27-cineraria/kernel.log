@@ -1,0 +1,9 @@
+Kernel checked CinerariaRoot (4 constants)
+Kernel checked CinerariaOutside (10 constants)
+Kernel checked CinerariaReserve (11 constants)
+Kernel checked CinerariaIdentity (13 constants)
+Kernel checked CinerariaCap (14 constants)
+Kernel checked CinerariaTail (11 constants)
+Kernel checked CinerariaComplete (7 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 70 constants including 62 theorem declarations
