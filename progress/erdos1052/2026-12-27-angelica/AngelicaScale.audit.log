@@ -1,0 +1,2 @@
+'FiveSeedForest.agl_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agl_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

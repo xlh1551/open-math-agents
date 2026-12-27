@@ -1,0 +1,4 @@
+'FiveSeedForest.agl_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agl_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agl_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.agl_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
