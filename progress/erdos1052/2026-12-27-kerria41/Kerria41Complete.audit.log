@@ -1,0 +1,4 @@
+'FiveSeedForest.kyr_cover' does not depend on any axioms
+'FiveSeedForest.kyr_tests' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.kyr_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kyr_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
