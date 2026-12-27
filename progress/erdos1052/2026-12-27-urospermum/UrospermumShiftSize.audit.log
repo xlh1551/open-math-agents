@@ -1,0 +1,3 @@
+'FiveSeedForest.uro_shift_size' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.uro_shift_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_shift_data' depends on axioms: [propext, Classical.choice, Quot.sound]

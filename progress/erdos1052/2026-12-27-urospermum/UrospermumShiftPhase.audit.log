@@ -1,0 +1,3 @@
+'FiveSeedForest.uro_shift_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_shift_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_shift_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

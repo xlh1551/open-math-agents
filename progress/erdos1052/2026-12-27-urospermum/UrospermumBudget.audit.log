@@ -1,0 +1,4 @@
+'FiveSeedForest.uro_budget_growth' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.uro_budget_of_bounds' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.uro_standard' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.uro_wide' depends on axioms: [propext, Quot.sound]

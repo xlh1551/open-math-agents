@@ -1,0 +1,42 @@
+import UrospermumJoint
+import UrospermumWitness
+
+open Finset
+open scoped Nat BigOperators Classical
+namespace FiveSeedForest
+
+set_option maxHeartbeats 3000000
+set_option maxRecDepth 16000
+set_option exponentiation.threshold 600000
+
+variable {A B C D E F G H J K L M P W Z N R T U V X Y a b c d e f g h i j k l m n p q r s t u v w x y z : ℕ}
+
+open FiveNoFive FiveSuccessorCatalog
+
+attribute [local irreducible] mhnPrior_quillAll tclZeros tclAll uroAll
+
+theorem uro_height {S W : Finset ℕ} (D : Data n S) (free : CamelliaFree n S d)
+    (h : TClBudget R T U G X Y f) (hb : UroBudget R B f) (width : U≤2*R) (pos : 1≤R) (size : 4*U≤T) (wide : 2*R≤V)
+    (budget : 3*K+4≤2*A) (ub : U≤2*K) (gmax : G≤A+K) (cap : 2*A≤T)
+    (base : 8≤A)
+    (sq : ∀ p : ℕ, p.Prime → padicValNat 2 n=p^2 →
+      elmDistance (padicValNat 2 n) (2*bayWidth d)≤U → p%2^R∉W →
+      4*bayHeight d+Nat.log 2 (padicValNat 2 n)≤padicValNat 2 n+15)
+    (win : UroRange T U V k G K B (padicValNat 2 n) (bayWidth d))
+    (clear : padicValNat 2 n%2^R∉uroJoint R T U V k W A K X Y B) :
+    4*bayHeight d+Nat.log 2 (padicValNat 2 n)≤padicValNat 2 n+15 := by
+  rcases win with old|fam
+  · have avoid : padicValNat 2 n%2^R∉tclJoint R T U V k W A K X Y :=
+      fun hit => clear (mem_union_left _ (mem_union_left _ hit))
+    exact tcl_height D free h width pos size wide budget ub gmax cap base sq old avoid
+  by_contra! bad
+  have fail : PoppyBad (padicValNat 2 n) d := ⟨n,S,D,free,rfl,bad⟩
+  by_cases large : 64*R≤padicValNat 2 n
+  · have hit := uro_mem fail fam pos (by have := hb.2.1;omega) large
+    exact clear (mem_union_left _ (mem_union_right _ hit))
+  exact clear (mem_union_right _ (mem_range.mpr
+    ((Nat.mod_le _ _).trans_lt (lt_of_not_ge large))))
+
+#print axioms uro_height
+
+end FiveSeedForest

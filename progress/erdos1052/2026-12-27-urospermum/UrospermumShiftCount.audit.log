@@ -1,0 +1,2 @@
+'FiveSeedForest.uro_shift_layer_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_shift_card' depends on axioms: [propext, Classical.choice, Quot.sound]

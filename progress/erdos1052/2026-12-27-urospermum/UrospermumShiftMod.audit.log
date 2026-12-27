@@ -1,0 +1,3 @@
+'FiveSeedForest.uro_shift_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_shift_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_shift_match' depends on axioms: [propext, Classical.choice, Quot.sound]

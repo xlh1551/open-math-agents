@@ -1,0 +1,3 @@
+'FiveSeedForest.uro_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_log_data' depends on axioms: [propext, Classical.choice, Quot.sound]

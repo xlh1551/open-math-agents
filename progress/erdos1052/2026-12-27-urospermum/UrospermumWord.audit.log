@@ -1,0 +1,5 @@
+'FiveSeedForest.uro_clip' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.uro_decode' depends on axioms: [propext]
+'FiveSeedForest.uro_rebuild' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.uro_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.uro_result' depends on axioms: [propext, Classical.choice, Quot.sound]
