@@ -1,0 +1,12 @@
+odd-quotient/sign cases, large prime factors, max per case, size-filtered 43690 56243 3 10748
+collapsed synthetic congruences 7200
+small affine fibers, largest size 1793 128
+R, U, K, headline exponent 128 358 64 122
+R, U, K, headline exponent 128 450 89 148
+R, U, K, headline exponent 256 716 128 222
+R, U, K, headline exponent 256 901 179 273
+R, U, K, headline exponent 512 1433 256 421
+R, U, K, headline exponent 512 1802 358 523
+R, U, K, headline exponent 1024 2867 512 819
+R, U, K, headline exponent 1024 3604 716 1024
+absolute and relative bounds checked through U=5300 and R=1500

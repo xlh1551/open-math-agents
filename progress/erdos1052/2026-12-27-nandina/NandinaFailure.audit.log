@@ -1,0 +1,3 @@
+'FiveSeedForest.ndn_signed_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_small_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_large_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FiveSeedForest.ndn_quot_bound' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ndn_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_collapse' depends on axioms: [propext, Quot.sound]

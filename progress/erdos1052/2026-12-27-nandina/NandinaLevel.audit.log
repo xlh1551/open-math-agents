@@ -1,0 +1,3 @@
+'FiveSeedForest.ndn_row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_level_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_large_card' depends on axioms: [propext, Classical.choice, Quot.sound]

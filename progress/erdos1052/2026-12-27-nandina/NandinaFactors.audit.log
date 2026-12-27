@@ -1,0 +1,3 @@
+'FiveSeedForest.ndn_mem_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_factors_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_quot_card' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FiveSeedForest.ndn_prefix_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_prefix_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ndn_absolute_card' depends on axioms: [propext, Classical.choice, Quot.sound]

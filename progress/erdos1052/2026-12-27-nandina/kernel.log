@@ -1,0 +1,9 @@
+Kernel checked NandinaFactors (7 constants)
+Kernel checked NandinaLevel (6 constants)
+Kernel checked NandinaWitness (18 constants)
+Kernel checked NandinaFailure (14 constants)
+Kernel checked NandinaSum (22 constants)
+Kernel checked NandinaBound (9 constants)
+Kernel checked NandinaDensity (23 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 99 constants including 86 theorem declarations
