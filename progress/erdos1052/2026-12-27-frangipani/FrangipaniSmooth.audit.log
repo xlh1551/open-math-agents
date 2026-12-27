@@ -1,0 +1,4 @@
+'FiveSeedForest.fgp_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_sieve' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.fgp_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

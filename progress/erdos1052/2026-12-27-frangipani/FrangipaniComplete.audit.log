@@ -1,0 +1,4 @@
+'FiveSeedForest.fgp_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

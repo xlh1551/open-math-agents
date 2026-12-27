@@ -1,0 +1,5 @@
+FrangipaniSmooth
+FrangipaniPaid
+FrangipaniFree
+FrangipaniTail
+FrangipaniComplete

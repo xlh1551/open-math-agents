@@ -1,0 +1,5 @@
+'FiveSeedForest.fgp_free_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.fgp_series' depends on axioms: [propext, Classical.choice, Quot.sound]

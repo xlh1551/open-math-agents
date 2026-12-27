@@ -1,0 +1,7 @@
+Kernel checked FrangipaniSmooth (13 constants)
+Kernel checked FrangipaniPaid (17 constants)
+Kernel checked FrangipaniFree (10 constants)
+Kernel checked FrangipaniTail (6 constants)
+Kernel checked FrangipaniComplete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 50 constants including 41 theorem declarations
