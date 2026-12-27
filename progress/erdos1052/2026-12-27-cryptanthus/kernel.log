@@ -1,0 +1,7 @@
+Kernel checked CryptanthusRoot (23 constants)
+Kernel checked CryptanthusFree (32 constants)
+Kernel checked CryptanthusKeys (18 constants)
+Kernel checked CryptanthusTiers (18 constants)
+Kernel checked CryptanthusTests (5 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 96 constants including 81 theorem declarations

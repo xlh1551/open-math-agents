@@ -1,0 +1,7 @@
+support 41 products 1001 with binary ratio below one 576
+support 53 products 1001 with binary ratio below one 583
+low selected 4 reserve 15 tail times pair 1097939/1152000
+middle selected 4 reserve 15 tail times pair 1097939/1152000
+high selected 5 reserve 10 tail times pair 17999/18000
+b True outside subsets 4
+b False outside subsets 8
