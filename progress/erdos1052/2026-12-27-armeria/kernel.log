@@ -1,0 +1,8 @@
+Kernel checked ArmeriaPeak (4 constants)
+Kernel checked ArmeriaRank (5 constants)
+Kernel checked ArmeriaStep (9 constants)
+Kernel checked ArmeriaDescent (3 constants)
+Kernel checked ArmeriaResult (8 constants)
+Kernel checked ArmeriaComplete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 33 constants including 33 theorem declarations

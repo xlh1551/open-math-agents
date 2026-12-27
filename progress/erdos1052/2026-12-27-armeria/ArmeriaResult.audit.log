@@ -1,0 +1,2 @@
+'FiveSeedForest.arm_finish' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.arm_result' depends on axioms: [propext, Classical.choice, Quot.sound]
