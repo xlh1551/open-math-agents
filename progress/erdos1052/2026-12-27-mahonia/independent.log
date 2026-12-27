@@ -1,0 +1,14 @@
+weights 17017 units 11520 total 776057
+small direct affine fibers 5313 largest 8
+synthetic quadratic congruence tests 18840
+R W 64 64 upper exponents from direct count and theorem 61 63
+R W 64 89 upper exponents from direct count and theorem 74 76
+R W 128 128 upper exponents from direct count and theorem 111 113
+R W 128 179 upper exponents from direct count and theorem 137 139
+R W 256 256 upper exponents from direct count and theorem 211 213
+R W 256 358 upper exponents from direct count and theorem 262 264
+R W 512 512 upper exponents from direct count and theorem 410 412
+R W 512 716 upper exponents from direct count and theorem 512 514
+R W 1024 1024 upper exponents from direct count and theorem 808 810
+R W 1024 1433 upper exponents from direct count and theorem 1013 1015
+width and exponent inequalities pass through R=1500

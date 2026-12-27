@@ -1,0 +1,3 @@
+'FiveSeedForest.mhn_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mhn_row_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mhn_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

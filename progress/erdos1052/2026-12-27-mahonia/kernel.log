@@ -1,0 +1,9 @@
+Kernel checked MahoniaSign (15 constants)
+Kernel checked MahoniaPrior (130 constants)
+Kernel checked MahoniaLevel (21 constants)
+Kernel checked MahoniaFailure (14 constants)
+Kernel checked MahoniaCount (7 constants)
+Kernel checked MahoniaBound (11 constants)
+Kernel checked MahoniaDensity (22 constants)
+Omitted 4 compiler-generated partial recursion helpers
+Kernel checked 220 constants including 176 theorem declarations

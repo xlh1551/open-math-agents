@@ -1,0 +1,4 @@
+'FiveSeedForest.mhn_scale' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.mhn_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mhn_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mhn_count' depends on axioms: [propext, Classical.choice, Quot.sound]

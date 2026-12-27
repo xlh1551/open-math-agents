@@ -1,0 +1,3 @@
+'FiveSeedForest.mhn_sign' depends on axioms: [propext]
+'FiveSeedForest.mhn_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mhn_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
