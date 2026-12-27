@@ -1,0 +1,9 @@
+Kernel checked CarlinaPrice (9 constants)
+Kernel checked CarlinaMany (1 constants)
+Kernel checked CarlinaGap (11 constants)
+Kernel checked CarlinaPrefix (5 constants)
+Kernel checked CarlinaSupport (7 constants)
+Kernel checked CarlinaTable (6 constants)
+Kernel checked CarlinaComplete (5 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 44 constants including 42 theorem declarations

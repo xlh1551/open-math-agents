@@ -1,0 +1,3 @@
+'FiveSeedForest.crl_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crl_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.crl_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

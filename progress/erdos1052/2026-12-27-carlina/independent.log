@@ -1,0 +1,11 @@
+Exact checks of the next minimum 5040
+Support (11, 17, 19, 41, 79) prices 31
+both reuse False nodes, hits and largest upper bound (5298, 0, 3793958000339)
+both reuse True nodes, hits and largest upper bound (7000, 0, 3793958000339)
+base2 reuse True nodes, hits and largest upper bound (7327, 0, 3793958000339)
+trial reuse True nodes, hits and largest upper bound (22844, 0, 1125899906842623)
+Support (11, 17, 19, 53, 79) prices 31
+both reuse False nodes, hits and largest upper bound (856, 0, 123683771)
+both reuse True nodes, hits and largest upper bound (1752, 0, 10204721218)
+base2 reuse True nodes, hits and largest upper bound (1752, 0, 10204721218)
+trial reuse True nodes, hits and largest upper bound (3562, 0, 10204721218)
