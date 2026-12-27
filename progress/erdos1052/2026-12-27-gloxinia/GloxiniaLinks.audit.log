@@ -1,0 +1,5 @@
+'FiveSeedForest.glx_links' depends on axioms: [propext]
+'FiveSeedForest.glx_pairs' does not depend on any axioms
+'FiveSeedForest.glx_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glx_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glx_cons' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.glx_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glx_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.glx_head' depends on axioms: [propext, Classical.choice, Quot.sound]
