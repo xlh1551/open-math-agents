@@ -1,0 +1,8 @@
+Kernel checked AndromedaCost (8 constants)
+Kernel checked AndromedaMoment (3 constants)
+Kernel checked AndromedaGroups (3 constants)
+Kernel checked AndromedaProduct (3 constants)
+Kernel checked AndromedaMean (4 constants)
+Kernel checked AndromedaComplete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 25 constants including 23 theorem declarations

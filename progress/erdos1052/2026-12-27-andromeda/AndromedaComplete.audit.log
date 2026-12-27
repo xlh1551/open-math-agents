@@ -1,0 +1,2 @@
+'FiveSeedForest.andm_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.andm_total' depends on axioms: [propext, Classical.choice, Quot.sound]

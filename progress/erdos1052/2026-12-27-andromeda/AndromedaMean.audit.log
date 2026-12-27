@@ -1,0 +1,3 @@
+'FiveSeedForest.andm_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.andm_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.andm_mean' depends on axioms: [propext, Classical.choice, Quot.sound]

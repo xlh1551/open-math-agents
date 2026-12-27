@@ -1,0 +1,10 @@
+r, prime count 1 0
+r, prime count 2 0
+r, prime count 3 0
+r, prime count 4 0
+r, prime count 5 118
+r, prime count 6 510
+Primes, subsets, cost ceiling, tail present 0 1 1 False
+Primes, subsets, cost ceiling, tail present 12 4096 1 True
+Primes, subsets, cost ceiling, tail present 12 4096 1 True
+Large prime tests and exact group constants passed 31
