@@ -1,0 +1,2 @@
+'FiveSeedForest.ecp_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecp_ten' depends on axioms: [propext, Classical.choice, Quot.sound]

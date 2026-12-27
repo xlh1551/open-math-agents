@@ -1,0 +1,5 @@
+'FiveSeedForest.ecp_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecp_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecp_coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecp_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecp_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

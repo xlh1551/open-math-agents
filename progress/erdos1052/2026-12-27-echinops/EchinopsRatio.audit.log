@@ -1,0 +1,4 @@
+'FiveSeedForest.ecp_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecp_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecp_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ecp_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
