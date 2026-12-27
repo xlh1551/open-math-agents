@@ -1,0 +1,7 @@
+Ivy (bits,allowed,forbidden) [(3, 4, 2), (7, 14, 56), (11, 50, 992)] large exclusions 330 small exclusions 120
+Periods 72 phases 922 synthetic quotients 18440 aligned 10380 ratio checks 10538 short lower rows 4790 clipped 2841 directions 12
+Lower 256-bit cutoffs 11957 pointwise thresholds 3
+Quarter-period primes 41 alignments 8856 integer cutoffs 8347
+Prime pair 5 over 1 offset 3 bits 627 629 s 1255 lower u 209
+Prime pair 9 over 1 offset 5 bits 629 632 s 1259 lower u 203
+Prime pair 7 over 2 offset 1 bits 611 612 s 1221 lower u 203

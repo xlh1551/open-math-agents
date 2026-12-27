@@ -1,0 +1,15 @@
+Kernel checked YellowbellsLow (18 constants)
+Kernel checked YellowbellsExclusion (8 constants)
+Kernel checked YellowbellsSign (8 constants)
+Kernel checked YellowbellsResidue (19 constants)
+Kernel checked YellowbellsFamily (3 constants)
+Kernel checked YellowbellsHeight (4 constants)
+Kernel checked YellowbellsDensity (31 constants)
+Kernel checked YellowbellsRates (6 constants)
+Kernel checked YellowbellsQuotient (19 constants)
+Kernel checked YellowbellsWindow (18 constants)
+Kernel checked YellowbellsApplications (9 constants)
+Kernel checked YellowbellsPoint (33 constants)
+Kernel checked YellowbellsComplete (20 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 196 constants including 189 theorem declarations

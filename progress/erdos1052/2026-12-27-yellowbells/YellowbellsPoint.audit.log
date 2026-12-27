@@ -1,0 +1,5 @@
+'FiveSeedForest.ybl_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ybl_point_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ybl_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ybl_ratio' depends on axioms: [propext]
+'FiveSeedForest.ybl_point_examples' depends on axioms: [propext, Classical.choice, Quot.sound]

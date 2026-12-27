@@ -1,0 +1,2 @@
+'FiveSeedForest.ybl_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ybl_uniform_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
