@@ -1,0 +1,3 @@
+'FiveSeedForest.adm_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.adm_negative_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.adm_filter' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FiveSeedForest.adm_index_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.adm_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.adm_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.adm_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.adm_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
