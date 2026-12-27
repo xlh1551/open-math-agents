@@ -1,0 +1,8 @@
+41 True True [2, 0]
+41 False True [0, 0]
+41 False False [0, 0]
+53 True True [278, 61, 50, 29, 14, 3, 2]
+M 4092068361653543 m 52 gap ppm 0.618537
+M 509804652651041 m 49 gap ppm 1224.949201
+53 False True [0, 0, 0, 0, 0, 0, 0]
+53 False False [167, 39, 34, 15, 2, 1, 0]

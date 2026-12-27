@@ -1,0 +1,6 @@
+Kernel checked CyclamenVectors (17 constants)
+Kernel checked CyclamenChecks (27 constants)
+Kernel checked CyclamenResidual (42 constants)
+Kernel checked CyclamenComplete (3 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 89 constants including 72 theorem declarations
