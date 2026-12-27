@@ -1,0 +1,12 @@
+Kernel checked ChiveTree (8 constants)
+Kernel checked ChiveChecks (32 constants)
+Kernel checked ChiveStep (4 constants)
+Kernel checked ChiveGap (9 constants)
+Kernel checked ChivePrefix (5 constants)
+Kernel checked ChiveSound (10 constants)
+Kernel checked ChiveRows (8 constants)
+Kernel checked ChivePick (13 constants)
+Kernel checked ChiveStart (3 constants)
+Kernel checked ChiveComplete (3 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 95 constants including 80 theorem declarations

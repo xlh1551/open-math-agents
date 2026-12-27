@@ -1,0 +1,4 @@
+'FiveSeedForest.chi_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chi_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chi_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.chi_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
