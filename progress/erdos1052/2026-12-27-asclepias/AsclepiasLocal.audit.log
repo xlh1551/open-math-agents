@@ -1,0 +1,4 @@
+'FiveSeedForest.asc_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_step' depends on axioms: [propext, Classical.choice, Quot.sound]

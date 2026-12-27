@@ -1,0 +1,7 @@
+'FiveSeedForest.asc_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_one' depends on axioms: [propext, Classical.choice, Quot.sound]

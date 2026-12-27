@@ -1,0 +1,9 @@
+Kernel checked AsclepiasLocal (14 constants)
+Kernel checked AsclepiasForest (10 constants)
+Kernel checked AsclepiasReject (5 constants)
+Kernel checked AsclepiasData (7 constants)
+Kernel checked AsclepiasLink (3 constants)
+Kernel checked AsclepiasDescent (13 constants)
+Kernel checked AsclepiasComplete (10 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 62 constants including 57 theorem declarations

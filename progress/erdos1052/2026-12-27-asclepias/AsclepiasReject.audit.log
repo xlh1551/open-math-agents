@@ -1,0 +1,4 @@
+'FiveSeedForest.asc_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_reject_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_reject_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_reject_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

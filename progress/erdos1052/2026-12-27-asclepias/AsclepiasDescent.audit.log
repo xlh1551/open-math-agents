@@ -1,0 +1,3 @@
+'FiveSeedForest.asc_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_descent' depends on axioms: [propext, Classical.choice, Quot.sound]

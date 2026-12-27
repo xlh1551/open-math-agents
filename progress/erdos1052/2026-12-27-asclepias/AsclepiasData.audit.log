@@ -1,0 +1,5 @@
+'FiveSeedForest.asc_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_pool_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_root_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asc_pay_data' depends on axioms: [propext, Classical.choice, Quot.sound]
