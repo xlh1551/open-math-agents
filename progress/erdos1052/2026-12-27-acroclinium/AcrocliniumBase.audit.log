@@ -1,0 +1,4 @@
+'FiveSeedForest.acr_t' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.acr_scale' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.acr_div' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.acr_growth' depends on axioms: [propext, Quot.sound]

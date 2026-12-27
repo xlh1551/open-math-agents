@@ -1,0 +1,2 @@
+'FiveSeedForest.acr_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_five' depends on axioms: [propext, Classical.choice, Quot.sound]

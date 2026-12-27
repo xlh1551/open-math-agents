@@ -1,0 +1,20 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+AcrocliniumBase verified
+AcrocliniumWitness verified
+AcrocliniumRadius verified
+AcrocliniumRoom verified
+AcrocliniumDifference verified
+AcrocliniumOne verified
+AcrocliniumPowers verified
+AcrocliniumEliminate verified
+AcrocliniumMagnitude verified
+AcrocliniumCoeff verified
+AcrocliniumEven verified
+AcrocliniumUpper verified
+AcrocliniumNonzero verified
+AcrocliniumHeight verified
+AcrocliniumLog verified
+07:16:18 AcrocliniumExamples
+07:16:22 AcrocliniumComplete
+17 modules and 42 theorem reports checked
+All reports checked

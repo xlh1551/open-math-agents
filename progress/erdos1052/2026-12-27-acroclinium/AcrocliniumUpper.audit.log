@@ -1,0 +1,3 @@
+'FiveSeedForest.acr_upper_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_upper_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_upper_large' depends on axioms: [propext, Classical.choice, Quot.sound]

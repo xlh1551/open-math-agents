@@ -1,0 +1,2 @@
+'FiveSeedForest.acr_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_window' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.acr_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
