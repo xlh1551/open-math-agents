@@ -1,0 +1,3 @@
+'FiveSeedForest.elc_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

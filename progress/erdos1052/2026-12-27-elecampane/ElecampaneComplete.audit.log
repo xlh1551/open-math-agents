@@ -1,0 +1,3 @@
+'FiveSeedForest.elc_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

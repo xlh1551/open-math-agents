@@ -1,0 +1,8 @@
+Kernel checked ElecampaneLedger (8 constants)
+Kernel checked ElecampaneRows (21 constants)
+Kernel checked ElecampaneSplit (6 constants)
+Kernel checked ElecampaneTail (11 constants)
+Kernel checked ElecampaneBound (7 constants)
+Kernel checked ElecampaneComplete (8 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 61 constants including 51 theorem declarations

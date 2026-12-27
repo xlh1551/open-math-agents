@@ -1,0 +1,3 @@
+'FiveSeedForest.elc_unlisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+'FiveSeedForest.elc_support_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_rows_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_order_low' does not depend on any axioms
+'FiveSeedForest.elc_sum_low' depends on axioms: [propext]
+'FiveSeedForest.elc_excess_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_support_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_rows_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_order_middle' does not depend on any axioms
+'FiveSeedForest.elc_sum_middle' depends on axioms: [propext]
+'FiveSeedForest.elc_excess_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.elc_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
