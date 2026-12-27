@@ -1,0 +1,6 @@
+Kernel checked CorianderTable (19 constants)
+Kernel checked CorianderEdge (13 constants)
+Kernel checked CorianderWeight (11 constants)
+Kernel checked CorianderComplete (15 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 58 constants including 45 theorem declarations

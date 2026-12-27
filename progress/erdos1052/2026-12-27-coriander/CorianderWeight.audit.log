@@ -1,0 +1,8 @@
+'FiveSeedForest.cdr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdr_y_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdr_y_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdr_factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdr_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdr_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdr_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdr_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

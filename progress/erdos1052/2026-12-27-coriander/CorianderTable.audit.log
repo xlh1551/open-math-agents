@@ -1,0 +1,6 @@
+'FiveSeedForest.cdr_bounds' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cdr_default' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cdr_zero' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cdr_big' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.cdr_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cdr_small' depends on axioms: [propext, Classical.choice, Quot.sound]

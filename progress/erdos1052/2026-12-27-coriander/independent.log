@@ -1,0 +1,4 @@
+rate 1 keys 107 multiplier exclusions 523 composite witnesses 2716 edge inequalities 1041 prime parents 850
+rate 8192/8191 keys 107 multiplier exclusions 523 composite witnesses 2716 edge inequalities 1041 prime parents 850
+Parent coefficient one suffices for 7700 of 8560 tests
+Four free terminal comparisons checked
