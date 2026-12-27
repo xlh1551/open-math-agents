@@ -1,0 +1,2 @@
+'FiveSeedForest.lmn_count' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.lmn_decay' depends on axioms: [propext, Quot.sound]

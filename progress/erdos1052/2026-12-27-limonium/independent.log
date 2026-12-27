@@ -1,0 +1,7 @@
+Small product congruences agree for every target and 1 <= L <= u <= 8.
+R | words | largest fiber by branch | exceptions at this level | union through R
+23 | 907 | [2, 2, 0] | 3628 | 3628
+25 | 1728 | [4, 4, 0] | 13824 | 27980
+27 | 3292 | [8, 8, 8] | 59914 | 170578
+29 | 6272 | [16, 16, 16] | 247768 | 905114
+Integer estimates checked for every R from 1 through 540.

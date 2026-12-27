@@ -1,0 +1,5 @@
+'FiveSeedForest.lmn_exceptions_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_odd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_good_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_density' depends on axioms: [propext, Classical.choice, Quot.sound]

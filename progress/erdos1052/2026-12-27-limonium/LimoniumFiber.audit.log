@@ -1,0 +1,4 @@
+'FiveSeedForest.lmn_odd_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_raw_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.lmn_tail_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

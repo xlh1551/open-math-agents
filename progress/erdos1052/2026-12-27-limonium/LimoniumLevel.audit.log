@@ -1,0 +1,4 @@
+'FiveSeedForest.lmn_row_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_level_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_level_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_level_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

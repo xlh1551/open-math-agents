@@ -1,0 +1,12 @@
+Kernel checked LimoniumWords (55 constants)
+Kernel checked LimoniumFiber (19 constants)
+Kernel checked LimoniumLower (18 constants)
+Kernel checked LimoniumGrowth (8 constants)
+Kernel checked LimoniumUpper (10 constants)
+Kernel checked LimoniumLevel (13 constants)
+Kernel checked LimoniumTail (16 constants)
+Kernel checked LimoniumDensity (16 constants)
+Kernel checked LimoniumFailure (11 constants)
+Kernel checked LimoniumBound (6 constants)
+Omitted 2 compiler-generated partial recursion helpers
+Kernel checked 172 constants including 152 theorem declarations

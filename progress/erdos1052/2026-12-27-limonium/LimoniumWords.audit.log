@@ -1,0 +1,6 @@
+'FiveSeedForest.lmn_words_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_word' depends on axioms: [propext, Classical.choice, Quot.sound]

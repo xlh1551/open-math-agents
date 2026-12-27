@@ -1,0 +1,6 @@
+'FiveSeedForest.lmn_tiny_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_tiny_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_tiny_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_lower_sign' depends on axioms: [propext]
+'FiveSeedForest.lmn_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

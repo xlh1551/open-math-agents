@@ -1,0 +1,3 @@
+'FiveSeedForest.lmn_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_row_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lmn_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
