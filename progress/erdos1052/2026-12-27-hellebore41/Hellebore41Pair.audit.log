@@ -1,0 +1,4 @@
+'FiveSeedForest.hlb_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlb_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlb_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlb_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

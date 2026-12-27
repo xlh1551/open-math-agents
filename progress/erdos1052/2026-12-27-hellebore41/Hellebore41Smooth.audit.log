@@ -1,0 +1,2 @@
+'FiveSeedForest.hlb_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlb_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

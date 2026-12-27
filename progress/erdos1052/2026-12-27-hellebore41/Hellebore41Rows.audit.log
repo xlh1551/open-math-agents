@@ -1,0 +1,5 @@
+'FiveSeedForest.hlp_short' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.hlp_middle' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.hlp_long' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.hlp_rows' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.hlp_test' depends on axioms: [propext, Quot.sound]

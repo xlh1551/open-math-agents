@@ -1,0 +1,4 @@
+'FiveSeedForest.hlp_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlp_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlp_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlp_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

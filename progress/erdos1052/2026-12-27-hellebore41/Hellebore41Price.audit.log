@@ -1,0 +1,5 @@
+'FiveSeedForest.hlp_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlp_debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlp_base_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlp_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.hlp_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
