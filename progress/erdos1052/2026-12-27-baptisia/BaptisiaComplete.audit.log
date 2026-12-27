@@ -1,0 +1,4 @@
+'FiveSeedForest.bap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bap_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bap_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bap_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]

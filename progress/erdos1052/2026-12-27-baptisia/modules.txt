@@ -1,0 +1,9 @@
+BaptisiaNumber
+BaptisiaFactor
+BaptisiaPrice
+BaptisiaBranch
+BaptisiaGrowth
+BaptisiaDescent
+BaptisiaTop
+BaptisiaResult
+BaptisiaComplete

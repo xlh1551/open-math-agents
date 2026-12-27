@@ -1,0 +1,10 @@
+Algebraic sample f 7 H 24214051 prime factors [281, 86171]
+Algebraic sample f 13 H 409368176241571 prime factors [131, 409891, 7623851]
+K 5 cube and fifth power caps on a 6 9 exponent for p 3
+K 6 cube and fifth power caps on a 8 12 exponent for p 4
+K 10 cube and fifth power caps on a 37 36 exponent for p 18
+K 15 cube and fifth power caps on a 233 145 exponent for p 72
+K 20 cube and fifth power caps on a 1458 582 exponent for p 291
+K 30 cube and fifth power caps on a 56775 9312 exponent for p 4656
+K 50 cube and fifth power caps on a 86093442 2384016 exponent for p 1192008
+Both estimates passed for all differences from 0 through 120
