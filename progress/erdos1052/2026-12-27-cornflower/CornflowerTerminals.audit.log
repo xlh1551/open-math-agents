@@ -1,0 +1,5 @@
+'FiveSeedForest.cfl_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_paid_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_free_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_miss' depends on axioms: [propext, Classical.choice, Quot.sound]

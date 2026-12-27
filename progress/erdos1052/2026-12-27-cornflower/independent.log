@@ -1,0 +1,12 @@
+label 11 successive prices in millionths [999491, 999493]
+label 17 successive prices in millionths [999148, 999258, 999276, 999346]
+label 19 successive prices in millionths [999241, 999371]
+label 41 successive prices in millionths [999355, 999576]
+label 53 successive prices in millionths [999548, 999577]
+label 79 successive prices in millionths [999327, 999591, 999755]
+Checked 4 free shifts, 30 paid candidates, 22 rounded entries and 6 price schedules
+exponent two False t 41 K 8 vectors 495 past filter 296
+exponent two False t 53 K 8 vectors 495 past filter 292
+exponent two True t 41 K 8 vectors 495 past filter 296
+exponent two True t 53 K 8 vectors 495 past filter 292
+All 1980 cases excluded. Minimum gap on 1176 filtered rows exceeds 0.00001830 [True, 53, (17, 17, 17, 17, 19, 19, 79, 79), 188172896521, 38]

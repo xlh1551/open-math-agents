@@ -1,0 +1,4 @@
+'FiveSeedForest.cfz_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfz_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfz_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfz_group' depends on axioms: [propext, Classical.choice, Quot.sound]

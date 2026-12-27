@@ -1,0 +1,3 @@
+'FiveSeedForest.cfy_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfy_default' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfy_base_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.cfl_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

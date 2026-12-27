@@ -1,0 +1,18 @@
+Kernel checked CornflowerTiers (45 constants)
+Kernel checked CornflowerTerminals (11 constants)
+Kernel checked CornflowerFree (14 constants)
+Kernel checked CornflowerTail (7 constants)
+Kernel checked CornflowerBound (6 constants)
+Kernel checked CornflowerLists (8 constants)
+Kernel checked CornflowerBase (11 constants)
+Kernel checked CornflowerPaid (3 constants)
+Kernel checked CornflowerPrices (27 constants)
+Kernel checked CornflowerEntry (5 constants)
+Kernel checked CornflowerProduct (4 constants)
+Kernel checked CornflowerOverlap (4 constants)
+Kernel checked CornflowerJoint (3 constants)
+Kernel checked CornflowerVectors (4 constants)
+Kernel checked CornflowerChecks (5 constants)
+Kernel checked CornflowerComplete (4 constants)
+Omitted 3 compiler-generated partial recursion helpers
+Kernel checked 161 constants including 126 theorem declarations

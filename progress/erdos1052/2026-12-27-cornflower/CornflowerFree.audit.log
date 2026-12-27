@@ -1,0 +1,3 @@
+'FiveSeedForest.cfl_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfl_union' depends on axioms: [propext, Classical.choice, Quot.sound]

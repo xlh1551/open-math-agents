@@ -1,0 +1,2 @@
+'FiveSeedForest.cfy_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfy_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.cfz_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfz_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cfz_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
