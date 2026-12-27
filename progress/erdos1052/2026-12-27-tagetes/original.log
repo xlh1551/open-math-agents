@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+04:13:58 TagetesBase
+04:14:07 TagetesDouble
+04:14:14 TagetesPowers
+04:14:24 TagetesDescent
+04:14:30 TagetesLower
+04:14:38 TagetesEliminate
+04:14:45 TagetesMagnitude
+04:14:52 TagetesPositive
+04:14:59 TagetesShort
+04:15:06 TagetesSize
+04:15:13 TagetesWitness
+04:15:21 TagetesCount
+04:15:28 TagetesFamily
+04:15:35 TagetesMany
+04:15:41 TagetesCover
+04:15:48 TagetesBudget
+04:15:54 TagetesJoint
+04:16:00 TagetesDensity
+04:16:07 TagetesAll
+19 modules and 65 theorem reports checked
+All reports checked

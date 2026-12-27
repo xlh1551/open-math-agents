@@ -1,0 +1,6 @@
+'FiveSeedForest.tgt_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_twentyfour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_odd_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

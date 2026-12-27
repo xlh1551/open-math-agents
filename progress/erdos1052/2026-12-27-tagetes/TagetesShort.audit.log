@@ -1,0 +1,2 @@
+'FiveSeedForest.tgt_limit_le' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tgt_short' depends on axioms: [propext, Classical.choice, Quot.sound]

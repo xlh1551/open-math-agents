@@ -1,0 +1,4 @@
+Lower records by E<F, E=F, E>F 153200 640 960
+Congruences, size-compatible, multipliers, sign pairs 91270 28 14 4
+Size-compatible cases with the shorter index limit 2
+U=256 gives exponent 170 for all multipliers 1 to 31. Fixed and joint bounds checked through 5000.

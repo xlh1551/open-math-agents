@@ -1,0 +1,4 @@
+'FiveSeedForest.tgt_seq_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_seq_nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_even_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_halve' depends on axioms: [propext, Classical.choice, Quot.sound]

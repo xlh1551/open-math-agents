@@ -1,0 +1,4 @@
+'FiveSeedForest.tgt_seq_product' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tgt_seq_double' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tgt_form_double' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tgt_form_factor' depends on axioms: [propext, Quot.sound]

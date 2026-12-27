@@ -1,0 +1,3 @@
+'FiveSeedForest.tgt_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_sign_bit' depends on axioms: [propext]

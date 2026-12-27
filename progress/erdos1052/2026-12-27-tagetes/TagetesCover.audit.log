@@ -1,0 +1,5 @@
+'FiveSeedForest.tgt_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_close_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_close_256' depends on axioms: [propext, Classical.choice, Quot.sound]

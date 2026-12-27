@@ -1,0 +1,2 @@
+'FiveSeedForest.tgt_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

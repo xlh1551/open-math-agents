@@ -1,0 +1,4 @@
+'FiveSeedForest.tgt_many_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_many_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_many_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_many' depends on axioms: [propext, Classical.choice, Quot.sound]

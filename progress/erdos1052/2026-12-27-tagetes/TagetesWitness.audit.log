@@ -1,0 +1,3 @@
+'FiveSeedForest.tgt_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

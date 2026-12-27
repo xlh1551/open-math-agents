@@ -1,0 +1,5 @@
+'FiveSeedForest.tgt_split' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tgt_all_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_all_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_all_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_at_256' depends on axioms: [propext, Classical.choice, Quot.sound]

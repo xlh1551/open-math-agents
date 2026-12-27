@@ -1,0 +1,3 @@
+'FiveSeedForest.tgt_tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgt_joint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
