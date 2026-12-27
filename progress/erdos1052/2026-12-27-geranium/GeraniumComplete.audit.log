@@ -1,0 +1,3 @@
+'FiveSeedForest.ger_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ger_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ger_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'FiveSeedForest.ger_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ger_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ger_blt' depends on axioms: [propext]
+'FiveSeedForest.ger_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ger_cmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ger_rate53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ger_rate79' depends on axioms: [propext, Classical.choice, Quot.sound]

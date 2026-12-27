@@ -1,0 +1,6 @@
+Kernel checked GeraniumPairs (19 constants)
+Kernel checked GeraniumRows (77 constants)
+Kernel checked GeraniumChecks (6 constants)
+Kernel checked GeraniumComplete (25 constants)
+Omitted 2 compiler-generated partial recursion helpers
+Kernel checked 127 constants including 56 theorem declarations
