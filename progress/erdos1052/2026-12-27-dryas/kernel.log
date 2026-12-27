@@ -1,0 +1,7 @@
+Kernel checked DryasTable (15 constants)
+Kernel checked DryasEdge (11 constants)
+Kernel checked DryasWeight (10 constants)
+Kernel checked DryasTests (10 constants)
+Kernel checked DryasComplete (14 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 60 constants including 41 theorem declarations

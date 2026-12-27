@@ -1,0 +1,8 @@
+'FiveSeedForest.dry_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_y_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_y_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_y_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

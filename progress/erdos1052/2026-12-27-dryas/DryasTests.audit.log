@@ -1,0 +1,6 @@
+'FiveSeedForest.dry_free_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_floor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.dry_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
