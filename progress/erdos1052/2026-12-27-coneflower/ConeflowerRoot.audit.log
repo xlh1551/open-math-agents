@@ -1,0 +1,3 @@
+'FiveSeedForest.cnf_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]

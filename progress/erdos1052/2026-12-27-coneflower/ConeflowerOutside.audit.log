@@ -1,0 +1,6 @@
+'FiveSeedForest.cnf_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_omit31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_omit11' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Kernel checked ConeflowerStrict (2 constants)
+Kernel checked ConeflowerRoot (10 constants)
+Kernel checked ConeflowerOutside (13 constants)
+Kernel checked ConeflowerReserve (7 constants)
+Kernel checked ConeflowerTail (9 constants)
+Kernel checked ConeflowerComplete (2 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 43 constants including 40 theorem declarations

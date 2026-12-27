@@ -1,0 +1,3 @@
+'FiveSeedForest.cnf_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

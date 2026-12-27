@@ -1,0 +1,4 @@
+'FiveSeedForest.cnf_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnf_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
