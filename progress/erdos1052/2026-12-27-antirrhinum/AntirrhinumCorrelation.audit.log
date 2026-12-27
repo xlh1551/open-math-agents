@@ -1,0 +1,3 @@
+'FiveSeedForest.atr_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]

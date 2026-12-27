@@ -1,0 +1,5 @@
+'FiveSeedForest.atr_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_cross' depends on axioms: [propext, Classical.choice, Quot.sound]

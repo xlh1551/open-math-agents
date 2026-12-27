@@ -1,0 +1,2 @@
+'FiveSeedForest.atr_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

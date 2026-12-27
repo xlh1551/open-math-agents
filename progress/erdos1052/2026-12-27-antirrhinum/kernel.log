@@ -1,0 +1,15 @@
+Kernel checked AntirrhinumCost (7 constants)
+Kernel checked AntirrhinumFamily (9 constants)
+Kernel checked AntirrhinumMass (2 constants)
+Kernel checked AntirrhinumSmall (5 constants)
+Kernel checked AntirrhinumRelative (4 constants)
+Kernel checked AntirrhinumWeight (15 constants)
+Kernel checked AntirrhinumProduct (10 constants)
+Kernel checked AntirrhinumCorrelation (4 constants)
+Kernel checked AntirrhinumSieve (4 constants)
+Kernel checked AntirrhinumBound (4 constants)
+Kernel checked AntirrhinumTransfer (20 constants)
+Kernel checked AntirrhinumScale (8 constants)
+Kernel checked AntirrhinumComplete (8 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 100 constants including 91 theorem declarations

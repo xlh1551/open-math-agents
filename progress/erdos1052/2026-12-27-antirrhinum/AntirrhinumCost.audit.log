@@ -1,0 +1,3 @@
+'FiveSeedForest.atr_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

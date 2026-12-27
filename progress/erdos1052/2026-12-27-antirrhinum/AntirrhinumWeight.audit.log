@@ -1,0 +1,4 @@
+'FiveSeedForest.atr_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

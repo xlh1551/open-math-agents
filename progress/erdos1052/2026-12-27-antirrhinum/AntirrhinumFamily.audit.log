@@ -1,0 +1,4 @@
+'FiveSeedForest.atr_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_one' depends on axioms: [propext, Classical.choice, Quot.sound]

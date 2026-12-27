@@ -1,0 +1,3 @@
+'FiveSeedForest.atr_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atr_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
