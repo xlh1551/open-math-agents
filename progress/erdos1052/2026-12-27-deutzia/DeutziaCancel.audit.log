@@ -1,0 +1,6 @@
+'FiveSeedForest.deu_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

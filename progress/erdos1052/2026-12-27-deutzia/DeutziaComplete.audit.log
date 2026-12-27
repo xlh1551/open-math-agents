@@ -1,0 +1,7 @@
+'FiveSeedForest.deu_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_fixed_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Kernel checked DeutziaHeight (13 constants)
+Kernel checked DeutziaTerminals (19 constants)
+Kernel checked DeutziaCancel (8 constants)
+Kernel checked DeutziaPair (10 constants)
+Kernel checked DeutziaComplete (11 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 61 constants including 57 theorem declarations

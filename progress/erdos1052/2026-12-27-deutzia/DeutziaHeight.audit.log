@@ -1,0 +1,3 @@
+'FiveSeedForest.deu_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_height' depends on axioms: [propext, Classical.choice, Quot.sound]

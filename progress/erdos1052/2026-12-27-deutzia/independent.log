@@ -1,0 +1,5 @@
+shift divisors verified for [17, 19, 41, 53, 79]
+41 terminals with cost one [37, 157, 241, 373, 577, 3001, 3361, 4597, 17137, 57037]
+53 terminals with cost one [37, 157, 241, 373, 577, 1801, 3001, 4597, 22153, 57037]
+small coefficient bits 601 two-power product bound bits 1841
+squared multiplier 63166266241/63158726596

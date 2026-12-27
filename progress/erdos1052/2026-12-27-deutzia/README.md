@@ -1,0 +1,37 @@
+# Two further large ordinary primes outside the binary forest
+
+Assume `FiveNoFive.Data n S`, $e=\nu_2(n)\ge17$, and that $\alpha=\nu_{11}(n)$ is two or divisible by four. Use the notation of [Cynara](../2026-12-27-cynara/README.md). In particular $T$ is the binary forest and $m=e+1-\sum_{q\in T}\nu_2(q+1)$. Let $O$ be the odd prime factors of $n$ outside $T$. Set
+
+$$H=\begin{cases}S\setminus\{11\}&\alpha=2,\\S&4\mid\alpha,\end{cases}
+\qquad P=\{q\in O\setminus S:q\ge58000\}.$$
+
+**Result.** If $m\le62$, then $|P|\ge|H|+2$ (`deu_many`). This gives six large ordinary primes when $\alpha=2$ and seven when $4\mid\alpha$. After removing any admissible selection of large roots and the exceptional primes, at least two such primes remain. No restriction on the odd cost is needed.
+
+## Reducing the coefficient
+
+Write $x_p=p^{\nu_p(n)}$. [DeutziaHeight](DeutziaHeight.lean) uses divisors of $s^{256}+1$ to lift the exponents at the bases other than 11 to multiples of 512. Together with the earlier result for 11, this implies $x_s\ge2^{2048}$ on $H$.
+
+Put $U=H\cup P$ and $J=O\setminus U$. The small ordinary primes $V=J\setminus S$ contain every ordinary child of each $q\in V$. Here a child is an ordinary prime dividing $q+1$. A terminal has no such children.
+
+* [DeutziaTerminals](DeutziaTerminals.lean) bounds $\sum_{q\in V}\nu_2(q+1)$ by 57. The shifts of terminals have prime factors only in $\{2\}\cup S$. On each support at most ten terminals cost just one, by a finite sieve of these shifts. All other terminals cost at least two, so the total number of terminals is at most 33.
+* [DeutziaCancel](DeutziaCancel.lean) chooses a distinct ordinary child for every nonterminal. Write $Y$ for their image. Each chosen $x_p=p$ divides its parent's shifted factor, so the product over $Y$ cancels from both sides of the exact product identity. At most 34 powers remain in $J\setminus Y$, since $J\cap S$ is empty or consists of the single base 11 with power 121. Thus we have positive coefficients with
+$$A\prod_{p\in U}(x_p+1)=B\prod_{p\in U}x_p,\qquad
+ B=2^m\prod_{p\in J\setminus Y}x_p\le2^{62}58000^{34}\le2^{610}.$$
+
+## Two least powers
+
+Suppose $|P|\le|H|+1$, so $|U|\le11$. [DeutziaPair](DeutziaPair.lean) applies the minimum-factor estimate twice. The first power is at most $2^{614}$. Moving it into the coefficients gives a second power at most $2^{1228}$. The product of the pair is at most $2^{1900}$. Both primes must lie in $P$ by the height bound on $H$.
+
+For each $s\in H$, even the pair together with all possible small divisors and the single factor of two can supply at most $2\cdot2^{1900}\cdot2^{144}<2^{2048}$. Thus $x_s+1$ needs a prime of $P$ beyond this pair. Different bases require distinct primes, contradicting $|P|-2<|H|$.
+
+[DeutziaComplete](DeutziaComplete.lean) uses both primes to strengthen the outside multiplier to $(251329/251314)^2$ when $m\le62$. The multiplier stays one for larger $m$. The new test accepts an arbitrary admissible choice of roots and the corresponding tracked free terminals, so the same choice can be used in other necessary conditions.
+
+[check.py](check.py) independently checks the shift divisors, both terminal lists, numerical bounds and squared multiplier. This leaves the cost-eleven case and Erdős 1052 open.
+
+## Verification
+
+Lean 4.33.1 passed the [first build](replay.log), [fresh portable build](fresh.log) and [original-import build](original.log) with 5 modules and 24 matching named axiom reports. The [kernel replay](kernel.log) checked all 61 declarations, including 57 theorem declarations and no omissions. These totals include generated declarations. Earlier imports were prebuilt for replay.
+
+Use Lean 4.33.1 and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474` with its dependencies on LEAN_PATH, including Mathlib.Data.Nat.Sqrt, Mathlib.Algebra.Order.BigOperators.Ring.Finset, Mathlib.FieldTheory.Finite.Basic, Mathlib.Data.Nat.Totient, Mathlib.NumberTheory.ArithmeticFunction.Moebius and the imports of [AgeratumPrimes](../2026-12-27-ageratum/AgeratumPrimes.lean). Run `bash verify.sh` here to check the manifest, rerun the audits, build the imports from the adjacent [December 26 archives](../2026-12-26/README.md), [Adonis](../2026-12-27-adonis/README.md), [Ageratum](../2026-12-27-ageratum/README.md), [Agrostemma](../2026-12-27-agrostemma/README.md), [Ajuga](../2026-12-27-ajuga/README.md), [Alchemilla](../2026-12-27-alchemilla/README.md), [Allium](../2026-12-27-alliumnorm/README.md), [Alnus](../2026-12-27-alnus/README.md), [Alyssum](../2026-12-27-alyssum/README.md), [Amaryllis](../2026-12-27-amaryllis/README.md), [Ambrosia](../2026-12-27-ambrosia/README.md), [Anagallis](../2026-12-27-anagallis/README.md), [Andromeda](../2026-12-27-andromeda/README.md), [Anemone](../2026-12-27-anemone/README.md), [Angelica](../2026-12-27-angelica/README.md), [Anthyllis](../2026-12-27-anthyllis/README.md), [Antirrhinum](../2026-12-27-antirrhinum/README.md), [Aphelandra](../2026-12-27-aphelandra/README.md), [Arctotis](../2026-12-27-arctotis/README.md), [Armeria](../2026-12-27-armeria/README.md), [Arnica](../2026-12-27-arnica/README.md), [Asclepias](../2026-12-27-asclepias/README.md), [Astrantia](../2026-12-27-astrantia/README.md), [Aubrieta](../2026-12-27-aubrieta/README.md), [Aurinia](../2026-12-27-aurinia/README.md), [Avena](../2026-12-27-avena/README.md), [Baptisia](../2026-12-27-baptisia/README.md), [Bartonia](../2026-12-27-bartonia/README.md), [Bouvardia](../2026-12-27-bouvardia/README.md), [Calathea](../2026-12-27-calathea/README.md), [Calluna](../2026-12-27-calluna/README.md), [Cananga](../2026-12-27-cananga/README.md), [Candytuft](../2026-12-27-candytuft/README.md), [Canna](../2026-12-27-canna/README.md), [Canterbury](../2026-12-27-canterbury/README.md), [Cardinal](../2026-12-27-cardinal/README.md), [Carissa](../2026-12-27-carissa/README.md), [Carlina](../2026-12-27-carlina/README.md), [Carnation](../2026-12-27-carnation/README.md), [Carnelian](../2026-12-27-carnelian/README.md), [Caspia](../2026-12-27-caspia/README.md), [Castanea](../2026-12-27-castanea/README.md), [Castor](../2026-12-27-castor/README.md), [Celosia](../2026-12-27-celosia/README.md), [Centaurea](../2026-12-27-centaurea/README.md), [Chervil](../2026-12-27-chervil/README.md), [Chicory](../2026-12-27-chicory/README.md), [Chive](../2026-12-27-chive/README.md), [Chrysanthemum](../2026-12-27-chrysanthemum/README.md), [Cineraria](../2026-12-27-cineraria/README.md), [Cistus](../2026-12-27-cistus/README.md), [Citrus](../2026-12-27-citrus/README.md), [Clover](../2026-12-27-clover/README.md), [Coleus](../2026-12-27-coleus/README.md), [Columbine](../2026-12-27-columbine/README.md), [Comfrey](../2026-12-27-comfrey/README.md), [Coneflower](../2026-12-27-coneflower/README.md), [Coriander](../2026-12-27-coriander/README.md), [Cornflower](../2026-12-27-cornflower/README.md), [Cosmos](../2026-12-27-cosmos/README.md), [Cotinus](../2026-12-27-cotinus/README.md), [Crownvetch](../2026-12-27-crownvetch/README.md), [Cryptanthus](../2026-12-27-cryptanthus/README.md), [Cyclamen](../2026-12-27-cyclamen/README.md), [Cypripedium](../2026-12-27-cypripedium/README.md), [Cymbidium](../2026-12-27-cymbidium/README.md) and [Cynara](../2026-12-27-cynara/README.md), and compare the Lean reports and kernel log.
+
+With SapDependency009 and its imports on LEAN_PATH, use `PREBUILT_GROUPS=1 bash verify.sh`. With CynaraTests and its imports already available, use `PREBUILT=1 bash verify.sh`.

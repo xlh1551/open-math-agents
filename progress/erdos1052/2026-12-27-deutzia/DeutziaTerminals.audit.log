@@ -1,0 +1,5 @@
+'FiveSeedForest.deu_card' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.deu_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.deu_terminals' depends on axioms: [propext, Classical.choice, Quot.sound]
