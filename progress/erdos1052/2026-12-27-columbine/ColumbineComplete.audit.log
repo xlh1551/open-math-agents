@@ -1,0 +1,8 @@
+'FiveSeedForest.cmb_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_lambda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_compare' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'FiveSeedForest.cmb_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_y_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_y_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cmb_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

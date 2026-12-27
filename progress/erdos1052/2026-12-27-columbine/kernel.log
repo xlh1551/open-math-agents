@@ -1,0 +1,6 @@
+Kernel checked ColumbineTable (47 constants)
+Kernel checked ColumbineEdge (15 constants)
+Kernel checked ColumbineWeight (11 constants)
+Kernel checked ColumbineComplete (15 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 88 constants including 75 theorem declarations
