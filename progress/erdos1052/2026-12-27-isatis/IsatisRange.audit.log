@@ -1,0 +1,5 @@
+'FiveSeedForest.ist_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_square_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_square_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_square_height' depends on axioms: [propext, Classical.choice, Quot.sound]

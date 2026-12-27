@@ -1,0 +1,5 @@
+'FiveSeedForest.ist_cycle' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ist_represent' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ist_phase' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ist_q_odd' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ist_choose' depends on axioms: [propext, Quot.sound]

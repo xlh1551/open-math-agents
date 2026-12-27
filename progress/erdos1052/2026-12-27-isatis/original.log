@@ -1,0 +1,20 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+01:13:19 IsatisData
+01:13:28 IsatisLift
+01:13:34 IsatisHigh
+01:13:39 IsatisPhase
+01:13:47 IsatisGate
+01:13:56 IsatisPrior
+01:14:30 IsatisSquare
+01:14:37 IsatisStart
+01:14:43 IsatisTree
+01:14:49 IsatisRowsA
+01:16:04 IsatisRowsB
+01:17:29 IsatisRowsC
+01:18:29 IsatisRowsD
+01:19:47 IsatisBound
+01:19:54 IsatisRange
+01:20:00 IsatisPrime
+01:20:07 IsatisWide
+17 modules and 656 theorem reports checked
+All reports checked

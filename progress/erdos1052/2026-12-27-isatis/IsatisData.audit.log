@@ -1,0 +1,2 @@
+'FiveSeedForest.ist_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_data' depends on axioms: [propext, Classical.choice, Quot.sound]

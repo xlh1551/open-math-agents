@@ -1,0 +1,20 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+IsatisData verified
+IsatisLift verified
+IsatisHigh verified
+IsatisPhase verified
+IsatisGate verified
+IsatisPrior verified
+IsatisSquare verified
+IsatisStart verified
+IsatisTree verified
+IsatisRowsA verified
+IsatisRowsB verified
+IsatisRowsC verified
+IsatisRowsD verified
+IsatisBound verified
+IsatisRange verified
+IsatisPrime verified
+01:06:40 IsatisWide
+17 modules and 656 theorem reports checked
+All reports checked

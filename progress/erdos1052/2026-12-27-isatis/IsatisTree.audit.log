@@ -1,0 +1,3 @@
+'FiveSeedForest.ist_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_all' depends on axioms: [propext]
+'FiveSeedForest.ist_tree' depends on axioms: [propext, Classical.choice, Quot.sound]

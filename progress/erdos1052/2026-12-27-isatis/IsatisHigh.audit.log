@@ -1,0 +1,4 @@
+'FiveSeedForest.ist_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

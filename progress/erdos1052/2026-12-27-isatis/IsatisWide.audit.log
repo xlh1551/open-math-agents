@@ -1,0 +1,8 @@
+'FiveSeedForest.ist_wide_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_wide_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_residue_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_residue_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_wide_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_wide_prime_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ist_wide_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
