@@ -1,0 +1,2 @@
+'FiveSeedForest.zyg_pos_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

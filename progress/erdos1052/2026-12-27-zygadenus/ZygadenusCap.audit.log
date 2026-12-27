@@ -1,0 +1,2 @@
+'FiveSeedForest.zyg_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+Kernel checked ZygadenusTest (9 constants)
+Kernel checked ZygadenusPhase (8 constants)
+Kernel checked ZygadenusData (12 constants)
+Kernel checked ZygadenusResidue (8 constants)
+Kernel checked ZygadenusPositive (10 constants)
+Kernel checked ZygadenusNegative (13 constants)
+Kernel checked ZygadenusBound (7 constants)
+Kernel checked ZygadenusCap (3 constants)
+Kernel checked ZygadenusForty (16 constants)
+Kernel checked ZygadenusThree (16 constants)
+Kernel checked ZygadenusWindow (5 constants)
+Kernel checked ZygadenusComplete (7 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 114 constants including 109 theorem declarations

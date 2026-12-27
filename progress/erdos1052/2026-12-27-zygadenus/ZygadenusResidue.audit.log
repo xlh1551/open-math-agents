@@ -1,0 +1,4 @@
+'FiveSeedForest.zyg_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

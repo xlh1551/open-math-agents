@@ -1,0 +1,2 @@
+'FiveSeedForest.zyg_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_align' depends on axioms: [propext, Classical.choice, Quot.sound]

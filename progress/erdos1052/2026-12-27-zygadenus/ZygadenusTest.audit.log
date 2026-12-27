@@ -1,0 +1,3 @@
+'FiveSeedForest.zyg_beta_ge' does not depend on any axioms
+'FiveSeedForest.zyg_beta_le' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zyg_easy' depends on axioms: [propext, Quot.sound]

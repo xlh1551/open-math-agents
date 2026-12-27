@@ -1,0 +1,2 @@
+'FiveSeedForest.zyg_forty_check' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zyg_forty' depends on axioms: [propext, Classical.choice, Quot.sound]

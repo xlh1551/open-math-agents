@@ -1,0 +1,3 @@
+'FiveSeedForest.zyg_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_cross' depends on axioms: [propext, Classical.choice, Quot.sound]

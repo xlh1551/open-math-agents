@@ -1,0 +1,3 @@
+'FiveSeedForest.zyg_no_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_no_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zyg_point' depends on axioms: [propext, Classical.choice, Quot.sound]

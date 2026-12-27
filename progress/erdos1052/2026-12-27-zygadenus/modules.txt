@@ -1,0 +1,12 @@
+ZygadenusTest
+ZygadenusPhase
+ZygadenusData
+ZygadenusResidue
+ZygadenusPositive
+ZygadenusNegative
+ZygadenusBound
+ZygadenusCap
+ZygadenusForty
+ZygadenusThree
+ZygadenusWindow
+ZygadenusComplete
