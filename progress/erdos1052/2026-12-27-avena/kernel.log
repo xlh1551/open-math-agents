@@ -1,0 +1,15 @@
+Kernel checked AvenaTree (16 constants)
+Kernel checked AvenaPrune (8 constants)
+Kernel checked AvenaProducts (20 constants)
+Kernel checked AvenaList (39 constants)
+Kernel checked AvenaMatch (1 constants)
+Kernel checked AvenaShort (234 constants)
+Kernel checked AvenaMedium (84 constants)
+Kernel checked AvenaLong (27 constants)
+Kernel checked AvenaDeep (9 constants)
+Kernel checked AvenaWest (3 constants)
+Kernel checked AvenaNorth (3 constants)
+Kernel checked AvenaEast (3 constants)
+Kernel checked AvenaComplete (7 constants)
+Omitted 4 compiler-generated partial recursion helpers
+Kernel checked 454 constants including 422 theorem declarations

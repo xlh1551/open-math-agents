@@ -1,0 +1,7 @@
+'FiveSeedForest.avn_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_last' depends on axioms: [propext, Classical.choice, Quot.sound]

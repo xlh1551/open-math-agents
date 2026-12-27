@@ -1,0 +1,5 @@
+'FiveSeedForest.avn_subs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_list_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_list_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_list_finish' depends on axioms: [propext, Classical.choice, Quot.sound]

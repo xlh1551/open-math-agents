@@ -1,0 +1,3 @@
+'FiveSeedForest.avn_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_clear' depends on axioms: [propext, Classical.choice, Quot.sound]

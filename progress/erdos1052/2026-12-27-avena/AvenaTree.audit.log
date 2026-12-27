@@ -1,0 +1,4 @@
+'FiveSeedForest.avn_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.avn_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
