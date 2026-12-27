@@ -1,0 +1,7 @@
+CannaFree
+CannaPaid
+CannaRound
+CannaDeficit
+CannaStep
+CannaSum
+CannaComplete

@@ -1,0 +1,3 @@
+'FiveSeedForest.cnn_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnn_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnn_free' depends on axioms: [propext, Classical.choice, Quot.sound]

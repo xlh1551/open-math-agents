@@ -1,0 +1,9 @@
+Kernel checked CannaFree (6 constants)
+Kernel checked CannaPaid (4 constants)
+Kernel checked CannaRound (9 constants)
+Kernel checked CannaDeficit (5 constants)
+Kernel checked CannaStep (5 constants)
+Kernel checked CannaSum (2 constants)
+Kernel checked CannaComplete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 35 constants including 35 theorem declarations

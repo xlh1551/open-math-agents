@@ -1,0 +1,2 @@
+'FiveSeedForest.cnn_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.cnn_window' depends on axioms: [propext, Classical.choice, Quot.sound]
