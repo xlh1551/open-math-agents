@@ -1,0 +1,5 @@
+'FiveSeedForest.jrc_links' depends on axioms: [propext]
+'FiveSeedForest.jrc_pairs' does not depend on any axioms
+'FiveSeedForest.jrc_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jrc_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jrc_cons' depends on axioms: [propext, Classical.choice, Quot.sound]

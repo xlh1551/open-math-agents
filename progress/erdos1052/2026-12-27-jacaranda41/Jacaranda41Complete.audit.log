@@ -1,0 +1,4 @@
+'FiveSeedForest.jrc_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jrc_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jrc_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.jrc_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
