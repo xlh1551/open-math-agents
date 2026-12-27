@@ -1,0 +1,6 @@
+'FiveSeedForest.rdk_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_close_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_close_256' depends on axioms: [propext, Classical.choice, Quot.sound]

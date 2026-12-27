@@ -1,0 +1,13 @@
+Kernel checked RudbeckiaSigns (10 constants)
+Kernel checked RudbeckiaEliminate (3 constants)
+Kernel checked RudbeckiaEndpoint (11 constants)
+Kernel checked RudbeckiaSize (20 constants)
+Kernel checked RudbeckiaPositive (25 constants)
+Kernel checked RudbeckiaWitness (20 constants)
+Kernel checked RudbeckiaCount (14 constants)
+Kernel checked RudbeckiaCover (16 constants)
+Kernel checked RudbeckiaBudget (10 constants)
+Kernel checked RudbeckiaJoint (5 constants)
+Kernel checked RudbeckiaDensity (45 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 179 constants including 168 theorem declarations

@@ -1,0 +1,4 @@
+'FiveSeedForest.rdk_not_three' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.rdk_clear' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.rdk_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_right' depends on axioms: [propext, Classical.choice, Quot.sound]

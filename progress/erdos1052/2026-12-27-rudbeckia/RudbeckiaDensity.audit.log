@@ -1,0 +1,8 @@
+'FiveSeedForest.rdk_standard_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_wide_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_standard_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_wide_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_uniform_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_full_close_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_at_256' depends on axioms: [propext, Classical.choice, Quot.sound]

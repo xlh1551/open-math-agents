@@ -1,0 +1,4 @@
+'FiveSeedForest.rdk_tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_prior_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rdk_joint_card' depends on axioms: [propext, Classical.choice, Quot.sound]

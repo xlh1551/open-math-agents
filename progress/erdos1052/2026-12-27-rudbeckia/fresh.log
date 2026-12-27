@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+03:38:47 RudbeckiaSigns
+03:38:54 RudbeckiaEliminate
+03:38:59 RudbeckiaEndpoint
+03:39:04 RudbeckiaSize
+03:39:10 RudbeckiaPositive
+03:39:19 RudbeckiaWitness
+03:39:24 RudbeckiaCount
+03:39:28 RudbeckiaCover
+03:39:32 RudbeckiaBudget
+03:39:35 RudbeckiaJoint
+03:39:39 RudbeckiaDensity
+11 modules and 47 theorem reports checked
+All reports checked

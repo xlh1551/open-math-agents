@@ -1,0 +1,7 @@
+Congruences, lower and upper small quotients, Euler pairs 273356 55 5 {(1, 1): 68368, (1, -1): 67860, (-1, 1): 68770, (-1, -1): 68358}
+Signed records, obeying necessary restrictions, by nonzero case 185016 34908 [17454, 11588, 3716, 2150]
+U, largest offsets at low and full odd width, ceiling exponent 256 140 13 172
+U, largest offsets at low and full odd width, ceiling exponent 1024 557 46 589
+R, U, largest offsets at low and full odd width, class exponent 256 256 180 53 231
+R, U, largest offsets at low and full odd width, class exponent 256 358 231 53 282
+Fixed and joint ceilings verified through 5000
