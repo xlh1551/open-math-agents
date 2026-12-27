@@ -1,0 +1,3 @@
+Tested strict quotient estimates on 180 divisor pairs
+Checked the exponent step for 1 to 200 and 2 to 79
+At total cost at most 20 the exponent on the prime is at most 81

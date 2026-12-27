@@ -1,0 +1,16 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+11:15:39 BartoniaBase
+11:15:45 BartoniaNumber
+11:15:51 BartoniaFactor
+11:15:58 BartoniaDivide
+11:16:04 BartoniaCapacity
+11:16:11 BartoniaRatio
+11:16:18 BartoniaFree
+11:16:23 BartoniaCost
+11:16:28 BartoniaPower
+11:16:33 BartoniaDescent
+11:16:38 BartoniaTop
+11:16:43 BartoniaResult
+11:16:48 BartoniaComplete
+13 modules and 32 theorem reports checked
+All reports checked

@@ -1,0 +1,3 @@
+'FiveSeedForest.bto_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bto_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bto_div' depends on axioms: [propext, Classical.choice, Quot.sound]

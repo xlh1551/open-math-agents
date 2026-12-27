@@ -1,0 +1,4 @@
+'FiveSeedForest.bto_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bto_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bto_whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bto_setup' depends on axioms: [propext, Classical.choice, Quot.sound]

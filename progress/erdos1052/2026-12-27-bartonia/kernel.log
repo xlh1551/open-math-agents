@@ -1,0 +1,15 @@
+Kernel checked BartoniaBase (18 constants)
+Kernel checked BartoniaNumber (8 constants)
+Kernel checked BartoniaFactor (10 constants)
+Kernel checked BartoniaDivide (3 constants)
+Kernel checked BartoniaCapacity (18 constants)
+Kernel checked BartoniaRatio (7 constants)
+Kernel checked BartoniaFree (7 constants)
+Kernel checked BartoniaCost (10 constants)
+Kernel checked BartoniaPower (14 constants)
+Kernel checked BartoniaDescent (6 constants)
+Kernel checked BartoniaTop (4 constants)
+Kernel checked BartoniaResult (5 constants)
+Kernel checked BartoniaComplete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 113 constants including 105 theorem declarations

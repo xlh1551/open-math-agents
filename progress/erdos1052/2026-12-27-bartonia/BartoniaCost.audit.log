@@ -1,0 +1,3 @@
+'FiveSeedForest.bto_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bto_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bto_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
