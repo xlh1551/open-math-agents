@@ -1,0 +1,4 @@
+'FiveSeedForest.qsn_bit' does not depend on any axioms
+'FiveSeedForest.qsn_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_powers' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.qsn_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

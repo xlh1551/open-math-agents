@@ -1,0 +1,7 @@
+Congruences, size-compatible lower and upper, grouped by Euler signs 708422 660 78 {(1, 1): 181, (1, -1): 190, (-1, 1): 204, (-1, -1): 163}
+Signed codes, including both sides and all Euler signs 130908
+Fixed width and ceiling exponent 256 172
+Fixed width and ceiling exponent 1024 589
+R, width, both-side and lower offsets, class exponent 256 256 512 768 231
+R, width, both-side and lower offsets, class exponent 256 358 594 952 282
+Fixed and both joint budgets verified through 5000

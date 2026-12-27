@@ -1,0 +1,7 @@
+'FiveSeedForest.qsn_gap' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.qsn_quotient' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.qsn_shift' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.qsn_square' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.qsn_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_major' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_size' depends on axioms: [propext, Classical.choice, Quot.sound]

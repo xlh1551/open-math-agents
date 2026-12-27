@@ -1,0 +1,5 @@
+'FiveSeedForest.qsn_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_crt' depends on axioms: [propext, Classical.choice, Quot.sound]

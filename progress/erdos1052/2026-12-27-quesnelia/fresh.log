@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+03:18:31 QuesneliaSize
+03:18:35 QuesneliaSigns
+03:18:39 QuesneliaEliminate
+03:18:43 QuesneliaFactors
+03:18:47 QuesneliaPositive
+03:18:53 QuesneliaWitness
+03:18:58 QuesneliaCount
+03:19:02 QuesneliaCover
+03:19:06 QuesneliaBudget
+03:19:09 QuesneliaJoint
+03:19:13 QuesneliaDensity
+11 modules and 47 theorem reports checked
+All reports checked

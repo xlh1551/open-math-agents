@@ -1,0 +1,5 @@
+'FiveSeedForest.qsn_lower' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.qsn_small_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qsn_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

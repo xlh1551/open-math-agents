@@ -1,0 +1,11 @@
+QuesneliaSize
+QuesneliaSigns
+QuesneliaEliminate
+QuesneliaFactors
+QuesneliaPositive
+QuesneliaWitness
+QuesneliaCount
+QuesneliaCover
+QuesneliaBudget
+QuesneliaJoint
+QuesneliaDensity

@@ -1,0 +1,13 @@
+Kernel checked QuesneliaSize (21 constants)
+Kernel checked QuesneliaSigns (11 constants)
+Kernel checked QuesneliaEliminate (4 constants)
+Kernel checked QuesneliaFactors (7 constants)
+Kernel checked QuesneliaPositive (15 constants)
+Kernel checked QuesneliaWitness (26 constants)
+Kernel checked QuesneliaCount (12 constants)
+Kernel checked QuesneliaCover (17 constants)
+Kernel checked QuesneliaBudget (9 constants)
+Kernel checked QuesneliaJoint (8 constants)
+Kernel checked QuesneliaDensity (41 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 171 constants including 158 theorem declarations
