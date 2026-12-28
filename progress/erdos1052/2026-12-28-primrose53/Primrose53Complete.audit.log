@@ -1,0 +1,3 @@
+'FiveSeedForest.prm_at' depends on axioms: [propext]
+'FiveSeedForest.prm_done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.prm_block' depends on axioms: [propext, Classical.choice, Quot.sound]
