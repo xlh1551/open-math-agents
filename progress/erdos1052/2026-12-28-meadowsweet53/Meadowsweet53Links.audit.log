@@ -1,0 +1,4 @@
+'FiveSeedForest.msw_links' does not depend on any axioms
+'FiveSeedForest.msw_pairs' does not depend on any axioms
+'FiveSeedForest.msw_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.msw_step' depends on axioms: [propext, Classical.choice, Quot.sound]
