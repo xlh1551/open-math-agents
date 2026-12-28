@@ -1,0 +1,8 @@
+'FiveSeedForest.sgn_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgn_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgn_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgn_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgn_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgn_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgn_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgn_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
