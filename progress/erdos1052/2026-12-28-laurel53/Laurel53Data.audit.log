@@ -1,0 +1,4 @@
+'FiveSeedForest.lrs_size' depends on axioms: [propext]
+'FiveSeedForest.lrs_prod' depends on axioms: [propext]
+'FiveSeedForest.lrs_nonzero' depends on axioms: [propext]
+'FiveSeedForest.lrs_dvd' depends on axioms: [propext]

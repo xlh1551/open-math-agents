@@ -1,0 +1,5 @@
+'FiveSeedForest.lrw_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lrw_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lrw_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lrw_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lrw_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

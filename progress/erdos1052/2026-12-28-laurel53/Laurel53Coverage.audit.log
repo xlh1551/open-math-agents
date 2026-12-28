@@ -1,0 +1,3 @@
+'FiveSeedForest.lrs_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lrs_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lrs_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

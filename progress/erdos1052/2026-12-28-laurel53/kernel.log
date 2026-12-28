@@ -1,0 +1,8 @@
+Kernel checked Laurel53Data (13 constants)
+Kernel checked Laurel53Rows (28 constants)
+Kernel checked Laurel53Coverage (7 constants)
+Kernel checked Laurel53Weights (59 constants)
+Kernel checked Laurel53Price (18 constants)
+Kernel checked Laurel53Complete (8 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 133 constants including 103 theorem declarations
