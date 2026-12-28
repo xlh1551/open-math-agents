@@ -1,0 +1,4 @@
+'FiveSeedForest.sli_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sli_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sli_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sli_reject' depends on axioms: [propext, Classical.choice, Quot.sound]

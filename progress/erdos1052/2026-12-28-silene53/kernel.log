@@ -1,0 +1,12 @@
+Kernel checked Silene53Transfer (7 constants)
+Kernel checked Silene53Data (33 constants)
+Kernel checked Silene53Small (14 constants)
+Kernel checked Silene53Five (2 constants)
+Kernel checked Silene53Part0 (5 constants)
+Kernel checked Silene53Part1 (2 constants)
+Kernel checked Silene53Part2 (2 constants)
+Kernel checked Silene53Part3 (2 constants)
+Kernel checked Silene53Part4 (2 constants)
+Kernel checked Silene53Complete (5 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 74 constants including 60 theorem declarations

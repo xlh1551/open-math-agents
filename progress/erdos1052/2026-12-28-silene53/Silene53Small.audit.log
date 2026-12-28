@@ -1,0 +1,7 @@
+'FiveSeedForest.sli_a' depends on axioms: [propext]
+'FiveSeedForest.sli_b' depends on axioms: [propext]
+'FiveSeedForest.sli_d' depends on axioms: [propext]
+'FiveSeedForest.sli_e' depends on axioms: [propext]
+'FiveSeedForest.sli_f' depends on axioms: [propext]
+'FiveSeedForest.sli_g' depends on axioms: [propext]
+'FiveSeedForest.sli_h' depends on axioms: [propext]

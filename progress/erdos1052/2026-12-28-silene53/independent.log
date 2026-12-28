@@ -1,0 +1,13 @@
+All 32 masks across four high vectors are covered.
+Case, rows, visits, leaves, states, scans, products
+sliA 60 11237 368 368 0 0
+sliB 60 628 1 1 0 0
+sliC 59 44326 2363 2737 103 12989
+sliC verified paths 30 in 5 parts, estimated work 26000 25464 25301 20609 25604
+sliD 58 950 0 0 0 0
+sliE 56 3657 99 99 0 0
+sliF 60 259 0 0 0 0
+sliG 55 1830 23 23 0 0
+sliH 56 991 0 0 0 0
+sliI 45 9895 593 622 11 1176
+Total 509 73773 3447 3850 114 14165
