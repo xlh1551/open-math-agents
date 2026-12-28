@@ -1,0 +1,2 @@
+'FiveSeedForest.ngl_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ngl_start' depends on axioms: [propext, Classical.choice, Quot.sound]

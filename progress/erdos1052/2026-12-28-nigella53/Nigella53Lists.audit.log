@@ -1,0 +1,3 @@
+'FiveSeedForest.ngl_masks' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.ngl_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ngl_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
