@@ -1,0 +1,4 @@
+'FiveSeedForest.mlw_weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_out_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

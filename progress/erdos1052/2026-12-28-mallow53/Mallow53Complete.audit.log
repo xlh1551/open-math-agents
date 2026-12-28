@@ -1,0 +1,3 @@
+'FiveSeedForest.mlw_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

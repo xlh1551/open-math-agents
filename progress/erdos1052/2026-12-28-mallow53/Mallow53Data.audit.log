@@ -1,0 +1,4 @@
+'FiveSeedForest.mlw_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

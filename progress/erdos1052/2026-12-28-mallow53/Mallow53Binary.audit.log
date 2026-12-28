@@ -1,0 +1,6 @@
+'FiveSeedForest.mlw_yp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_cp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_binary_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mlw_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
