@@ -1,0 +1,3 @@
+'FiveSeedForest.osx_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.osx_g21' depends on axioms: [propext]
+'FiveSeedForest.osx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

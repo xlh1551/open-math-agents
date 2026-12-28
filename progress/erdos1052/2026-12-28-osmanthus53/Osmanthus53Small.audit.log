@@ -1,0 +1,2 @@
+'FiveSeedForest.osx_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.osx_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
