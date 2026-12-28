@@ -1,0 +1,5 @@
+'FiveSeedForest.tgn_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_binary' depends on axioms: [propext, Classical.choice, Quot.sound]

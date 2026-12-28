@@ -1,0 +1,4 @@
+'FiveSeedForest.tgn_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_reject' depends on axioms: [propext, Classical.choice, Quot.sound]

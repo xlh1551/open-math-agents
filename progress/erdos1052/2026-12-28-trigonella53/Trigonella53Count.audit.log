@@ -1,0 +1,3 @@
+'FiveSeedForest.tgn_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FiveSeedForest.tgn_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tgn_even' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tgn_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

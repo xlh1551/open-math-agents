@@ -1,0 +1,5 @@
+Trigonella53Gap
+Trigonella53Count
+Trigonella53Parity
+Trigonella53Primes
+Trigonella53Complete
