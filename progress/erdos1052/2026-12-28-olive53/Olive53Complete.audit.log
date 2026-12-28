@@ -1,0 +1,3 @@
+'FiveSeedForest.olv_reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.olv_continue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.olv_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

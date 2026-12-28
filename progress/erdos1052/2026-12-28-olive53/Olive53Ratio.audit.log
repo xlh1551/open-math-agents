@@ -1,0 +1,4 @@
+'FiveSeedForest.olv_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.olv_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.olv_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.olv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
