@@ -1,0 +1,6 @@
+'FiveSeedForest.sldx_tests3' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sldx_tests2' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sldx_tests1' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sldx_tests0' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sldx_cover' does not depend on any axioms
+'FiveSeedForest.sldx_tests' depends on axioms: [propext, Quot.sound]

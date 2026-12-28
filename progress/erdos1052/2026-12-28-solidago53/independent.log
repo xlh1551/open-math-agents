@@ -1,0 +1,12 @@
+High coverage 560 triples, 2380 vectors, 1392 admissible
+First charge, intervals, splits, assignments, groups, minimal masks
+3 20 276497 206 12 93
+2 25 318568 818 18 314
+1 23 295249 1187 30 430
+0 15 182486 1542 25 444
+4-13 31 362257 59 4 32
+High totals 114 1435057 3812 89 1313
+High indices 54 through 73
+Low indices 57 through 73
+Exceptional vector (3, 2, 3, 2, 3) index 62 forced keys [31, 37, 43, 67, 127, 151, 157, 211, 271, 607, 631, 967, 3391]
+The remaining selection is 8191, 10111 or both. Adding 7 fails by 243026 parts per million rounded down
