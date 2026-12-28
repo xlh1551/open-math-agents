@@ -1,0 +1,3 @@
+'FiveSeedForest.llp_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.llp_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.llp_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
