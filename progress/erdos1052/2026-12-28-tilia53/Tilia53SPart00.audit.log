@@ -1,0 +1,3 @@
+'FiveSeedForest.tlxS_same' does not depend on any axioms
+'FiveSeedForest.tlxS_join' depends on axioms: [propext]
+'FiveSeedForest.tlxS_bin_00' depends on axioms: [propext]

@@ -1,0 +1,8 @@
+'FiveSeedForest.tlxR_root' depends on axioms: [propext]
+'FiveSeedForest.tlx_test_R' depends on axioms: [propext]
+'FiveSeedForest.tlxS_root' depends on axioms: [propext]
+'FiveSeedForest.tlx_test_S' depends on axioms: [propext]
+'FiveSeedForest.tlx_test' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.tlx_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tlx_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tlx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

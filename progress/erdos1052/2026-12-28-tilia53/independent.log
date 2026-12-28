@@ -1,0 +1,10 @@
+Tilia53 17 modules, 32 theorems
+Fermat fuel 6. Family group vector masks rows visits leaves states scans products oneBasedMasks
+R L23 (0, 6, 4, 1, 2) 1 37 8091 998 3560 912 246285 [27]
+38 paths, 7 batches, peak estimated work 54000
+S L23 (0, 6, 4, 1, 2) 2 37 10993 1212 3774 1154 221580 [28, 44]
+34 paths, 7 batches, peak estimated work 53943
+Totals 3 74 19084 2210 7334 2066 467865
+Retained L23 75 mask [7, 37, 127, 151, 157, 211, 271, 607, 631, 1087, 2311, 5167, 8191] remaining support product 17 possible extra keys []
+Retained H50 2 mask [7, 31, 37, 43, 67, 127, 157, 211, 271, 607, 1087, 2311, 3391, 8191] remaining support product 901 possible extra keys [13567]
+Common keys [7, 37, 127, 157, 211, 271, 607, 1087, 2311, 8191]
