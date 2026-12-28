@@ -1,0 +1,5 @@
+'FiveSeedForest.sdq_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sdq_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sdq_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sdq_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sdq_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

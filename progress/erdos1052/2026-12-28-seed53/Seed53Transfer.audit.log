@@ -1,0 +1,5 @@
+'FiveSeedForest.sdq_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sdq_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sdq_batch' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sdq_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sdq_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
