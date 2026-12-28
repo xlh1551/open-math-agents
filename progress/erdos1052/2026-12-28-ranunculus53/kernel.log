@@ -1,0 +1,9 @@
+Kernel checked Ranunculus53M001 (42 constants)
+Kernel checked Ranunculus53M002 (60 constants)
+Kernel checked Ranunculus53M003 (77 constants)
+Kernel checked Ranunculus53M004 (40 constants)
+Kernel checked Ranunculus53Root (13 constants)
+Kernel checked Ranunculus53Count (11 constants)
+Kernel checked Ranunculus53Complete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 246 constants including 242 theorem declarations
