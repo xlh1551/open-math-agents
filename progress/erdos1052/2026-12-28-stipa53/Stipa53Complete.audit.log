@@ -1,0 +1,7 @@
+'FiveSeedForest.stpa_root' depends on axioms: [propext]
+'FiveSeedForest.stpa_test' depends on axioms: [propext]
+'FiveSeedForest.stpa_unique' does not depend on any axioms
+'FiveSeedForest.stpa_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stpa_remaining' does not depend on any axioms
+'FiveSeedForest.stpa_keys' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stpa_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+Group 78 (3, 3, 3, 3, 1) masks 19 filter paePlain fuel 3
+Rows, visits, leaves, states, scans, products
+85 238421 7694 10081 719 99574
+89 paths, 13 batches, peak estimated work 45500
+Remaining charge-three pairs [((3, 3, 4, 1, 2), 58)]
