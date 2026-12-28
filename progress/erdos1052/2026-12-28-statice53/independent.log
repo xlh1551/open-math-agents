@@ -1,0 +1,6 @@
+Universal catalogue 242 rows, 2926 product bits, 30 divisors for 491 composites
+Group 74 verified paths 30 in 4 parts, estimated work 24917 25745 25224 4162
+Group, rows, prefix visits, leaves, continuation states, scans, smooth products
+74 62 38415 1562 1621 22 2754
+75 109 28149 454 468 8 773
+Remaining charge-three pairs [((3, 3, 2, 3, 2), 61), ((3, 3, 3, 3, 1), 59), ((3, 3, 4, 1, 2), 58)]

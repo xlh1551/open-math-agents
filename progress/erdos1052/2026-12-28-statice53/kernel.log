@@ -1,0 +1,14 @@
+Kernel checked Statice53A (8 constants)
+Kernel checked Statice53B (2 constants)
+Kernel checked Statice53C (2 constants)
+Kernel checked Statice53D (2 constants)
+Kernel checked Statice53First (9 constants)
+Kernel checked Statice53Data (12 constants)
+Kernel checked Statice53Sieve (18 constants)
+Kernel checked Statice53Coverage (8 constants)
+Kernel checked Statice53Table (10 constants)
+Kernel checked Statice53Transfer (3 constants)
+Kernel checked Statice53Run (4 constants)
+Kernel checked Statice53Complete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 84 constants including 66 theorem declarations

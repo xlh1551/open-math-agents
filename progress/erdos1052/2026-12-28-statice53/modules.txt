@@ -1,0 +1,12 @@
+Statice53A
+Statice53B
+Statice53C
+Statice53D
+Statice53First
+Statice53Data
+Statice53Sieve
+Statice53Coverage
+Statice53Table
+Statice53Transfer
+Statice53Run
+Statice53Complete

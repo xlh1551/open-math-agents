@@ -1,0 +1,2 @@
+'FiveSeedForest.stx_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stx_ready75' depends on axioms: [propext, Quot.sound]

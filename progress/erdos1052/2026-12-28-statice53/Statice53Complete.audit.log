@@ -1,0 +1,4 @@
+'FiveSeedForest.stx_exclude75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stx_remaining' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stx_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

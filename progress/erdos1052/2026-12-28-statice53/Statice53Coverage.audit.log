@@ -1,0 +1,6 @@
+'FiveSeedForest.stx_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stx_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stx_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stx_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stx_item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stx_full' depends on axioms: [propext, Classical.choice, Quot.sound]

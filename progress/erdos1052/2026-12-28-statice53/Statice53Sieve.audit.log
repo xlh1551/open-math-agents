@@ -1,0 +1,6 @@
+'FiveSeedForest.stx_rows0' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stx_rows1' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stx_rows2' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stx_rows3' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stx_rows' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stx_table' depends on axioms: [propext, Quot.sound]
