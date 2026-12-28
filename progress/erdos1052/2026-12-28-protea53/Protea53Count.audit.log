@@ -1,0 +1,5 @@
+'FiveSeedForest.ptx_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ptx_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ptx_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ptx_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ptx_count' depends on axioms: [propext, Classical.choice, Quot.sound]

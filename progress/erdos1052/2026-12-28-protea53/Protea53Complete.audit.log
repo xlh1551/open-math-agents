@@ -1,0 +1,4 @@
+'FiveSeedForest.ptx_no_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ptx_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ptx_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ptx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
