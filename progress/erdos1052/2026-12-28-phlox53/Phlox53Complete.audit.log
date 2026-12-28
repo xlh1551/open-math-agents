@@ -1,0 +1,5 @@
+'FiveSeedForest.phx_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_forced' depends on axioms: [propext, Classical.choice, Quot.sound]

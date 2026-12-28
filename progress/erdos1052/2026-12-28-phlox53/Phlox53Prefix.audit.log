@@ -1,0 +1,5 @@
+'FiveSeedForest.phx_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_start' depends on axioms: [propext, Classical.choice, Quot.sound]

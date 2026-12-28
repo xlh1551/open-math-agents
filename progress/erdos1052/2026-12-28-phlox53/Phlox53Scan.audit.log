@@ -1,0 +1,3 @@
+'FiveSeedForest.phx_line' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.phx_scan' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.phx_gen' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'FiveSeedForest.phx_all' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.phx_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.phx_block' depends on axioms: [propext, Classical.choice, Quot.sound]

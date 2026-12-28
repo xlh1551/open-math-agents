@@ -1,0 +1,6 @@
+keys paths joins references roots states scans full fast
+0 37 19 0 196 3214 469 144157 99623
+111111101011 29793 roots 2 masks [37, 43, 73, 241, 373, 577, 607, 967, 1153, 1213]
+111111011110 10372 roots 6 masks [37, 43, 73, 241, 373, 577, 631, 967, 1087, 1153]
+111111011010 22668 roots 19 masks [37, 43, 73, 241, 373, 577, 631, 967, 1153]
+17 closed side branches and 3 remaining paths partition the root

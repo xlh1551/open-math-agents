@@ -1,0 +1,3 @@
+'FiveSeedForest.phx_pow' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.phx_fermat' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.phx_orr' depends on axioms: [propext, Quot.sound]

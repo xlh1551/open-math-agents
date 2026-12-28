@@ -1,0 +1,10 @@
+Kernel checked Phlox53Power (23 constants)
+Kernel checked Phlox53Scan (23 constants)
+Kernel checked Phlox53Search (27 constants)
+Kernel checked Phlox53Pilot (50 constants)
+Kernel checked Phlox53Paths (21 constants)
+Kernel checked Phlox53Prefix (22 constants)
+Kernel checked Phlox53Exact (14 constants)
+Kernel checked Phlox53Complete (15 constants)
+Omitted 5 compiler-generated partial recursion helpers
+Kernel checked 195 constants including 145 theorem declarations
