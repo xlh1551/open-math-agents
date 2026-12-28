@@ -1,0 +1,12 @@
+keys paths joins references roots states scans full fast
+53 123 126 53 690 21876 3105 1240768 830899
+task 1283 roots states scans full fast
+637 21876 3105 1240768 830899
+task 1520 2631 roots 1994 previously excluded
+task 2453 remains with 2166 starting states
+Task 2453 prefix [37, 43, 73, 241, 373, 577, 607, 967, 1153, 1213, 1291, 1933, 2311, 3001, 4027, 4597, 4621, 5323] paid 30 rows after filtering 57
+Residual ratio 722064363267687683363052505714351181780723019479/722519931814043118033738018921874252014358102016 denominator bits 159 376 377
+Margins ppm 3.534684463182785 45.46520524821252
+Final relative margin 6.352747104407253e-22
+Scan {'calls': 9899, 'cut': 797, 'integers': 3831, 'terminal_under': 322}
+Closest relative margin 8.806390135872461e-18 at [6277, 6781, 7207, 8053, 16381, 115799329]

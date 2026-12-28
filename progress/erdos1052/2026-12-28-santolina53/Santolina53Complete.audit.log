@@ -1,0 +1,4 @@
+'FiveSeedForest.stl_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stl_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stl_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stl_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
