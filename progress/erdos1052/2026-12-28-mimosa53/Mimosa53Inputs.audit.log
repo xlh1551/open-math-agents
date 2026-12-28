@@ -1,0 +1,4 @@
+'FiveSeedForest.mmx_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mmx_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mmx_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mmx_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
