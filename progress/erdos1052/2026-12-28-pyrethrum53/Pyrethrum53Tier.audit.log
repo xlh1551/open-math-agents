@@ -1,0 +1,5 @@
+'FiveSeedForest.pyt_ratio' depends on axioms: [propext]
+'FiveSeedForest.pyt_grow' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pyt_radius' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pyt_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pyt_tier' depends on axioms: [propext, Classical.choice, Quot.sound]

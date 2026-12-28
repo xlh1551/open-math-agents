@@ -1,0 +1,7 @@
+'FiveSeedForest.pyt_clear' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pyt_last' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pyt_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pyt_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pyt_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pyt_done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pyt_block' depends on axioms: [propext, Classical.choice, Quot.sound]

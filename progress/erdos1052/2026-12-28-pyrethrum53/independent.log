@@ -1,0 +1,17 @@
+keys paths joins references roots states scans full fast
+5 14 12 4 181 2234 290 106256 69389
+cost roots_dropped roots_retained
+1 1 0
+2 224 0
+3 53 0
+4 11 0
+5 1 0
+Fermat checks dropped 1192
+children 2057
+children dropped 763
+gcd checks dropped 3512
+products 68732
+products dropped 26978
+roots dropped 290
+scans 290
+states 2234
