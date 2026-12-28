@@ -1,0 +1,3 @@
+'FiveSeedForest.ner_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ner_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ner_price' depends on axioms: [propext, Classical.choice, Quot.sound]

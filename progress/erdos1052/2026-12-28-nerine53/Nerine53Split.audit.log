@@ -1,0 +1,4 @@
+'FiveSeedForest.ner_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ner_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ner_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ner_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
