@@ -1,0 +1,2 @@
+'FiveSeedForest.oxs_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.oxs_all' depends on axioms: [propext, Classical.choice, Quot.sound]
