@@ -1,0 +1,5 @@
+'FiveSeedForest.qnc_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qnc_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qnc_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qnc_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.qnc_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
