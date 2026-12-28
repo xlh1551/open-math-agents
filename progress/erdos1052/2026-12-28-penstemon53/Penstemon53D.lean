@@ -1,0 +1,83 @@
+import Penstemon53C
+
+open scoped Nat BigOperators
+namespace FiveSeedForest
+
+set_option maxHeartbeats 240000000
+set_option maxRecDepth 48000
+set_option exponentiation.threshold 6200
+
+def psf08_k00061 : PnxKey :=
+  (5,867578,18,541273269357332502914214539172055591271287226368,541272775071023752429650386591226180761033825719,[867577, 18481, 14173, 8053, 3001, 2887, 2503, 1801, 1291, 1213, 1153])
+
+theorem psf08_t00061 : pnxDone true psf08_k00061 = true :=
+  by
+    apply pwl_done (pnx_cons psf08_t00054 (pnx_cons psf08_t00055 (pnx_nil true)))
+    decide +kernel
+
+def psf08_k00062 : PnxKey :=
+  (5,932102,18,450448641687510522138741980282718286432436224,450448194400133647065978596874131550718743931,[932101, 18481, 14173, 8053, 3001, 2887, 2503, 1801, 1213, 1153])
+
+theorem psf08_t00062 : pnxDone true psf08_k00062 = true :=
+  by
+    apply pwl_done (pnx_cons psf08_t00057 (pnx_cons psf08_t00058 (pnx_nil true)))
+    decide +kernel
+
+def psf08_k00063 : PnxKey :=
+  (5,746198,18,360608372999594774695406237586939116234211328,360608111306478182831212782539124704037997219,[746197, 18481, 14173, 8053, 3001, 2887, 2503, 1801, 1213, 1153])
+
+theorem psf08_t00063 : pnxDone true psf08_k00063 = true :=
+  by
+    apply pwl_done (pnx_cons psf08_t00050 (pnx_cons psf08_t00051 (pnx_nil true)))
+    decide +kernel
+
+def psf08_k00064 : PnxKey :=
+  (5,1083722,18,676123512657894039826661488958420125738822795264,676122739794600604246033873908071457628834640431,[1083721, 18481, 14173, 8053, 3001, 2887, 2503, 1801, 1291, 1213, 1153])
+
+theorem psf08_t00064 : pnxDone true psf08_k00064 = true :=
+  by
+    apply pwl_done (pnx_cons psf08_t00059 (pnx_cons psf08_t00060 (pnx_nil true)))
+    decide +kernel
+
+def psf08_k00065 : PnxKey :=
+  (5,666434,18,360608315159088340295271809120989928042266624,360608111306478182831212782539124704037997219,[666433, 18481, 14173, 8053, 3001, 2887, 2503, 1801, 1291, 1213])
+
+theorem psf08_t00065 : pnxDone true psf08_k00065 = true :=
+  by
+    apply pwl_done (pnx_cons psf08_t00046 (pnx_cons psf08_t00047 (pnx_cons psf08_t00048 (pnx_cons psf08_t00049 (pnx_nil true)))))
+    decide +kernel
+
+def psf08_k00067 : PnxKey :=
+  (5,612044,17,66132311954641036702437095849633378874687488,66132283388385272283924835552157817695549663,[612043, 18481, 14173, 8053, 3001, 2503, 1801, 1291, 1213, 1153])
+
+theorem psf08_t00067 : pnxDone true psf08_k00067 = true :=
+  by
+    apply pwl_done (pnx_nil true)
+    decide +kernel
+
+def psf08_k00068 : PnxKey :=
+  (5,963764,17,21212263652590543958590959675799892500938752,21212241841557540166541928384654394355176307,[963763, 18481, 8053, 3001, 2887, 2503, 1801, 1291, 1213, 1153])
+
+theorem psf08_t00068 : pnxDone true psf08_k00068 = true :=
+  by
+    apply pwl_done (pnx_nil true)
+    decide +kernel
+
+def psf08_k00069 : PnxKey :=
+  (3,68438,17,12846362049220865900308095839112593243716827742208,12846332056097411480674643604253357694947858168189,[68437, 57037, 46093, 14173, 9241, 8053, 3001, 2887, 2503, 1291, 1153])
+
+theorem psf08_t00069 : pnxDone true psf08_k00069 = true :=
+  by
+    apply pwl_done (pnx_nil true)
+    decide +kernel
+
+#print axioms psf08_t00061
+#print axioms psf08_t00062
+#print axioms psf08_t00063
+#print axioms psf08_t00064
+#print axioms psf08_t00065
+#print axioms psf08_t00067
+#print axioms psf08_t00068
+#print axioms psf08_t00069
+
+end FiveSeedForest

@@ -1,0 +1,3 @@
+'FiveSeedForest.pst_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pst_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pst_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
