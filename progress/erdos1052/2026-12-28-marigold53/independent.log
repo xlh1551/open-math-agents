@@ -1,0 +1,3 @@
+low 165 paths, 4950 states, 1477 takes, 3308 skips
+high 144 paths, 5328 states, 1365 takes, 3819 skips
+All supplied paths preserve inclusion, charges, prices and the three bounds

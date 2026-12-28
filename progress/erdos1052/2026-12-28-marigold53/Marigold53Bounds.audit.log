@@ -1,0 +1,6 @@
+'FiveSeedForest.mrg_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mrg_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mrg_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mrg_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mrg_joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mrg_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
