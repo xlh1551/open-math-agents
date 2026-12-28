@@ -1,0 +1,4 @@
+'FiveSeedForest.snn_low' does not depend on any axioms
+'FiveSeedForest.snn_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.snn_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.snn_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

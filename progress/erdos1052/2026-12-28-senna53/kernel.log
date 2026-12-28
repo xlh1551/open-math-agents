@@ -1,0 +1,11 @@
+Kernel checked Senna53A (10 constants)
+Kernel checked Senna53B (12 constants)
+Kernel checked Senna53C (10 constants)
+Kernel checked Senna53D (10 constants)
+Kernel checked Senna53E (8 constants)
+Kernel checked Senna53F (12 constants)
+Kernel checked Senna53Tail (13 constants)
+Kernel checked Senna53Bound (12 constants)
+Kernel checked Senna53Complete (8 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 95 constants including 89 theorem declarations

@@ -1,0 +1,4 @@
+'FiveSeedForest.snn_tests' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.snn_cover' does not depend on any axioms
+'FiveSeedForest.snn_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.snn_band' depends on axioms: [propext, Classical.choice, Quot.sound]
