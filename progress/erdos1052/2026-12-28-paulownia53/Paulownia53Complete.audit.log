@@ -1,0 +1,3 @@
+'FiveSeedForest.pwl_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pwl_done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pwl_block' depends on axioms: [propext, Classical.choice, Quot.sound]

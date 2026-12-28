@@ -1,0 +1,3 @@
+'FiveSeedForest.pwl_drop' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pwl_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.pwl_visit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FiveSeedForest.pwl_fuel' depends on axioms: [propext]
+'FiveSeedForest.pwl_clear' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pwl_oversize' depends on axioms: [propext]
+'FiveSeedForest.pwl_first' depends on axioms: [propext, Quot.sound]
