@@ -1,0 +1,8 @@
+'FiveSeedForest.rsx_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rsx_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rsx_rows' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.rsx_checks' depends on axioms: [propext]
+'FiveSeedForest.rsx_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rsx_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rsx_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.rsx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

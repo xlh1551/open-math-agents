@@ -1,0 +1,11 @@
+Kernel checked Rosemary53M001 (44 constants)
+Kernel checked Rosemary53M002 (58 constants)
+Kernel checked Rosemary53M003 (49 constants)
+Kernel checked Rosemary53M004 (38 constants)
+Kernel checked Rosemary53M005 (62 constants)
+Kernel checked Rosemary53M006 (55 constants)
+Kernel checked Rosemary53Paths (63 constants)
+Kernel checked Rosemary53Complete (31 constants)
+Kernel checked Rosemary53ThirtySix (33 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 433 constants including 417 theorem declarations

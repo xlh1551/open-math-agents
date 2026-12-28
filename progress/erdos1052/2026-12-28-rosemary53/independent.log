@@ -1,0 +1,12 @@
+keys paths joins references roots states scans full fast
+0 153 133 0 19391 29083 3910 578070 445330
+case A 29793 prior 491 new 19391
+remaining roots 852=1100 2565=8811
+common [37, 43, 73, 241, 373, 577, 607, 967, 1153, 1213, 1291, 1933, 2311, 3001, 4027, 4597, 4621]
+compatible mask [7, 31, 67, 127, 151, 157, 211, 271, 631, 1087, 1801, 2887, 3391, 8191]
+denominator cap bits 374
+852 strict margin in parts per million 41.588341
+2565 strict margin in parts per million 41.076065
+required width 4.725502699e-11 rounded width 1e-10
+852 33 candidates 627 visits {'split': 313, 'over': 68, 'under': 246}
+2565 37 candidates 1845 visits {'split': 922, 'over': 197, 'under': 726}
