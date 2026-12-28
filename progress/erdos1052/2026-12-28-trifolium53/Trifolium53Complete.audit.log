@@ -1,0 +1,6 @@
+'FiveSeedForest.trfA_root' depends on axioms: [propext]
+'FiveSeedForest.trf_test_A' depends on axioms: [propext]
+'FiveSeedForest.trf_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trf_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trf_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trf_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
