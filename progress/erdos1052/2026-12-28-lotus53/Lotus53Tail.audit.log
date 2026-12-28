@@ -1,0 +1,4 @@
+'FiveSeedForest.lot_tail_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

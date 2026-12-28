@@ -1,0 +1,5 @@
+'FiveSeedForest.lot_free_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_series' depends on axioms: [propext, Classical.choice, Quot.sound]

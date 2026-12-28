@@ -1,0 +1,6 @@
+'FiveSeedForest.lot_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

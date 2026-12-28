@@ -1,0 +1,5 @@
+'FiveSeedForest.lot_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_avail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lot_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
