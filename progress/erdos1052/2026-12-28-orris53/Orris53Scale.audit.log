@@ -1,0 +1,5 @@
+'FiveSeedForest.orr_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.orr_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.orr_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.orr_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.orr_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

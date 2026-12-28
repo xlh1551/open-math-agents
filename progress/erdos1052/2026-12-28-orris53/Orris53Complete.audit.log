@@ -1,0 +1,3 @@
+'FiveSeedForest.orr_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.orr_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.orr_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
