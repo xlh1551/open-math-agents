@@ -1,0 +1,4 @@
+'FiveSeedForest.prl_guard' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.prl_suffix' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.prl_scan' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.prl_gen' depends on axioms: [propext, Quot.sound]
