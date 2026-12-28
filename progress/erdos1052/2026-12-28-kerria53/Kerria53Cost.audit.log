@@ -1,0 +1,7 @@
+'FiveSeedForest.kdn_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]

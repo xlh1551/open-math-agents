@@ -1,0 +1,11 @@
+low 58000 rows 50 baseline / fixed / variable [25, 0, 0]
+Unresolved continuations 0
+high 58000 rows 74 baseline / fixed / variable [22607, 446, 150]
+candidates 15 4470
+candidates 16 50
+empty 14 2693
+nodes 13 1914
+nodes 14 2693
+nodes 15 62
+nodes 16 1
+Unresolved continuations 0

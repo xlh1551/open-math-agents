@@ -1,0 +1,6 @@
+'FiveSeedForest.kdn_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]

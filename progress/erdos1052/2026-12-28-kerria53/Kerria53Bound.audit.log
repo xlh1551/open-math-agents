@@ -1,0 +1,4 @@
+'FiveSeedForest.kdn_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_thresholds' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+'FiveSeedForest.kdn_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.kdn_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
