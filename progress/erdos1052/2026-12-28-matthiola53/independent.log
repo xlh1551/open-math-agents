@@ -1,0 +1,11 @@
+low 1820 vectors, 1065 admissible, 8 free sets each
+  outside, binary and joint cuts 20437 50512 8483
+  splits, takes, unaffordable 142272 71115 71157
+  leaves failing price tests, failing exact payment, covered 21 17 165
+  groups 11 indispensable masks 66
+high 1820 vectors, 1065 admissible, 16 free sets each
+  outside, binary and joint cuts 62900 178454 36011
+  splits, takes, unaffordable 615522 260481 355041
+  leaves failing price tests, failing exact payment, covered 12 0 144
+  groups 11 indispensable masks 56
+All surviving assignments agree exactly with both archived lists

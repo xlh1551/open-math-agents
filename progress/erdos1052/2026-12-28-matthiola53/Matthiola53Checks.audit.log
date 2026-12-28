@@ -1,0 +1,3 @@
+'FiveSeedForest.mtt_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mtt_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.mtt_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
