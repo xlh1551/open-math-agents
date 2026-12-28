@@ -1,0 +1,5 @@
+'FiveSeedForest.sccx_root' depends on axioms: [propext]
+'FiveSeedForest.sccx_test' depends on axioms: [propext]
+'FiveSeedForest.sccx_unique' does not depend on any axioms
+'FiveSeedForest.sccx_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sccx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
