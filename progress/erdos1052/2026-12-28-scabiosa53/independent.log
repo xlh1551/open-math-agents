@@ -1,0 +1,10 @@
+keys paths joins references roots states scans full fast
+110 121 110 110 1191 29104 4844 2069986 1388603
+original 1083 excluded 1081 task 2084 2
+uncut states scans full fast
+29104 4844 2069986 1388603
+below 12721 prefix [37, 43, 73, 241, 373, 577, 607, 967, 1153, 1213, 1291, 1933, 2311, 3001, 4027, 4597, 4621, 5323, 6277, 8053, 9157, 9241, 12553] cost 35 upper 42
+Closest ordered pair 21487 273817 relative margin 8.45340858275757e-12
+Denominator bits 164 eligible first factors 57 integer tests 31
+Closest pair 52201 32222 relative margin 8.397936820368589e-12
+Transfer margin 2.9646153059237203e-21

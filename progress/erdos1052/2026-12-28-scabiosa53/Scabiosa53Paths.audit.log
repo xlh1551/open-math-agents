@@ -1,0 +1,5 @@
+'FiveSeedForest.psf13_t02258_batch' depends on axioms: [propext]
+'FiveSeedForest.psf13_t02258' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.psf13_t02260' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.psf13_t02259' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.psf13_t02261' depends on axioms: [propext, Classical.choice, Quot.sound]
