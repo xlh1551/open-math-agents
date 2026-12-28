@@ -1,0 +1,6 @@
+'FiveSeedForest.swx_test_L39' depends on axioms: [propext]
+'FiveSeedForest.swx_test_H20' depends on axioms: [propext]
+'FiveSeedForest.swx_test_H24' depends on axioms: [propext]
+'FiveSeedForest.swx_test_H37' depends on axioms: [propext]
+'FiveSeedForest.swx_test_H49' depends on axioms: [propext]
+'FiveSeedForest.swx_test_H66' depends on axioms: [propext]

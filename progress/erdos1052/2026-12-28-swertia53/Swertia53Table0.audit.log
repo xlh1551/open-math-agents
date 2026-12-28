@@ -1,0 +1,4 @@
+'FiveSeedForest.swx_ready_L39' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.swx_ready_H20' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.swx_ready_H24' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.swx_ready_H37' depends on axioms: [propext, Quot.sound]
