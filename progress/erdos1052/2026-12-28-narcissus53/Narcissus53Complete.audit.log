@@ -1,0 +1,3 @@
+'FiveSeedForest.nrx_sorted' depends on axioms: [propext]
+'FiveSeedForest.nrx_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nrx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

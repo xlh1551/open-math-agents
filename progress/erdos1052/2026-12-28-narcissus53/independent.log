@@ -1,0 +1,24 @@
+low (0, 2, 2, 4, 4) rows 47 nodes 137 leaves 0 with multiplicities 0
+low (0, 2, 4, 2, 4) rows 44 nodes 963 leaves 26 with multiplicities 66
+low (0, 2, 5, 2, 3) rows 46 nodes 219 leaves 0 with multiplicities 0
+low (0, 3, 1, 2, 6) rows 64 nodes 3240 leaves 7 with multiplicities 14
+low (0, 5, 1, 3, 3) rows 62 nodes 3516 leaves 64 with multiplicities 216
+low (1, 2, 3, 4, 2) rows 34 nodes 256 leaves 6 with multiplicities 6
+low (1, 2, 6, 2, 1) rows 27 nodes 98 leaves 6 with multiplicities 6
+low (1, 3, 2, 2, 4) rows 45 nodes 14823 leaves 1444 with multiplicities 1444
+low (1, 3, 3, 2, 3) rows 55 nodes 6633 leaves 363 with multiplicities 612
+low (1, 5, 2, 3, 1) rows 47 nodes 1173 leaves 36 with multiplicities 36
+low (2, 4, 2, 2, 2) rows 32 nodes 337 leaves 20 with multiplicities 20
+high (0, 4, 2, 3, 3) rows 41 nodes 12030 leaves 925 with multiplicities 925
+high (0, 4, 3, 3, 2) rows 59 nodes 717620 leaves 62833 with multiplicities 187936
+high (0, 5, 2, 1, 4) rows 69 nodes 10284 leaves 20 with multiplicities 80
+high (0, 7, 1, 2, 2) rows 49 nodes 1018 leaves 14 with multiplicities 14
+high (0, 7, 2, 2, 1) rows 58 nodes 3052 leaves 21 with multiplicities 21
+high (1, 2, 2, 4, 3) rows 57 nodes 60705 leaves 3427 with multiplicities 9551
+high (1, 2, 3, 4, 2) rows 50 nodes 1170 leaves 20 with multiplicities 80
+high (1, 2, 5, 2, 2) rows 61 nodes 50701 leaves 2318 with multiplicities 2567
+high (1, 3, 2, 2, 4) rows 66 nodes 7789 leaves 47 with multiplicities 138
+high (1, 5, 3, 1, 2) rows 38 nodes 5180 leaves 418 with multiplicities 418
+high (2, 1, 2, 3, 4) rows 53 nodes 668 leaves 15 with multiplicities 15
+Exact prefix counts agree in all groups: 901612 72030 204165
+The adaptive continuation counts come from the separate numerical trial.
