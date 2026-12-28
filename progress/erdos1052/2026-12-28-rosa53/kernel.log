@@ -1,0 +1,13 @@
+Kernel checked Rosa53M001 (41 constants)
+Kernel checked Rosa53M002 (48 constants)
+Kernel checked Rosa53M003 (55 constants)
+Kernel checked Rosa53M004 (67 constants)
+Kernel checked Rosa53M005 (65 constants)
+Kernel checked Rosa53M006 (30 constants)
+Kernel checked Rosa53M007 (33 constants)
+Kernel checked Rosa53M008 (31 constants)
+Kernel checked Rosa53M009 (53 constants)
+Kernel checked Rosa53Root (54 constants)
+Kernel checked Rosa53Complete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 480 constants including 430 theorem declarations
