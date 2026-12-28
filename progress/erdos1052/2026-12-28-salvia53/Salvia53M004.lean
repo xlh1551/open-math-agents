@@ -1,0 +1,116 @@
+import Salvia53M003
+
+open scoped Nat BigOperators
+namespace FiveSeedForest
+
+set_option maxHeartbeats 240000000
+set_option maxRecDepth 48000
+set_option exponentiation.threshold 6200
+
+theorem psf13_t00503 : pnxPiece false (ppvVector false) (ppvMasks false) [false,false,false,false,false,false,true,false,false,false,false,false,false,false,false,false,false,true,false,true,false,false,false,false,true,false,false,false,false,false,true,true,true,false,true,false,false,true,false,true,true,false,false,true,true,true,false,true,false,true,true,true,true,true,true,true] = true :=
+  by
+    apply pyt_block (pnx_nil false)
+    decide +kernel
+
+def psf13_k00492 : PnxKey :=
+  (5,73454,17,40931109114022593334142937665750202647943565017088,40930904691347684464356835840452353353999828021541,[73453, 9241, 9157, 8053, 6277, 4597, 3343, 3001, 1291, 1213, 1153, 373])
+
+theorem psf13_t00492 : pnxDone false psf13_k00492 = true :=
+  by
+    apply pyt_done (pnx_cons psf13_t00490 (pnx_nil false))
+    decide +kernel
+
+def psf13_k00493 : PnxKey :=
+  (5,127034,17,40931344145868157030729662874455674006111002820608,40930904691347684464356835840452353353999828021541,[127033, 9241, 9157, 8053, 6277, 4597, 3001, 1933, 1291, 1213, 1153, 373])
+
+theorem psf13_t00493 : pnxDone false psf13_k00493 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k00494 : PnxKey :=
+  (4,561374,16,6697956148886976258051066166174171006277748344945024958464,6697954568693479277890958546843095978524629291355368462861,[561373, 22153, 12553, 9157, 8053, 4621, 4597, 3343, 3001, 1933, 1291, 1213, 1153, 373])
+
+theorem psf13_t00494 : pnxDone false psf13_k00494 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k00495 : PnxKey :=
+  (4,932102,16,8614449129730468660775533608895924753750840618828955648,8614440994055107715421932741489123643942865804897583483,[932101, 22153, 12553, 9157, 8053, 4621, 4597, 3343, 3001, 1933, 1213, 1153, 373])
+
+theorem psf13_t00495 : pnxDone false psf13_k00495 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k00496 : PnxKey :=
+  (4,746198,16,6896330008504965152129137134663853341509789193712173056,6896325338731097312346090200250295659555369023865378467,[746197, 22153, 12553, 9157, 8053, 4621, 4597, 3343, 3001, 1933, 1213, 1153, 373])
+
+theorem psf13_t00496 : pnxDone false psf13_k00496 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k00497 : PnxKey :=
+  (4,867578,16,10351393283579574010561907735589151525123990779503770075136,10351384333435377065831481390575693784992608904821933078967,[867577, 22153, 12553, 9157, 8053, 4621, 4597, 3343, 3001, 1933, 1291, 1213, 1153, 373])
+
+theorem psf13_t00497 : pnxDone false psf13_k00497 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k00498 : PnxKey :=
+  (5,22154,17,23862765572576437620088839919889880725570158682177536,23862717435055700042720035294983722005381899736558403,[22153, 12553, 9157, 8053, 4621, 4597, 3343, 3001, 1933, 1291, 1213, 1153, 373])
+
+theorem psf13_t00498 : pnxDone false psf13_k00498 = true :=
+  by
+    apply pyt_done (pnx_cons psf13_t00494 (pnx_cons psf13_t00495 (pnx_cons psf13_t00496 (pnx_cons psf13_t00497 (pnx_nil false)))))
+    decide +kernel
+
+def psf13_k00499 : PnxKey :=
+  (5,666434,16,11829033309002273521568232891501303521707611543044096,11829031455799480810199125557890730119305950298225349,[666433, 18313, 14173, 8053, 6277, 4621, 4597, 3343, 3001, 1933, 1291, 1213])
+
+theorem psf13_t00499 : pnxDone false psf13_k00499 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k00500 : PnxKey :=
+  (5,746198,16,11829035206344205085832180499347155228416195545792512,11829031455799480810199125557890730119305950298225349,[746197, 18313, 14173, 8053, 6277, 4621, 4597, 3343, 3001, 1933, 1213, 1153])
+
+theorem psf13_t00500 : pnxDone false psf13_k00500 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k00501 : PnxKey :=
+  (5,867578,16,17755385173732810454524172743199181981514662011230748672,17755376215155020696108887462393985909078231397636248849,[867577, 18313, 14173, 8053, 6277, 4621, 4597, 3343, 3001, 1933, 1291, 1213, 1153])
+
+theorem psf13_t00501 : pnxDone false psf13_k00501 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k00502 : PnxKey :=
+  (5,1083722,16,22178877236098807458689420085401711543977135204682694656,22178860946958347651540859425343352640751700811580227801,[1083721, 18313, 14173, 8053, 6277, 4621, 4597, 3343, 3001, 1933, 1291, 1213, 1153])
+
+theorem psf13_t00502 : pnxDone false psf13_k00502 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+#print axioms psf13_t00503
+#print axioms psf13_t00492
+#print axioms psf13_t00493
+#print axioms psf13_t00494
+#print axioms psf13_t00495
+#print axioms psf13_t00496
+#print axioms psf13_t00497
+#print axioms psf13_t00498
+#print axioms psf13_t00499
+#print axioms psf13_t00500
+#print axioms psf13_t00501
+#print axioms psf13_t00502
+
+end FiveSeedForest

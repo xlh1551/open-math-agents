@@ -1,0 +1,23 @@
+keys paths joins references roots states scans full fast
+88 169 177 88 1188 24054 3729 1711782 1115627
+task 852 roots states scans full fast
+1100 24054 3729 1711782 1115627
+task 976 7753 roots 6653 previously excluded
+task 2565 remains with 8811 starting states
+Small comparison margin ppm 2.7799679011354246
+Seventh-prime comparison margin 1.2705494208814505e-21
+Residual denominator 542941898789436872465705819216136954359840768
+Bits at the three cutoffs [377, 375, 212]
+1 primes at least 2^82304
+2 primes at least 2^43427
+3 primes at least 2^22979
+4 primes at least 2^12196
+5 primes at least 2^6491
+6 primes at least 2^3464
+7 primes at least 2^1850
+8 primes at least 2^986
+9 primes at least 2^520
+10 primes at least 2^267
+11 primes at least 2^127
+12 primes at least 2^49
+13 primes at least 2^16
