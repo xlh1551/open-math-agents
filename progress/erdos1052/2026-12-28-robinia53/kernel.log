@@ -1,0 +1,10 @@
+Kernel checked Robinia53M001 (47 constants)
+Kernel checked Robinia53M002 (55 constants)
+Kernel checked Robinia53M003 (55 constants)
+Kernel checked Robinia53M004 (72 constants)
+Kernel checked Robinia53M005 (74 constants)
+Kernel checked Robinia53M006 (51 constants)
+Kernel checked Robinia53Paths (58 constants)
+Kernel checked Robinia53Complete (18 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 430 constants including 422 theorem declarations
