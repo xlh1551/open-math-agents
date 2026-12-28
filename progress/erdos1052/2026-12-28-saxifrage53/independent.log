@@ -1,0 +1,6 @@
+keys paths joins references roots states scans full fast
+32 78 75 32 949 17201 2908 953567 656527
+original 2166 excluded 1083 new 917 prior 166 task 2263 1083
+uncut states scans full fast
+17742 3049 979635 677520
+below 7207 prefix [37, 43, 73, 241, 373, 577, 607, 967, 1153, 1213, 1291, 1933, 2311, 3001, 4027, 4597, 4621, 5323, 6277] cost 31 upper 42

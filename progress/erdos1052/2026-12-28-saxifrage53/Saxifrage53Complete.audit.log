@@ -1,0 +1,7 @@
+'FiveSeedForest.sxf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sxf_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sxf_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sxf_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sxf_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sxf_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sxf_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
