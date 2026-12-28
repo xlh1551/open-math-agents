@@ -1,0 +1,7 @@
+'FiveSeedForest.lvd_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

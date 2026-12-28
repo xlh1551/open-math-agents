@@ -1,0 +1,6 @@
+'FiveSeedForest.lvd_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.lvd_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
