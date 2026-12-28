@@ -1,0 +1,2 @@
+'FiveSeedForest.teu_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.teu_absent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+Lotus keys 40
+residue 3 mod 8 43 candidates (index, remainder) []
+residue 3 mod 8 67 candidates (index, remainder) []
+residue 3 mod 8 211 candidates (index, remainder) []
+residue 3 mod 8 1291 candidates (index, remainder) [(43, 1040)]
+residue 3 mod 8 4027 candidates (index, remainder) [(61, 1855)]
+residue 3 mod 8 5323 candidates (index, remainder) []
+residue 3 mod 8 16747 candidates (index, remainder) [(2791, 14459)]
+Low all groups 53 masks 1045 passing the supplier test 654
+Excluded vectors 4 sgoLow03 sgoLow09 sgoLow30 sgoLow35
+High all groups 89 masks 1313 passing the supplier test 738
+Excluded vectors 12 sgoHigh03 sgoHigh11 sgoHigh14 sgoHigh15 sgoHigh18 sgoHigh27 sgoHigh31 sgoHigh32 sgoHigh40 sgoHigh60 sgoHigh67 sgoHigh69
+Finite supplier checks complete

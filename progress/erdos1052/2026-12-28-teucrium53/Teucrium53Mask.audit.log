@@ -1,0 +1,2 @@
+'FiveSeedForest.teu_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.teu_select' depends on axioms: [propext, Classical.choice, Quot.sound]

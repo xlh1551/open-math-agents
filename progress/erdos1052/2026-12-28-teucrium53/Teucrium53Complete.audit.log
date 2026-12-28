@@ -1,0 +1,3 @@
+'FiveSeedForest.teu_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.teu_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.teu_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
