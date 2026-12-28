@@ -1,0 +1,8 @@
+'FiveSeedForest.stlr_root' depends on axioms: [propext]
+'FiveSeedForest.stlr_test' depends on axioms: [propext]
+'FiveSeedForest.stlr_unique' does not depend on any axioms
+'FiveSeedForest.stlr_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stlr_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stlr_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.stlr_remaining' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stlr_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+Group 77 (3, 3, 2, 3, 2) masks 19 filter pnxFermat fuel 3
+Rows, visits, leaves, states, scans, products
+73 126433 5195 7751 794 140597
+52 paths, 11 batches, peak estimated work 47433
+Remaining charge-three pairs [((3, 3, 3, 3, 1), 59), ((3, 3, 4, 1, 2), 58)]

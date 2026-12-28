@@ -1,0 +1,3 @@
+'FiveSeedForest.stlr_ready' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.stlr_join' depends on axioms: [propext]
+'FiveSeedForest.stlr_bin_00' depends on axioms: [propext]
