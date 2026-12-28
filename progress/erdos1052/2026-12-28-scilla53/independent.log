@@ -1,0 +1,7 @@
+tree 4027 keys 720 path leaves 1654 joins 1653
+task 2084 288 tasks including previous key 1916
+keys paths joins references roots states scans full fast
+286 1 53 287 288 16101 2104 3135473 1885061
+task 2084 uncut roots states scans full fast
+2 16353 2131 3168807 1905373
+Direct and split traversals agree. All 4027 task IDs accounted for.

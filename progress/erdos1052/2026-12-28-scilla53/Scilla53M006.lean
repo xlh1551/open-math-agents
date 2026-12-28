@@ -1,0 +1,74 @@
+import Scilla53M005
+
+open scoped Nat BigOperators
+namespace FiveSeedForest
+
+set_option maxHeartbeats 240000000
+set_option maxRecDepth 48000
+set_option exponentiation.threshold 6200
+
+def psf13_k01775 : PnxKey :=
+  (2,18735482,15,65566528439201054640732342248972214491938295271232811249664262144,65566528332184936675898795771812164457502091481953337918382799149,[18735481, 10677061, 203977, 22153, 12553, 9241, 8053, 5323, 4597, 3001, 1933, 1213, 1153, 373])
+
+theorem psf13_t01775 : pnxDone false psf13_k01775 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k01776 : PnxKey :=
+  (2,18735482,15,315911455704383232493713518619184788056634237678734605851833663488,315911454691436513074785106900549519658873713503956991788571668627,[18735481, 10859593, 203977, 22153, 12553, 9241, 9157, 8053, 5323, 4597, 3001, 1213, 1153, 373])
+
+theorem psf13_t01776 : pnxDone false psf13_k01776 = true :=
+  by
+    apply pyt_done (pnx_nil false)
+    decide +kernel
+
+def psf13_k01777 : PnxKey :=
+  (3,6901598,16,41428425152929922301878725685663470033433184642243193808617472,41428424996679450152409200014235570532110955609219155205963017,[6901597, 203977, 22153, 12553, 9241, 9157, 8053, 5323, 4597, 3001, 1933, 1213, 1153, 373])
+
+theorem psf13_t01777 : pnxDone false psf13_k01777 = true :=
+  by
+    apply pyt_done (pnx_cons psf13_t01713 (pnx_cons psf13_t01714 (pnx_cons psf13_t01715 (pnx_cons psf13_t01716 (pnx_cons psf13_t01717 (pnx_cons psf13_t01718 (pnx_cons psf13_t01719 (pnx_cons psf13_t01720 (pnx_cons psf13_t01721 (pnx_cons psf13_t01722 (pnx_cons psf13_t01723 (pnx_cons psf13_t01724 (pnx_cons psf13_t01725 (pnx_cons psf13_t01726 (pnx_cons psf13_t01727 (pnx_cons psf13_t01728 (pnx_cons psf13_t01729 (pnx_cons psf13_t01730 (pnx_cons psf13_t01731 (pnx_cons psf13_t01732 (pnx_cons psf13_t01733 (pnx_cons psf13_t01734 (pnx_cons psf13_t01735 (pnx_nil false))))))))))))))))))))))))
+    decide +kernel
+
+def psf13_k01778 : PnxKey :=
+  (3,8432618,16,50618725235307779143218833866315641681616478211973094668500992,50618723712776239877389057346667123803697118010568337091583347,[8432617, 203977, 22153, 12553, 9241, 9157, 8053, 5323, 4597, 3001, 1933, 1213, 1153, 373])
+
+theorem psf13_t01778 : pnxDone false psf13_k01778 = true :=
+  by
+    apply pyt_done (pnx_cons psf13_t01741 (pnx_cons psf13_t01742 (pnx_cons psf13_t01743 (pnx_cons psf13_t01744 (pnx_cons psf13_t01745 (pnx_cons psf13_t01746 (pnx_cons psf13_t01747 (pnx_cons psf13_t01748 (pnx_nil false)))))))))
+    decide +kernel
+
+def psf13_k01779 : PnxKey :=
+  (3,8263442,16,132984470082771501987443624530038836077487537350719246958592,132984466405669605600974356535308899412626772896167114403491,[8263441, 203977, 22153, 12553, 9241, 9157, 8053, 5323, 4597, 3001, 1933, 1213, 1153])
+
+theorem psf13_t01779 : pnxDone false psf13_k01779 = true :=
+  by
+    apply pyt_done (pnx_cons psf13_t01736 (pnx_cons psf13_t01737 (pnx_cons psf13_t01738 (pnx_cons psf13_t01739 (pnx_cons psf13_t01740 (pnx_nil false))))))
+    decide +kernel
+
+def psf13_k01780 : PnxKey :=
+  (3,8538794,16,51256071123373611939646135486274182377961078137551886554759168,51256069506090692167913976245262996228723526796296577569100051,[8538793, 203977, 22153, 12553, 9241, 9157, 8053, 5323, 4597, 3001, 1933, 1213, 1153, 373])
+
+theorem psf13_t01780 : pnxDone false psf13_k01780 = true :=
+  by
+    apply pyt_done (pnx_cons psf13_t01757 (pnx_cons psf13_t01758 (pnx_cons psf13_t01759 (pnx_cons psf13_t01760 (pnx_cons psf13_t01761 (pnx_cons psf13_t01762 (pnx_cons psf13_t01763 (pnx_cons psf13_t01764 (pnx_nil false)))))))))
+    decide +kernel
+
+def psf13_k01781 : PnxKey :=
+  (3,8462498,16,50798086815470971238958433892728024856785788091572008750415872,50798085266274543019727105273600184646635155745249996086725367,[8462497, 203977, 22153, 12553, 9241, 9157, 8053, 5323, 4597, 3001, 1933, 1213, 1153, 373])
+
+theorem psf13_t01781 : pnxDone false psf13_k01781 = true :=
+  by
+    apply pyt_done (pnx_cons psf13_t01749 (pnx_cons psf13_t01750 (pnx_cons psf13_t01751 (pnx_cons psf13_t01752 (pnx_cons psf13_t01753 (pnx_cons psf13_t01754 (pnx_cons psf13_t01755 (pnx_cons psf13_t01756 (pnx_nil false)))))))))
+    decide +kernel
+
+#print axioms psf13_t01775
+#print axioms psf13_t01776
+#print axioms psf13_t01777
+#print axioms psf13_t01778
+#print axioms psf13_t01779
+#print axioms psf13_t01780
+#print axioms psf13_t01781
+
+end FiveSeedForest

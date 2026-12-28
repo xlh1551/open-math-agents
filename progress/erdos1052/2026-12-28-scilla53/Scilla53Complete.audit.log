@@ -1,0 +1,3 @@
+'FiveSeedForest.scl_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.scl_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.scl_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
