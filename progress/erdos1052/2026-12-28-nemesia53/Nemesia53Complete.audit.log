@@ -1,0 +1,8 @@
+'FiveSeedForest.nmx_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_root' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'FiveSeedForest.nmx_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.nmx_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
