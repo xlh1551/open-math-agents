@@ -1,0 +1,2 @@
+'FiveSeedForest.trx_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trx_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]

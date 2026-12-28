@@ -1,0 +1,4 @@
+'FiveSeedForest.trx_spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trx_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trx_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.trx_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
