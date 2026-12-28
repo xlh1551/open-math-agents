@@ -1,0 +1,5 @@
+'FiveSeedForest.sgo_00' depends on axioms: [propext]
+'FiveSeedForest.sgo_01' depends on axioms: [propext]
+'FiveSeedForest.sgo_02' depends on axioms: [propext]
+'FiveSeedForest.sgo_03' depends on axioms: [propext]
+'FiveSeedForest.sgo_04' depends on axioms: [propext]

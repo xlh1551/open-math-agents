@@ -1,0 +1,4 @@
+'FiveSeedForest.sgo_cover' does not depend on any axioms
+'FiveSeedForest.sgo_tests' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sgo_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgo_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]

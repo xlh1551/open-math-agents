@@ -1,0 +1,6 @@
+Low 2380 vectors, 1392 admissible, 323404 splits, 3954 assignments, 53 groups, 1045 minimal masks
+Low dyadic indices from 57 to 73
+Low branch 33 intervals covering all 560 affordable triples, largest interval 15425 splits
+High 2380 vectors, 1392 admissible, 1435057 splits, 3812 assignments, 89 groups, 1313 minimal masks
+High dyadic indices from 54 to 73
+High table checked arithmetically. No high interval decisions in this package.

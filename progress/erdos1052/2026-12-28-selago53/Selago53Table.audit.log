@@ -1,0 +1,4 @@
+'FiveSeedForest.sgo_group' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.sgo_bounds' depends on axioms: [propext]
+'FiveSeedForest.sgo_low_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sgo_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

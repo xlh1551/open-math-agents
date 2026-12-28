@@ -1,0 +1,13 @@
+Kernel checked Selago53Low (56 constants)
+Kernel checked Selago53High (92 constants)
+Kernel checked Selago53Table (9 constants)
+Kernel checked Selago53A (10 constants)
+Kernel checked Selago53B (10 constants)
+Kernel checked Selago53C (8 constants)
+Kernel checked Selago53D (6 constants)
+Kernel checked Selago53E (8 constants)
+Kernel checked Selago53F (8 constants)
+Kernel checked Selago53G (16 constants)
+Kernel checked Selago53Complete (8 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 231 constants including 84 theorem declarations
