@@ -1,0 +1,5 @@
+'FiveSeedForest.pnx_block' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pnx_join' depends on axioms: [propext]
+'FiveSeedForest.pnx_root' depends on axioms: [propext]
+'FiveSeedForest.pnx_example' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pnx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

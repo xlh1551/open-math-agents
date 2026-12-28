@@ -1,0 +1,4 @@
+'FiveSeedForest.pnx_nil' depends on axioms: [propext]
+'FiveSeedForest.pnx_cons' depends on axioms: [propext]
+'FiveSeedForest.pnx_run' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.pnx_done' depends on axioms: [propext, Quot.sound]

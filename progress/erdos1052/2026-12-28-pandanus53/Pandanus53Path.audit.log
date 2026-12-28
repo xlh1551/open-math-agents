@@ -1,0 +1,3 @@
+'FiveSeedForest.pnx_step' depends on axioms: [propext]
+'FiveSeedForest.pnx_part' depends on axioms: [propext]
+'FiveSeedForest.pnx_start' depends on axioms: [propext]
