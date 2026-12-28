@@ -1,0 +1,2 @@
+'FiveSeedForest.thlA_test' depends on axioms: [propext]
+'FiveSeedForest.thlB_test' depends on axioms: [propext]

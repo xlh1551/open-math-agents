@@ -1,0 +1,5 @@
+'FiveSeedForest.thl_ready_A' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.thl_ready_B' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.thl_ready_C' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.thl_ready_D' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.thl_ready' depends on axioms: [propext, Quot.sound]

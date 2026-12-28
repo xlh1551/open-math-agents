@@ -1,0 +1,7 @@
+'FiveSeedForest.thlC_root' depends on axioms: [propext]
+'FiveSeedForest.thlC_test' depends on axioms: [propext]
+'FiveSeedForest.thlD_root' depends on axioms: [propext]
+'FiveSeedForest.thlD_test' depends on axioms: [propext]
+'FiveSeedForest.thl_checks' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.thl_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.thl_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

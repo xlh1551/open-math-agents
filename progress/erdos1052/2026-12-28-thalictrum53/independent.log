@@ -1,0 +1,8 @@
+Plain fuel 3. Rows visits leaves states scans products
+A sgoHigh38 [2] (1, 3, 6, 2, 1) 42 431 6 6 0 0
+B sgoHigh54 [1, 6] (1, 7, 2, 1, 2) 61 3198 10 10 0 0
+C sgoHigh54 [5] (1, 7, 2, 1, 2) 50 24095 1982 2983 253 41207
+24 paths, 4 batches, peak estimated work 45000
+D sgoHigh54 [7] (1, 7, 2, 1, 2) 53 42019 2694 3660 220 32587
+26 paths, 4 batches, peak estimated work 44934
+All five passing masks accounted for

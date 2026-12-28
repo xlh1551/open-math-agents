@@ -1,0 +1,14 @@
+Kernel checked Thalictrum53Rows (7 constants)
+Kernel checked Thalictrum53Table (11 constants)
+Kernel checked Thalictrum53Direct (4 constants)
+Kernel checked Thalictrum53CPart00 (5 constants)
+Kernel checked Thalictrum53CPart01 (2 constants)
+Kernel checked Thalictrum53CPart02 (2 constants)
+Kernel checked Thalictrum53CPart03 (2 constants)
+Kernel checked Thalictrum53DPart00 (5 constants)
+Kernel checked Thalictrum53DPart01 (2 constants)
+Kernel checked Thalictrum53DPart02 (2 constants)
+Kernel checked Thalictrum53DPart03 (2 constants)
+Kernel checked Thalictrum53Complete (9 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 53 constants including 44 theorem declarations
