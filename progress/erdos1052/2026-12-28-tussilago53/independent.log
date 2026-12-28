@@ -1,0 +1,7 @@
+Tussilago53 3 modules, 18 theorems
+Synthetic ordinary graph, no claim of a perfect number
+Roots [43, 883, 6571, 22153, 39877, 131071] edges [(13, 7), (883, 13), (6571, 31), (39877, 127), (39877, 157)]
+Selected [7, 31, 43, 127, 157] unselected terminals [22153, 131071]
+All 64 root subsets checked, 128 prices and exact balances
+Sample spare labels [(883, 17), (6571, 53)]
+Sample prime quotients and orders [(43, 7), (2731, 13), (174763, 19), (715827883, 31)]

@@ -1,0 +1,5 @@
+'FiveSeedForest.tus_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_prime_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

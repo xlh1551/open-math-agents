@@ -1,0 +1,7 @@
+'FiveSeedForest.tus_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

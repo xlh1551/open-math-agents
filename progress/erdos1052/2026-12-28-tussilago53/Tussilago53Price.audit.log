@@ -1,0 +1,6 @@
+'FiveSeedForest.tus_terminals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tus_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
