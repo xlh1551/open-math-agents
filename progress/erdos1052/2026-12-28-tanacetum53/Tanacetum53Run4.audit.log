@@ -1,0 +1,4 @@
+'FiveSeedForest.tcx_test_L43' depends on axioms: [propext]
+'FiveSeedForest.tcx_test_L46' depends on axioms: [propext]
+'FiveSeedForest.tcx_test_H48' depends on axioms: [propext]
+'FiveSeedForest.tcx_test_H61' depends on axioms: [propext]

@@ -1,0 +1,13 @@
+Kernel checked Tanacetum53Rows (23 constants)
+Kernel checked Tanacetum53Table0 (8 constants)
+Kernel checked Tanacetum53Table1 (10 constants)
+Kernel checked Tanacetum53Table2 (8 constants)
+Kernel checked Tanacetum53Table3 (8 constants)
+Kernel checked Tanacetum53Run0 (8 constants)
+Kernel checked Tanacetum53Run1 (10 constants)
+Kernel checked Tanacetum53Run2 (6 constants)
+Kernel checked Tanacetum53Run3 (2 constants)
+Kernel checked Tanacetum53Run4 (8 constants)
+Kernel checked Tanacetum53Complete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 97 constants including 77 theorem declarations
