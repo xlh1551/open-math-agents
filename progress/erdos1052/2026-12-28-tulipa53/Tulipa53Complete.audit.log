@@ -1,0 +1,7 @@
+'FiveSeedForest.tul_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_divisor13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_not_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

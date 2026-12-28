@@ -1,0 +1,3 @@
+'FiveSeedForest.tul_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_price' depends on axioms: [propext, Classical.choice, Quot.sound]

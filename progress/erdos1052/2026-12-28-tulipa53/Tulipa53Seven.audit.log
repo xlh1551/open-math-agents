@@ -1,0 +1,6 @@
+'FiveSeedForest.tul_spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.tul_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
