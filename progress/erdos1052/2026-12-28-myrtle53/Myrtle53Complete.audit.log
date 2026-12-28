@@ -1,0 +1,5 @@
+'FiveSeedForest.myx_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.myx_item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.myx_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.myx_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.myx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

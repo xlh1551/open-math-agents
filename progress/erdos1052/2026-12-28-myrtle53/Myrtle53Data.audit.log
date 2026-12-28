@@ -1,0 +1,4 @@
+'FiveSeedForest.myx_size' does not depend on any axioms
+'FiveSeedForest.myx_prod' does not depend on any axioms
+'FiveSeedForest.myx_nonzero' depends on axioms: [propext]
+'FiveSeedForest.myx_dvd' depends on axioms: [propext]

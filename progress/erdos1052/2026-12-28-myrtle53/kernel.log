@@ -1,0 +1,6 @@
+Kernel checked Myrtle53Data (13 constants)
+Kernel checked Myrtle53Sieve (26 constants)
+Kernel checked Myrtle53Coverage (8 constants)
+Kernel checked Myrtle53Complete (10 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 57 constants including 45 theorem declarations
