@@ -1,0 +1,5 @@
+'FiveSeedForest.sprx_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sprx_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sprx_low' depends on axioms: [propext]
+'FiveSeedForest.sprx_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.sprx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

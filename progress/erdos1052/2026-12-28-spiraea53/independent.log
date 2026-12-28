@@ -1,0 +1,13 @@
+Group, vector, masks, visits, direct leaves
+sprx73 (3, 1, 2, 2, 5) 1 73 0
+sprx76 (3, 3, 0, 5, 2) 1 1836 14
+sprx80 (3, 3, 5, 1, 1) 3 7026 0
+sprx81 (3, 4, 2, 1, 3) 3 330 0
+sprx82 (3, 6, 1, 2, 1) 5 4049 2
+sprx83 (3, 6, 2, 2, 0) 1 1250 5
+sprx84 (3, 6, 3, 0, 1) 1 855 14
+sprx72 (2, 5, 4, 0, 2) 1 927 28
+Zero fuel suffices for 63 leaves in 16346 visits
+Count, price, empty interval cuts 40 23 0
+Charge-three vector and index pairs [((3, 1, 3, 2, 4), 64), ((3, 2, 3, 2, 3), 62), ((3, 3, 2, 3, 2), 61), ((3, 3, 3, 3, 1), 59), ((3, 3, 4, 1, 2), 58)]
+Uniform indices 57 through 73. High indices 58 through 73.
