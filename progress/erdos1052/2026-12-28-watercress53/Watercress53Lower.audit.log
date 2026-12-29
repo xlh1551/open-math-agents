@@ -1,0 +1,3 @@
+'FiveSeedForest.wcr_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wcr_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wcr_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

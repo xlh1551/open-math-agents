@@ -1,0 +1,17 @@
+Watercress53 5 modules, 9 theorems
+20000 exact endpoint comparisons
+Eleventh row
+depth 28 range 1790 21492 candidates 8 continue [4621, 5503]
+depth 27 range 4622 35081 candidates 7 continue [5503, 9241]
+depth 26 range 6233 74806 candidates 8 continue [9241]
+depth 25 range 19149 229799 candidates 8 continue [131071]
+depth 24 range 131072 313968 candidates 4 continue []
+depth 26 range 9242 51305 candidates 7 continue [18481]
+depth 25 range 18482 66742 candidates 5 continue []
+depth 27 range 5504 31853 candidates 4 continue []
+Insufficient depth
+depth 4 range 1790 21492 candidates 8 continue [4621, 5503]
+depth 3 range 4622 35081 candidates 7 continue [5503, 9241]
+depth 2 range 6233 74806 candidates 8 continue [9241]
+depth 1 range 19149 229799 candidates 8 continue [131071]
+depth 0 range 131072 313968 candidates 4 continue []
