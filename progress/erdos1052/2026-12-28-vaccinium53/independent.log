@@ -1,0 +1,19 @@
+Vaccinium53 7 modules, 19 theorems
+Vector (1, 6, 2, 3, 1) keys [7, 31, 37, 43, 67, 127, 157, 211, 271, 607, 1087, 2311, 3391, 8191]
+Spare 17 pivots [] admissible 0
+Spare 17 pivots [31] admissible 2
+Spare 17 pivots [37] admissible 1
+Spare 17 pivots [31, 37] admissible 0
+Spare 17 full subsets 16384 needed for conflict 4096
+  exponent 15 keys [7, 31, 43, 157, 8191]
+  exponent 27 keys [7, 37, 43, 67, 211, 607, 8191]
+  exponent 38 keys [31, 67, 127, 157, 211, 271, 1087, 2311, 8191]
+Spare 53 pivots [] admissible 0
+Spare 53 pivots [31] admissible 0
+Spare 53 pivots [37] admissible 0
+Spare 53 pivots [31, 37] admissible 3
+Spare 53 full subsets 16384 needed for conflict 12288
+  exponent 32 keys [31, 37, 67, 607, 1087, 2311]
+  exponent 44 keys [31, 37, 67, 157, 211, 271, 607, 2311]
+  exponent 45 keys [31, 37, 43, 157, 211, 271, 607, 1087, 3391, 8191]
+Spare 17 requires 31 or 37. Spare 53 requires both. Disjointness fails.

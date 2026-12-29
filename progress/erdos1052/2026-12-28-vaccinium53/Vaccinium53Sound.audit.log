@@ -1,0 +1,4 @@
+'FiveSeedForest.vac_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vac_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vac_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vac_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
