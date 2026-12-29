@@ -1,0 +1,5 @@
+'FiveSeedForest.val_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.val_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.val_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.val_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.val_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

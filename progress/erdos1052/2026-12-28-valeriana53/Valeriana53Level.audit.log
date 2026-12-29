@@ -1,0 +1,5 @@
+'FiveSeedForest.val_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.val_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.val_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.val_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.val_level' depends on axioms: [propext, Classical.choice, Quot.sound]
