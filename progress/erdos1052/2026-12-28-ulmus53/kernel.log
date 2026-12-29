@@ -1,0 +1,5 @@
+Kernel checked Ulmus53Residual (10 constants)
+Kernel checked Ulmus53Allocation (16 constants)
+Kernel checked Ulmus53Complete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 29 constants including 26 theorem declarations

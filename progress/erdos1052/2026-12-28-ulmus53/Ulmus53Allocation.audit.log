@@ -1,0 +1,4 @@
+'FiveSeedForest.ulm_label' depends on axioms: [propext]
+'FiveSeedForest.ulm_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulm_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]

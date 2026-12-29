@@ -1,0 +1,5 @@
+'FiveSeedForest.ulm_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulm_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulm_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulm_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ulm_spare' depends on axioms: [propext, Classical.choice, Quot.sound]
