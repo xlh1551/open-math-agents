@@ -1,0 +1,2 @@
+'FiveSeedForest.vsa_rows' does not depend on any axioms
+'FiveSeedForest.vsa_table' depends on axioms: [propext, Classical.choice, Quot.sound]

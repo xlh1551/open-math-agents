@@ -1,0 +1,24 @@
+Viscaria53 5 modules, 11 theorems
+extra 0 state 1 shift 15 side L normalized row 1
+extra 0 state 2 shift 27 side R normalized row 2
+extra 0 state 3 shift 38 side R normalized row 3
+extra 0 state 4 shift 32 side L normalized row 4
+extra 0 state 5 shift 44 side R normalized row 5
+extra 0 state 6 shift 45 side R normalized row 6
+extra 0 state 7 shift 29 side R normalized row 7
+extra 0 state 8 shift 41 side R normalized row 8
+extra 0 state 9 shift 39 side R normalized row 9
+extra 0 state 10 shift 43 side R normalized row 10
+extra 1 state 1 shift 23 side L normalized row 11
+extra 1 state 2 shift 15 side L normalized row 1
+extra 1 state 3 shift 22 side L normalized row 12
+extra 1 state 4 shift 29 side R normalized row 7
+extra 1 state 5 shift 27 side R normalized row 13
+extra 1 state 6 shift 41 side R normalized row 8
+extra 1 state 7 shift 39 side R normalized row 9
+extra 1 state 8 shift 44 side R normalized row 14
+extra 1 state 9 shift 43 side R normalized row 10
+extra 1 state 10 shift 41 side R normalized row 15
+extra 1 state 11 shift 38 side R normalized row 16
+extra 1 state 12 shift 45 side R normalized row 17
+22 proper states individually covered and 17 distinct normalized rows attained

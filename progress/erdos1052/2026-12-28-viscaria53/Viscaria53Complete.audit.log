@@ -1,0 +1,2 @@
+'FiveSeedForest.vsa_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vsa_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
