@@ -1,0 +1,5 @@
+'FiveSeedForest.urt_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

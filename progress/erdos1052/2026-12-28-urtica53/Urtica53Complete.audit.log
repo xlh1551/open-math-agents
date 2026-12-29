@@ -1,0 +1,3 @@
+'FiveSeedForest.urt_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

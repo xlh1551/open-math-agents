@@ -1,0 +1,3 @@
+'FiveSeedForest.urt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.urt_near' depends on axioms: [propext, Classical.choice, Quot.sound]
