@@ -1,0 +1,3 @@
+'FiveSeedForest.wlf_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wlf_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wlf_example' depends on axioms: [propext, Quot.sound]
