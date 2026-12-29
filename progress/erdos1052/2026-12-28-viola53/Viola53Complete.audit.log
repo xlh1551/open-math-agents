@@ -1,0 +1,2 @@
+'FiveSeedForest.vla_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

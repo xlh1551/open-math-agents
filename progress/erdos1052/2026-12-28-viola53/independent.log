@@ -1,0 +1,14 @@
+Viola53 7 modules, 19 theorems
+Optional chains by zero-based row number [(0, 6, 12), (0, 8, 12), (0, 9, 12), (0, 11, 12), (2, 10, 12)]
+Keys [43, 2311, 13567] M 2864279 shift 23 target 8388608/8592837
+Keys [127, 271, 1087, 2311, 8191] M 1419857 shift 22 target 4194304/4259571
+Keys [31, 67, 127, 157, 211, 271, 1087, 2311, 8191] M 101064001403 shift 38 target 274877906944/303192004209
+Middle forest bound relative excess 156650090028580826929930831/2796233424896000000000000000000
+Discounted lower price relative excess 169404978043312062632449/673744614275101491200000000000
+Small vertex obstruction relative excess 287854853/9740697972475
+Child 43 possible parents [5503, 6793] composites and divisors [(85, 5), (343, 7), (1375, 5), (1633, 23), (1891, 31), (2923, 37), (6535, 5), (7567, 7), (9115, 5), (10405, 5), (11695, 5)]
+Child 2311 possible parents [4621] composites and divisors []
+Child 4621 possible parents [9241] composites and divisors []
+Child 9241 possible parents [18481] composites and divisors [(73927, 7)]
+Forced product obstruction relative excess 132799933/70368611377731
+112 short multiplier tests. All arithmetic checks passed.

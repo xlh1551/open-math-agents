@@ -1,0 +1,4 @@
+'FiveSeedForest.vla_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_force' depends on axioms: [propext, Classical.choice, Quot.sound]

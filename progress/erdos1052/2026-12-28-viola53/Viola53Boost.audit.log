@@ -1,0 +1,2 @@
+'FiveSeedForest.vla_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_discount' depends on axioms: [propext, Classical.choice, Quot.sound]

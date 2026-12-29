@@ -1,0 +1,5 @@
+'FiveSeedForest.vla_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vla_fits' depends on axioms: [propext, Classical.choice, Quot.sound]

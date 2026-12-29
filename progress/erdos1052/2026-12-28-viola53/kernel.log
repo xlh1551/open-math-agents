@@ -1,0 +1,9 @@
+Kernel checked Viola53Boost (5 constants)
+Kernel checked Viola53Price (3 constants)
+Kernel checked Viola53Tables (20 constants)
+Kernel checked Viola53Band (7 constants)
+Kernel checked Viola53Parents (15 constants)
+Kernel checked Viola53Middle (6 constants)
+Kernel checked Viola53Complete (11 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 67 constants including 56 theorem declarations
