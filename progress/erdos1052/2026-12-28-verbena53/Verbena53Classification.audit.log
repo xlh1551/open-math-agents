@@ -1,0 +1,7 @@
+'FiveSeedForest.vrb_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vrb_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vrb_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vrb_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vrb_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vrb_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vrb_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

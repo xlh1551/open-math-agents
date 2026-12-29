@@ -1,0 +1,3 @@
+'FiveSeedForest.vrb_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vrb_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vrb_join' depends on axioms: [propext, Classical.choice, Quot.sound]

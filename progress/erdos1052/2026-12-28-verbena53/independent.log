@@ -1,0 +1,10 @@
+Verbena53 24 modules, 34 theorems
+Optional 13567 False lower 999919/1000000 upper 1000011/1000000
+  residual (17,) blocks 0 through 3 checked 16384 shifts [15, 27, 38]
+  residual (53,) blocks 4 through 7 checked 16384 shifts [32, 44, 45]
+  residual (17, 53) blocks 8 through 11 checked 16384 shifts [29, 41, 39, 43, 61]
+  states 11 strict comparisons 10 height 2 longest chains 10
+Optional 13567 True lower 124981/125000 upper 1000011/1000000
+  residual (17,) blocks 12 through 19 checked 32768 shifts [23, 15, 22, 29, 27, 41, 39, 44, 43, 41, 38, 45, 61]
+  states 13 strict comparisons 17 height 3 longest chains 5
+All 81920 subsets in 20 blocks checked
