@@ -1,0 +1,2 @@
+'FiveSeedForest.vnc_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vnc_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

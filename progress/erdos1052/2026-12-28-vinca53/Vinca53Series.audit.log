@@ -1,0 +1,3 @@
+'FiveSeedForest.vnc_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vnc_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.vnc_series' depends on axioms: [propext, Classical.choice, Quot.sound]
