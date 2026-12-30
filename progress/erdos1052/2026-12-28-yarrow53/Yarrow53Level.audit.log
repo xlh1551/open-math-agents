@@ -1,0 +1,2 @@
+'FiveSeedForest.yrr_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yrr_order' depends on axioms: [propext, Classical.choice, Quot.sound]
