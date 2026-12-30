@@ -1,0 +1,2 @@
+'FiveSeedForest.wmw_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wmw_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

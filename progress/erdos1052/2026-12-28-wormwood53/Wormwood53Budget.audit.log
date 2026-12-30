@@ -1,0 +1,2 @@
+'FiveSeedForest.wmw_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wmw_unused' depends on axioms: [propext, Classical.choice, Quot.sound]
