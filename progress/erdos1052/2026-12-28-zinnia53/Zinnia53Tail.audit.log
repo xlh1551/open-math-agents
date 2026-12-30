@@ -1,0 +1,2 @@
+'FiveSeedForest.znn_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.znn_large' depends on axioms: [propext, Classical.choice, Quot.sound]
