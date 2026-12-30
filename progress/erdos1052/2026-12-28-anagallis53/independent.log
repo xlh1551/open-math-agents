@@ -1,0 +1,7 @@
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Required primes 18 at least 162259276829213363391578010288128
+Stats {'visits': 48423, 'leaves': 2017, 'sizes': 5540, 'empty': 12817, 'mod 3 cuts': 2779, 'products': 815850, 'in range': 133144, 'gcd cuts': 53923, 'survivors': 12120, 'Fermat cuts': 4158}
+Visits after cuts by depth {0: 2761, 1: 1852, 2: 3307, 3: 6892, 4: 69}
+Largest inclusive upper bound on the shift per h-K {0: 0, 1: 596792559224794, 2: 690441900829, 3: 1321590932, 4: 8624469, 5: 118571}
+All arithmetic trials closed. Gated coverage remains a separate Lean hypothesis.

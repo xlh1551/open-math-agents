@@ -1,0 +1,6 @@
+Anagallis53Search
+Anagallis53Early
+Anagallis53Interval
+Anagallis53Ordered
+Anagallis53Prefix
+Anagallis53Complete

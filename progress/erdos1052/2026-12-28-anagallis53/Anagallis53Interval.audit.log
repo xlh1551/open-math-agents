@@ -1,0 +1,2 @@
+'FiveSeedForest.anx_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.anx_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
