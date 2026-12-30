@@ -1,0 +1,2 @@
+'FiveSeedForest.yyw_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yyw_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

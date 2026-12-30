@@ -1,0 +1,3 @@
+'FiveSeedForest.yyw_period26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yyw_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.yyw_second' depends on axioms: [propext, Classical.choice, Quot.sound]
