@@ -1,0 +1,2 @@
+'FiveSeedForest.zzp_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zzp_raise' depends on axioms: [propext, Classical.choice, Quot.sound]

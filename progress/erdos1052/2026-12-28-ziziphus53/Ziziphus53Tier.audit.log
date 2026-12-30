@@ -1,0 +1,3 @@
+'FiveSeedForest.zzp_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zzp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zzp_tier' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FiveSeedForest.zzp_filter' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zzp_table' depends on axioms: [propext]
+'FiveSeedForest.zzp_sorted' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.zzp_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.zzp_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
