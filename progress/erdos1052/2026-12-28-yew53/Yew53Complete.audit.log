@@ -1,0 +1,4 @@
+'FiveSeedForest.ywx_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ywx_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ywx_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ywx_parent' depends on axioms: [propext, Classical.choice, Quot.sound]

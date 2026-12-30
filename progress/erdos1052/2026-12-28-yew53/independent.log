@@ -1,0 +1,6 @@
+Yew53 11 modules, 25 theorems
+Checked 5461 progression values in eight blocks.
+Reasons for rejection [('composite', 4400), ('residue', 65), ('small', 994)]
+Lengths of forbidden paths [(1, 863), (2, 158), (3, 34), (4, 2), (5, 2)]
+Distinct intermediate primes 220 range 3061 8380417
+Compatible with the descent test [623617, 10383361]

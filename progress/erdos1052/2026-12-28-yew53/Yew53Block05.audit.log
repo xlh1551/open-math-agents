@@ -1,0 +1,2 @@
+'FiveSeedForest.ywx_check05' depends on axioms: [propext]
+'FiveSeedForest.ywx_block05' depends on axioms: [propext, Classical.choice, Quot.sound]
