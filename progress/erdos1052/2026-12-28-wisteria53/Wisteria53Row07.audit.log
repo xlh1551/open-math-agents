@@ -1,0 +1,1 @@
+'FiveSeedForest.wst_r07' depends on axioms: [propext, Quot.sound]

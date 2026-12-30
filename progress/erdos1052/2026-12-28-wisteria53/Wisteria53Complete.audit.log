@@ -1,0 +1,4 @@
+'FiveSeedForest.wst_table' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.wst_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wst_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wst_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
