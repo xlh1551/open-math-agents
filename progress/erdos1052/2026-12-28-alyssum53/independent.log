@@ -1,0 +1,26 @@
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Quarter products [4222, 4356, 4437, 4399] digits examined [74839, 79223, 81823, 80938]
+Table 23 ordinary bases, cap 2^35 17414 entries, longest list 56
+Quarter products [3435, 3431, 3445, 3417] digits examined [49158, 49058, 49421, 48540]
+Table 6 ordinary bases, cap 2^44 13728 entries, longest list 39
+Catalogue visits 16577, selections 575, size trials 1375
+Columns nodes inspected direct outer sieve gcd Fermat powers admitted
+All 5344 79194 100995 21966 25226 4943 43339
+Plain0 484 2063 5364 736 763 164 1394
+Plain1 491 1547 6405 674 652 161 1319
+Plain2 496 2019 5382 764 732 174 1335
+Plain3 506 1518 6320 689 712 168 1390
+Major0 381 5896 13299 1324 2279 470 4081
+Major1 418 5591 15406 1362 2548 464 4596
+Major2 315 4526 12335 1108 1959 393 3514
+Major3 446 6203 13300 1526 2621 514 4667
+Major4 410 5266 14542 1391 2447 460 4363
+Major5 425 6269 12463 1537 2530 483 4459
+Major6 229 6220 10264 3737 1415 264 2491
+Major7 382 5485 11165 1368 2385 463 4218
+Minor0 132 8971 9110 1908 1410 261 1841
+Minor1 146 9167 9110 1703 1500 262 1943
+Minor2 115 8453 9110 2139 1275 244 1730
+All 43339 admitted paths covered. One first step is shared by all three Minor pieces.
+Exploratory arithmetic closed all fifteen pieces.

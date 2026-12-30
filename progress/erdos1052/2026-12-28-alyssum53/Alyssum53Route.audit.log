@@ -1,0 +1,3 @@
+'FiveSeedForest.aly_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aly_route' depends on axioms: [propext, Classical.choice, Quot.sound]
