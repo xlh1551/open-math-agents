@@ -1,0 +1,6 @@
+'FiveSeedForest.ang_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_residue' depends on axioms: [propext]
+'FiveSeedForest.ang_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_nonzero' depends on axioms: [propext]
+'FiveSeedForest.ang_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_width' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'FiveSeedForest.ang_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_child' depends on axioms: [propext, Classical.choice, Quot.sound]

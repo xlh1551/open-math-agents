@@ -1,0 +1,7 @@
+Kernel checked Angelica53Residues (14 constants)
+Kernel checked Angelica53Dyadic (9 constants)
+Kernel checked Angelica53Child (9 constants)
+Kernel checked Angelica53Spare (11 constants)
+Kernel checked Angelica53Complete (6 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 49 constants including 41 theorem declarations

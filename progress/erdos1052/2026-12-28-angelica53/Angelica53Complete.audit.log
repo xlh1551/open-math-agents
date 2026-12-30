@@ -1,0 +1,3 @@
+'FiveSeedForest.ang_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_raise' depends on axioms: [propext, Classical.choice, Quot.sound]

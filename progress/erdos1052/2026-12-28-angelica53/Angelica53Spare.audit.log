@@ -1,0 +1,5 @@
+'FiveSeedForest.ang_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_spare' depends on axioms: [propext, Classical.choice, Quot.sound]

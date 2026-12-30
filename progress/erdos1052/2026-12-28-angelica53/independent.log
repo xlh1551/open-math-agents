@@ -1,0 +1,6 @@
+Dyadic levels checked: 12 through 27
+Nonzero shift cases by modulus: {8: 64, 121: 64, 289: 64, 361: 64, 2809: 64, 6241: 64}
+Shift cases divisible by p but not p²: {11: 0, 17: 0, 19: 6, 53: 0, 79: 1}
+All-small upper exponent: 6527
+Single-root strict lower exponent: 12287
+Counting inequality permits B at most 15

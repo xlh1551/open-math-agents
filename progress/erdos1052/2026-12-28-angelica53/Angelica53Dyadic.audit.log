@@ -1,0 +1,5 @@
+'FiveSeedForest.ang_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_dyad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ang_single' depends on axioms: [propext, Classical.choice, Quot.sound]
