@@ -1,0 +1,8 @@
+Budget 38 reserve 22 radius 16777216
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Leaf 23 mod 24 (23, 2) mod 3 (2, 1) optional (2887, 3001, 4027, 4597, 4663, 5323, 5737, 8053, 9157)
+Leaf 22 mod 24 (10, 2) mod 3 (1, 1) optional (2887, 3001, 4027, 4597, 4663, 5323, 5737, 8053, 9157, 57037)
+Leaf 22 mod 24 (14, 2) mod 3 (2, 1) optional (2887, 3001, 3343, 4027, 4597, 5323, 5737, 8053, 23977)
+Visited 265 lower cuts 10 upper cuts 64
+Leaves 3

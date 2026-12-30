@@ -1,0 +1,4 @@
+'FiveSeedForest.acr_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_raise' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'FiveSeedForest.acr_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acr_big' depends on axioms: [propext, Classical.choice, Quot.sound]
