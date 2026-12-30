@@ -1,0 +1,4 @@
+'FiveSeedForest.ald_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ald_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ald_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ald_split' depends on axioms: [propext, Classical.choice, Quot.sound]

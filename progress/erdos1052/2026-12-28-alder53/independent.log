@@ -1,0 +1,9 @@
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Table 23 ordinary bases, cap 2^35 17414 entries, longest list 56
+Table 6 ordinary bases, cap 2^44 13728 entries, longest list 39
+Stats {'visits': 16577, 'leaves': 575, 'sizes': 1375, 'all-root cuts': 298, 'mod 3 cuts': 679, 'tier 35': 4176, 'outer': 21966, 'lookups': 37379, 'inspected': 79194, 'direct': 100995, 'products': 107275, 'odd products': 103805, 'in interval': 43339, 'one mod six': 25409, 'known proper divisor': 20283, 'in range': 14985, 'empty intervals': 77, 'Fermat rejections': 974, 'duplicate lookups skipped': 70, 'tier 44': 50}
+Visits after cuts by depth {0: 398, 1: 578, 2: 2921, 3: 434, 4: 34, 5: 2}
+Largest inclusive upper bound on the shift per h-k {0: 18494676418360, 1: 9902826184400, 2: 9251136527, 3: 47434579, 4: 97474}
+Distinct sieve candidates 2691
+Exploratory search closed all trials within six levels.
