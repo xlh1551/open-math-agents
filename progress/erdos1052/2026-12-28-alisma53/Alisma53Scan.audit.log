@@ -1,0 +1,3 @@
+'FiveSeedForest.ali_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ali_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ali_scan' depends on axioms: [propext, Quot.sound]

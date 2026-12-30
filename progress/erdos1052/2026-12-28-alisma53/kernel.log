@@ -1,0 +1,9 @@
+Kernel checked Alisma53Child (6 constants)
+Kernel checked Alisma53Free (3 constants)
+Kernel checked Alisma53Scan (28 constants)
+Kernel checked Alisma53Lookup (7 constants)
+Kernel checked Alisma53Visit (7 constants)
+Kernel checked Alisma53Prefix (2 constants)
+Kernel checked Alisma53Complete (19 constants)
+Omitted 3 compiler-generated partial recursion helpers
+Kernel checked 72 constants including 48 theorem declarations

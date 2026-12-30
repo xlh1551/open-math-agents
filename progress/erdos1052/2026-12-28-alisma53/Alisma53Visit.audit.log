@@ -1,0 +1,2 @@
+'FiveSeedForest.ali_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ali_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
