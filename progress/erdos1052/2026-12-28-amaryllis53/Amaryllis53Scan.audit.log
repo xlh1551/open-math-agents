@@ -1,0 +1,4 @@
+'FiveSeedForest.aml_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aml_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aml_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aml_start' depends on axioms: [propext, Classical.choice, Quot.sound]

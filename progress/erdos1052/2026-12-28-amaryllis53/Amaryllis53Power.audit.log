@@ -1,0 +1,3 @@
+'FiveSeedForest.aml_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aml_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aml_third' depends on axioms: [propext, Classical.choice, Quot.sound]

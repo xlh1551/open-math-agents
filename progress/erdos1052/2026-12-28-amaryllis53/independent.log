@@ -1,0 +1,5 @@
+Cap 2^27, fuel 12: {'scans': 1352, 'products': 22628, 'callbacks': 22215, 'Fermat powers': 3001}
+Full fixed-point closure matches all 1887 survivors after 6 passes.
+Residue 1 mod 3072: [623617, 10383361, 68662273]
+Witness chain: (903451, 34331137, 68662273); each prime and shift verified.
+17^512 mod 68662273 = 57666034; 17^(512*67053) mod 68662273 = 1.
