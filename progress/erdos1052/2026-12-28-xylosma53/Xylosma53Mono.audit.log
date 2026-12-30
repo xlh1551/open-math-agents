@@ -1,0 +1,3 @@
+'FiveSeedForest.xyl_double' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xyl_select' depends on axioms: [propext]
+'FiveSeedForest.xyl_mono' depends on axioms: [propext, Quot.sound]

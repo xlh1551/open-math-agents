@@ -1,0 +1,2 @@
+'FiveSeedForest.xyl_check02' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.xyl_block02' depends on axioms: [propext, Quot.sound]

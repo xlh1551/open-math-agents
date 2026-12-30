@@ -1,0 +1,15 @@
+Kernel checked Xylosma53Balance (3 constants)
+Kernel checked Xylosma53Parity (5 constants)
+Kernel checked Xylosma53Mono (3 constants)
+Kernel checked Xylosma53Cut (16 constants)
+Kernel checked Xylosma53Block00 (3 constants)
+Kernel checked Xylosma53Block01 (3 constants)
+Kernel checked Xylosma53Block02 (6 constants)
+Kernel checked Xylosma53Block03 (6 constants)
+Kernel checked Xylosma53Block04 (6 constants)
+Kernel checked Xylosma53Block05 (6 constants)
+Kernel checked Xylosma53Block06 (6 constants)
+Kernel checked Xylosma53Test (1 constants)
+Kernel checked Xylosma53Complete (5 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 69 constants including 54 theorem declarations

@@ -1,0 +1,2 @@
+'FiveSeedForest.xyl_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xyl_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]

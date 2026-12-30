@@ -1,0 +1,12 @@
+Xylosma53 13 modules, 23 theorems
+Parity and count arithmetic agree
+Depth 21 largest upper endpoint 54119323189
+branches 2197
+candidates 10120
+payment filter 248
+prefixes 2198
+remaining candidates 9872
+Visits below each first vertex [(313, 2141), (421, 37), (487, 11), (541, 5), (823, 2), (1213, 1)]
+Distinct candidates after payment test 687 primes 137
+Base five agrees with exact trial division on every candidate passing the payment test.
+All seven block states match, including the pool order.
