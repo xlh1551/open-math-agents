@@ -1,0 +1,7 @@
+Kernel checked Woodruff53Roots (5 constants)
+Kernel checked Woodruff53Payment (3 constants)
+Kernel checked Woodruff53Unique (2 constants)
+Kernel checked Woodruff53Other (8 constants)
+Kernel checked Woodruff53Complete (4 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 22 constants including 22 theorem declarations

@@ -1,0 +1,2 @@
+'FiveSeedForest.wdr_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.wdr_other' depends on axioms: [propext, Classical.choice, Quot.sound]
