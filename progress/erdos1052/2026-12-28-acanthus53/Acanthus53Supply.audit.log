@@ -1,0 +1,4 @@
+'FiveSeedForest.acn_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acn_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acn_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acn_once' depends on axioms: [propext, Classical.choice, Quot.sound]

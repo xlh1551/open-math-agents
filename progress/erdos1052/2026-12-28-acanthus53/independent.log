@@ -1,0 +1,6 @@
+Checked 5 bases and 64 positive even exponents each.
+base=11 a=4: indices=[8], factors=[14642]
+base=11 a=6: indices=[4, 12], factors=[122, 14521]
+base=11 a=12: indices=[8, 24], factors=[14642, 214344241]
+All 320 finite checks passed.
+Height weights 3542 4185 4349 5865 6455 total limit 523986010112

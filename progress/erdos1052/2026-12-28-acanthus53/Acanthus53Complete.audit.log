@@ -1,0 +1,6 @@
+'FiveSeedForest.acn_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acn_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acn_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acn_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acn_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.acn_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
