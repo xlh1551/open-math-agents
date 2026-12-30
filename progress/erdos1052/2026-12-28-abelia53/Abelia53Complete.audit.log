@@ -1,0 +1,3 @@
+'FiveSeedForest.abl_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.abl_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.abl_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
