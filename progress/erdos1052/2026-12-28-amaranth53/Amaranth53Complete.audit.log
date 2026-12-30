@@ -1,0 +1,3 @@
+'FiveSeedForest.amr_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amr_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.amr_raise' depends on axioms: [propext, Classical.choice, Quot.sound]

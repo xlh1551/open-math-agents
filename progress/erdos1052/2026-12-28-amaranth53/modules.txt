@@ -1,0 +1,17 @@
+Amaranth53Plain3
+Amaranth53Major3
+Amaranth53Major6
+Amaranth53Minor1
+Amaranth53Plain0
+Amaranth53Plain1
+Amaranth53Plain2
+Amaranth53Major0
+Amaranth53Major1
+Amaranth53Major2
+Amaranth53Major4
+Amaranth53Major5
+Amaranth53Major7
+Amaranth53Minor0
+Amaranth53Minor2
+Amaranth53Checks
+Amaranth53Complete

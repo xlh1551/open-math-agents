@@ -1,0 +1,31 @@
+Source audit: 15 exact decision statements and 17 modules
+Manifest: all 17 source hashes verified
+bits 35 quarter entries [4222, 4356, 4437, 4399] digit visits [74839, 79223, 81823, 80938] dispatch verified
+bits 44 quarter entries [3435, 3431, 3445, 3417] digit visits [49158, 49058, 49421, 48540] dispatch verified
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Quarter products [4222, 4356, 4437, 4399] digits examined [74839, 79223, 81823, 80938]
+Table 23 ordinary bases, cap 2^35 17414 entries, longest list 56
+Quarter products [3435, 3431, 3445, 3417] digits examined [49158, 49058, 49421, 48540]
+Table 6 ordinary bases, cap 2^44 13728 entries, longest list 39
+Catalogue: 16577 visits, 575 selections, 1375 size trials
+Search, in-range trial paths, surviving paths
+Packed ungated 43339 3969
+Plain0 1394 154
+Plain1 1319 144
+Plain2 1335 155
+Plain3 1390 152
+Major0 4081 378
+Major1 4596 415
+Major2 3514 312
+Major3 4667 443
+Major4 4363 407
+Major5 4459 422
+Major6 2491 226
+Major7 4218 379
+Minor0 1841 129
+Minor1 1943 143
+Minor2 1730 112
+Direct ungated 1738280 3969
+All 15 gates cover the packed search, with one shared first step.
+Direct enumeration agrees on all 3969 paths surviving the arithmetic tests.

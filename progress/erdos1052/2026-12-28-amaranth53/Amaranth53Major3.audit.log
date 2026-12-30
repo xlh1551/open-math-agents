@@ -1,0 +1,1 @@
+'FiveSeedForest.amrMajor3' depends on axioms: [propext, Classical.choice, Quot.sound]
