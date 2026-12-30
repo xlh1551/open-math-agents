@@ -1,0 +1,9 @@
+Base, yrrLevel, exponent, floor(log2 of exact power)
+11 12 2048 6803
+17 9 512 2048
+19 13 2048 8540
+53 18 2048 11674
+79 12 2048 12872
+All five exact inequalities hold. Base 17 attains equality.
+19 * 107 = 2033 < 2048, with 15 bits of slack.
+Totient audit: 120 finite index cases, not a proof of the general implication.
