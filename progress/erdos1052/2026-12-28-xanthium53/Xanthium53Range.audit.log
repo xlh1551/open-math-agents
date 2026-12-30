@@ -1,0 +1,2 @@
+'FiveSeedForest.xnt_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xnt_range' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'FiveSeedForest.xnt_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xnt_example' depends on axioms: [propext, Quot.sound]

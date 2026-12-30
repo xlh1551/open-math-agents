@@ -1,0 +1,2 @@
+'FiveSeedForest.xnt_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.xnt_search' depends on axioms: [propext, Classical.choice, Quot.sound]
