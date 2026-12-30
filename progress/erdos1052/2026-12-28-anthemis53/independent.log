@@ -1,0 +1,9 @@
+Support product: 14876411
+Ordinary and high child bounds: 41 8
+Shift upper exponent: 1985
+Single-root factor lower exponents by base: {11: 6803, 17: 2048, 19: 8540, 53: 11674, 79: 12872}
+Height limit and strict dyadic and odd cutoffs: 523986010112 28 262144
+Dyadic levels checked by base: {11: 16, 17: 19, 19: 15, 53: 10, 79: 16}
+Nonzero shift cases by modulus: {8: 76, 121: 76, 289: 76, 361: 76, 2809: 76, 6241: 76}
+Shift cases with support valuation one: {11: 0, 17: 0, 19: 8, 53: 0, 79: 1}
+Counting inequality permits B at most 15

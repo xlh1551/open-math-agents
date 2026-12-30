@@ -1,0 +1,5 @@
+'FiveSeedForest.ant_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ant_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ant_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ant_dyad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ant_five' depends on axioms: [propext, Classical.choice, Quot.sound]

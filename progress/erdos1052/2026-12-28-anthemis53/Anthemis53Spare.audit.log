@@ -1,0 +1,4 @@
+'FiveSeedForest.ant_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ant_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ant_spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ant_double' depends on axioms: [propext, Classical.choice, Quot.sound]
