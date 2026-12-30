@@ -1,0 +1,24 @@
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Catalogue primes: 56 support primes: 61
+Bounded products: 3647 closure: 3647
+Candidates: 6
+33570817 = 7 * 4795831
+42823681 = 499 * 85819
+44224513 = 641 * 68993
+95001601 = 1709 * 55589
+111605761 = 151 * 739111
+132962305 = 5 * 26592461
+Restricted products: 3523
+Restricted candidates: 5
+42823681 = 499 * 85819
+44224513 = 641 * 68993
+95001601 = 1709 * 55589
+111605761 = 151 * 739111
+132962305 = 5 * 26592461
+Extra prime interval 64794 65682 no compatible product
+Extra prime interval 83336 84810 no compatible product
+Extra prime interval 394548 429935 no compatible product
+Extra prime interval 2156116 3918793 no compatible product
+Search states 1244 terminal selections 14
+Rejections by remaining count mod3=15 ratio=6 roots_only=1 tight=1 extra=4

@@ -1,0 +1,6 @@
+'FiveSeedForest.ado_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_root_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_no_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_far' depends on axioms: [propext, Classical.choice, Quot.sound]

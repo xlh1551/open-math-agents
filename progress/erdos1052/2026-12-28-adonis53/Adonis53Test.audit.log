@@ -1,0 +1,4 @@
+'FiveSeedForest.ado_remain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_extra' depends on axioms: [propext]
+'FiveSeedForest.ado_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_test' depends on axioms: [propext, Classical.choice, Quot.sound]

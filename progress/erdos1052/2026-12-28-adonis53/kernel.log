@@ -1,0 +1,10 @@
+Kernel checked Adonis53Residue (10 constants)
+Kernel checked Adonis53Smooth (16 constants)
+Kernel checked Adonis53Support (15 constants)
+Kernel checked Adonis53Price (8 constants)
+Kernel checked Adonis53Tail (7 constants)
+Kernel checked Adonis53Test (20 constants)
+Kernel checked Adonis53Split (3 constants)
+Kernel checked Adonis53Complete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 82 constants including 69 theorem declarations

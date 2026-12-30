@@ -1,0 +1,2 @@
+'FiveSeedForest.ado_nonroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_reject_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

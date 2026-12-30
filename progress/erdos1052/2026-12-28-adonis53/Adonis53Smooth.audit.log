@@ -1,0 +1,4 @@
+'FiveSeedForest.ado_sorted' does not depend on any axioms
+'FiveSeedForest.ado_listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_sieve' depends on axioms: [propext]
+'FiveSeedForest.ado_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]

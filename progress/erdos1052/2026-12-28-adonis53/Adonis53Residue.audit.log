@@ -1,0 +1,6 @@
+'FiveSeedForest.ado_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.ado_one' depends on axioms: [propext, Classical.choice, Quot.sound]
