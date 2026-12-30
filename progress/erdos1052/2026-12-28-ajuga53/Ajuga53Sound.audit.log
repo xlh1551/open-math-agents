@@ -1,0 +1,5 @@
+'FiveSeedForest.aju_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aju_sieve' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.aju_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aju_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aju_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

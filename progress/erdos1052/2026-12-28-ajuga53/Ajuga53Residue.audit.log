@@ -1,0 +1,2 @@
+'FiveSeedForest.aju_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.aju_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

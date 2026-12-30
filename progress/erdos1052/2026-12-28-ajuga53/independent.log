@@ -1,0 +1,8 @@
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Stats {'visits': 4976, 'leaves': 111, 'sizes': 229, 'mod 3 cuts': 118, 'products': 113202, 'odd products': 111048, 'in interval': 41928, 'one mod six': 21720, 'all-root cuts': 51, 'empty intervals': 12, 'known proper divisor': 553}
+Visits after cuts by depth {0: 60, 1: 92, 2: 17, 3: 1}
+Largest inclusive upper bound on the shift per h-k {0: 33964984531, 1: 9251136527, 2: 47434579, 3: 73212}
+Distinct candidates with a proper divisor 419
+Visits by parity of floor(first prime / 2772) 61997 61998
+Every branch closed within four levels

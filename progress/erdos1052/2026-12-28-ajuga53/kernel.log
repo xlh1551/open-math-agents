@@ -1,0 +1,9 @@
+Kernel checked Ajuga53Interval (8 constants)
+Kernel checked Ajuga53Residue (9 constants)
+Kernel checked Ajuga53Search (14 constants)
+Kernel checked Ajuga53Even (2 constants)
+Kernel checked Ajuga53Odd (2 constants)
+Kernel checked Ajuga53Sound (17 constants)
+Kernel checked Ajuga53Complete (3 constants)
+Omitted 1 compiler-generated partial recursion helpers
+Kernel checked 55 constants including 36 theorem declarations
