@@ -1,0 +1,4 @@
+Prime multiplicity profiles by total multiplicity {0: 1, 1: 1, 2: 3, 3: 6, 4: 14}
+Maximum divisor sums before the union constraint {0: 5, 1: 6, 2: 8, 3: 12, 4: 20}
+Boundary profiles and allowable extra counts [(((), (), (), (), (1, 3)), 4), (((), (), (), (), (1, 1, 1)), 3), (((), (), (), (), (1, 1, 1)), 4)]
+All compatible divisor sums are at most 12

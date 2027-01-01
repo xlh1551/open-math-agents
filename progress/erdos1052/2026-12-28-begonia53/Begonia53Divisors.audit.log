@@ -1,0 +1,3 @@
+'FiveSeedForest.bgn_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bgn_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bgn_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
