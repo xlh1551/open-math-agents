@@ -1,0 +1,5 @@
+Height-admissible triples by base: {11: 47, 17: 87, 19: 35, 53: 6, 79: 38}
+Total height-admissible triples: 213
+Residue checks by j: {2: 1065, 3: 1065}
+Total residue checks: 2130
+Counting inequality sides for r = 0, 1, 2: [(1, 1), (3, 5), (9, 9)]

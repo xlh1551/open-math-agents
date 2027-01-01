@@ -1,0 +1,3 @@
+'FiveSeedForest.atb_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atb_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atb_three' depends on axioms: [propext, Classical.choice, Quot.sound]

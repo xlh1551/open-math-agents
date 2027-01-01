@@ -1,0 +1,4 @@
+'FiveSeedForest.atb_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atb_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atb_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.atb_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
