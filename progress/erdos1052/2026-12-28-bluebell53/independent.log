@@ -1,0 +1,17 @@
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Uniform catalogue, all exponents, separate marked and high endpoints
+Stats {'visits': 4658, 'leaves': 85, 'sizes': 195, 'mod 3 cuts': 103, 'products': 1452937, 'empty': 48, 'in range': 8613, 'gcd cuts': 3857, 'Fermat cuts': 273, 'survivors': 717, 'mark cuts': 455727}
+Visits after cuts by depth {0: 92, 1: 149, 2: 555, 3: 13}
+Largest shift bound per h-k {0: 4169611025010, 1: 4405303108, 2: 6353540, 3: 71395}
+Maximum nonempty scan endpoint 4169611025010
+Unresolved 0
+Busy terminal pairs (x, h), subtree products and scan nodes
+Busy 67997805902350664923676355711700566224744465618096490167962597 22 76607 72
+Busy 78295126882229324171621603961650333799562088087141940861319477 22 1088331 507
+Busy 2378914408226694799693763792056183264049041875160298607714553962469 21 260618 112
+Largest single scan 23118
+Ordinary products 27381
+First-coordinate products including root replay [68791, 67312, 68000, 69026, 69294, 69223, 69541, 64353]
+Second-coordinate products including both ancestor replays [67662, 69160, 69649, 54743, 68987, 62711, 67791, 68604, 66984, 67234, 67189, 69691, 66809, 67343, 67646, 59120]
+Arithmetic screen closed

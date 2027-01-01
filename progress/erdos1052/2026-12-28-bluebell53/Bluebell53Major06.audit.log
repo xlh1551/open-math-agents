@@ -1,0 +1,1 @@
+'FiveSeedForest.blbMajor06' depends on axioms: [propext, Classical.choice, Quot.sound]

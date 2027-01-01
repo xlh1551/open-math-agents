@@ -1,0 +1,3 @@
+'FiveSeedForest.blb_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.blb_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.blb_step' depends on axioms: [propext, Classical.choice, Quot.sound]

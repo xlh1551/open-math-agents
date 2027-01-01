@@ -1,0 +1,5 @@
+'FiveSeedForest.blb_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.blb_spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.blb_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.blb_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.blb_union' depends on axioms: [propext, Classical.choice, Quot.sound]
