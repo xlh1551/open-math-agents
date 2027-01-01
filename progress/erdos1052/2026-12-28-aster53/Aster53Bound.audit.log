@@ -1,0 +1,2 @@
+'FiveSeedForest.axp_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.axp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

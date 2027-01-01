@@ -1,0 +1,3 @@
+'FiveSeedForest.axp_reduce' depends on axioms: [propext]
+'FiveSeedForest.axp_survives' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.axp_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

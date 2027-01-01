@@ -1,0 +1,9 @@
+Kernel checked Aster53Index (5 constants)
+Kernel checked Aster53Prime (7 constants)
+Kernel checked Aster53Bound (3 constants)
+Kernel checked Aster53Rows (9 constants)
+Kernel checked Aster53Table (8 constants)
+Kernel checked Aster53Exclude (7 constants)
+Kernel checked Aster53Complete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 42 constants including 36 theorem declarations

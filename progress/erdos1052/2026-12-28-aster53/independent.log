@@ -1,0 +1,5 @@
+Initial periods by support prime: {11: 5, 17: 1, 19: 9, 53: 13, 79: 39}
+Same-base exclusions and period checks: 76 2128
+Representatives tested by modulus exponent: {1: 4104, 2: 3463, 3: 3463, 4: 730, 5: 390, 6: 108, 7: 10}
+Representatives retained by modulus exponent: {1: 85, 2: 85, 3: 85, 4: 45, 5: 35, 6: 10, 7: 0}
+Total representative tests: 12268
