@@ -1,0 +1,7 @@
+Myrtle rows 153 filtered 56 optional 46
+Lower bounds checked 2397
+Reserve 22 threshold 134217728
+Catalogue {'visits': 248, 'upper': 65, 'sizes': 1, 'mod 3 cuts': 1, 'lower': 10}
+Remaining budget and optional primes (22, (2887, 3001, 4027, 4597, 4663, 5323, 5737, 8053, 9157, 57037))
+Shift exponents at divisor sums 12 and 13 2007 1900
+Admissible root and high-prime counts with extras 259

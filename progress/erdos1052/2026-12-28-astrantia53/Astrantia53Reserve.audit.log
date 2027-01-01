@@ -1,0 +1,4 @@
+'FiveSeedForest.asr_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asr_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asr_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.asr_room' depends on axioms: [propext, Classical.choice, Quot.sound]
