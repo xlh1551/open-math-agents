@@ -1,0 +1,2 @@
+'FiveSeedForest.axj_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.axj_power' depends on axioms: [propext, Classical.choice, Quot.sound]

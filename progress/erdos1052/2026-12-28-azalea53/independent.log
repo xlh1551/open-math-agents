@@ -1,0 +1,4 @@
+Admissible triples by degree {2: 775, 3: 213, 4: 100, 5: 57}
+Admissible triples by base {11: 243, 17: 513, 19: 170, 53: 28, 79: 191}
+Residue tests by degree {2: 3875, 3: 1065, 4: 500, 5: 285}
+Total residue tests 5725

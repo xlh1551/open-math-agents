@@ -1,0 +1,4 @@
+'FiveSeedForest.axj_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.axj_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.axj_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.axj_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
