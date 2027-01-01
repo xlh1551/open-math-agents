@@ -1,0 +1,5 @@
+'FiveSeedForest.bfl_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_qualify' depends on axioms: [propext, Classical.choice, Quot.sound]

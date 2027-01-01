@@ -1,0 +1,5 @@
+'FiveSeedForest.bfl_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

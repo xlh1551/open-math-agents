@@ -1,0 +1,5 @@
+'FiveSeedForest.bfl_eval' depends on axioms: [propext]
+'FiveSeedForest.bfl_period' depends on axioms: [propext]
+'FiveSeedForest.bfl_check' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.bfl_digit' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.bfl_survives' depends on axioms: [propext, Quot.sound]

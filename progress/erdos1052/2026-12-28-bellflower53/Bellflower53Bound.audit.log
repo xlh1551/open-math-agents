@@ -1,0 +1,5 @@
+'FiveSeedForest.bfl_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_three' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.bfl_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

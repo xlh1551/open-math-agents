@@ -1,0 +1,6 @@
+'FiveSeedForest.bfl_table11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_table17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_table19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_table53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_table79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_table' depends on axioms: [propext, Classical.choice, Quot.sound]

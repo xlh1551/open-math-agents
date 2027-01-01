@@ -1,0 +1,10 @@
+direct_rows=206
+direct_tests=619840
+direct_valuation_counts={0: 610026, 1: 9345, 2: 438, 3: 28, 4: 3}
+local_odd_values=131072
+local_multiplier_checks=125168
+local_tau_eligible=75910
+local_tau_bound_failures=0
+aggregate_mass_cap=4
+aggregate_3B_bound=35
+release_check=PASS

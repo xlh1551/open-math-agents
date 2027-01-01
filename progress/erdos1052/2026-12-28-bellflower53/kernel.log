@@ -1,0 +1,10 @@
+Kernel checked Bellflower53Factor (13 constants)
+Kernel checked Bellflower53Pair (14 constants)
+Kernel checked Bellflower53Count (8 constants)
+Kernel checked Bellflower53Bound (17 constants)
+Kernel checked Bellflower53Rows (11 constants)
+Kernel checked Bellflower53Table (14 constants)
+Kernel checked Bellflower53Exclude (6 constants)
+Kernel checked Bellflower53Complete (3 constants)
+Omitted 0 compiler-generated partial recursion helpers
+Kernel checked 86 constants including 78 theorem declarations

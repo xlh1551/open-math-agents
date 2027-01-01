@@ -1,0 +1,6 @@
+'FiveSeedForest.bfl_pair_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_powers_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_powers_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_semiprime_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_mass_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bfl_mass_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
