@@ -1,0 +1,2 @@
+'FiveSeedForest.bst_check' depends on axioms: [propext, Quot.sound]
+'FiveSeedForest.bst_survives' depends on axioms: [propext, Quot.sound]

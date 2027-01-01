@@ -1,0 +1,3 @@
+'FiveSeedForest.bst_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_union' depends on axioms: [propext, Classical.choice, Quot.sound]

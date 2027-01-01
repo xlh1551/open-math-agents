@@ -1,0 +1,2 @@
+'FiveSeedForest.bst_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_raise' depends on axioms: [propext, Classical.choice, Quot.sound]

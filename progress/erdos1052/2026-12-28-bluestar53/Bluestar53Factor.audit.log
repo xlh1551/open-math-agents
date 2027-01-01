@@ -1,0 +1,6 @@
+'FiveSeedForest.bst_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_qualify' depends on axioms: [propext, Classical.choice, Quot.sound]

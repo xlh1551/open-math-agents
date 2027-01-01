@@ -1,0 +1,7 @@
+'FiveSeedForest.bstPart2Base11From12Slice0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bstPart2Base11From12Slice1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bstPart2Base11From12Slice2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bstPart2Base11From12Slice3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bstPart2Base11From12Slice4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bstPart2Base11From12Slice5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bstPart2Base11From12' depends on axioms: [propext, Classical.choice, Quot.sound]

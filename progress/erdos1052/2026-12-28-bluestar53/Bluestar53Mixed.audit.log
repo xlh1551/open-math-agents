@@ -1,0 +1,4 @@
+'FiveSeedForest.bst_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

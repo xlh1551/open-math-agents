@@ -1,0 +1,15 @@
+Multiplicity 1 rows 769 maximum cap 81514 direct tests 3755888 diagonal rows 769
+Lift tests 59011 by level [43320, 13404, 2049, 219, 19] survivors [707, 432, 116, 17, 0]
+Base 11 rows 159 lift tests 11168
+Base 17 rows 363 lift tests 35074
+Base 19 rows 108 lift tests 6826
+Base 53 rows 16 lift tests 714
+Base 79 rows 123 lift tests 5229
+Multiplicity 2 rows 483 maximum cap 27171 direct tests 507132 diagonal rows 483
+Lift tests 21253 by level [18252, 2640, 317, 37, 7] survivors [344, 110, 18, 4, 0]
+Base 11 rows 101 lift tests 4456
+Base 17 rows 230 lift tests 11921
+Base 19 rows 67 lift tests 2510
+Base 53 rows 9 lift tests 231
+Base 79 rows 76 lift tests 2135
+Arithmetic exclusions verified

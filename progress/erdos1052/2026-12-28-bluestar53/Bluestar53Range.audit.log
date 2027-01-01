@@ -1,0 +1,3 @@
+'FiveSeedForest.bst_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeedForest.bst_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
